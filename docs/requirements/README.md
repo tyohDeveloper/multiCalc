@@ -62,9 +62,23 @@ develop.
   floating-point issues (special values, rounding, exceptions). Decimal,
   bignum, and base-ten questions remain open. See
   [Numbers and display](../wiki/Numbers-and-Display.md#standards).
-- **At least 64-bit binary types:** integers and floating point are at least
-  64 bits; 32-bit types are not supported. 80-bit extended precision is not
-  supported, because it doesn't fit naturally in JavaScript.
+- **64-bit binary types:** integers and floating point are 64 bits by default;
+  32-, 16-, 8-, and 4-bit integers are low priority. 80-bit extended precision
+  is not supported, because it doesn't fit naturally in JavaScript.
+- **Binary floating point above any device:** IEEE 754 binary arithmetic is
+  used for all floating-point functions, above any particular calculator's
+  behavior; no base-ten floating point ([#8](https://github.com/tyohDeveloper/multiCalc/issues/8), [#29](https://github.com/tyohDeveloper/multiCalc/issues/29), [#30](https://github.com/tyohDeveloper/multiCalc/issues/30)).
+- **Datatypes, in order:** real; complex (both with NaN and ±∞, result only);
+  signed integer; hexadecimal integer notation (`0`–`9`, `a`–`f`); character;
+  saturated integer. Integers are signed or unsigned, with wraparound or
+  saturation ([#32](https://github.com/tyohDeveloper/multiCalc/issues/32), [#33](https://github.com/tyohDeveloper/multiCalc/issues/33)). Infrastructure must allow later
+  types without massive refactoring. See
+  [Numbers and display](../wiki/Numbers-and-Display.md#datatypes).
+- **Memory registers:** desired, with store and recall as the only operations.
+- **Function kinds:** stack functions and entry functions (characters, digits,
+  delete, parentheses append to the input field).
+- **Key characters:** letter keys enter only `A`–`Z`; Unicode only through
+  character conversion.
 - **Shift names:** unshifted, shifted, black (under the key), alpha (lower
   right), magenta (top left), cyan (top right), green (top centered), plus
   sticky soft shifts that replace a softkey's whole set of functions. See
@@ -136,6 +150,7 @@ See the [Keys and keypad](../wiki/Keys-and-Keypad.md) wiki page.
 
 - [#52](https://github.com/tyohDeveloper/multiCalc/issues/52): Does alpha entry go to the X register or a separate alpha register?
 - [#53](https://github.com/tyohDeveloper/multiCalc/issues/53): How are key shapes and positions described in data?
+- [#80](https://github.com/tyohDeveloper/multiCalc/issues/80): Can the user type with the device keyboard and use copy and paste?
 - [#54](https://github.com/tyohDeveloper/multiCalc/issues/54): Where does the plain shifted legend appear?
 - [#55](https://github.com/tyohDeveloper/multiCalc/issues/55): Which shifts does a soft shift replace?
 - [#56](https://github.com/tyohDeveloper/multiCalc/issues/56): Which soft-shift sets are there?
@@ -146,15 +161,13 @@ See the [Keys and keypad](../wiki/Keys-and-Keypad.md) wiki page.
 
 See the [Numbers and display](../wiki/Numbers-and-Display.md) wiki page.
 
-- [#29](https://github.com/tyohDeveloper/multiCalc/issues/29): Are base-ten integers and/or floating point supported?
-- [#30](https://github.com/tyohDeveloper/multiCalc/issues/30): Is arithmetic precision a property of each calculator?
 - [#31](https://github.com/tyohDeveloper/multiCalc/issues/31): Which display modes does each calculator offer?
-- [#32](https://github.com/tyohDeveloper/multiCalc/issues/32): Integer word sizes above 64 bits, sign, and overflow (saturation or wraparound)
-- [#33](https://github.com/tyohDeveloper/multiCalc/issues/33): Which additional function domains are in scope, and for which tier?
 - [#34](https://github.com/tyohDeveloper/multiCalc/issues/34): How are NaN, sNaN, infinities, and signed zero treated?
 - [#35](https://github.com/tyohDeveloper/multiCalc/issues/35): Are IEEE 754 exception flags and rounding modes needed?
 - [#36](https://github.com/tyohDeveloper/multiCalc/issues/36): What precision limits apply, and how are they shown?
 - [#37](https://github.com/tyohDeveloper/multiCalc/issues/37): Is arbitrary-precision (bignum) arithmetic supported?
+- [#78](https://github.com/tyohDeveloper/multiCalc/issues/78): How does the angle setting work as a display and entry matter?
+- [#79](https://github.com/tyohDeveloper/multiCalc/issues/79): Is the character datatype a single character or a string?
 - [#65](https://github.com/tyohDeveloper/multiCalc/issues/65): Are gradians needed as an angle unit?
 
 ### Constants
@@ -195,6 +208,7 @@ See the [Functions and execution](../wiki/Functions-and-Execution.md) wiki page.
 - [#24](https://github.com/tyohDeveloper/multiCalc/issues/24): How is operand order stated in a function's stack effect?
 - [#25](https://github.com/tyohDeveloper/multiCalc/issues/25): Should function description links follow the user's language?
 - [#26](https://github.com/tyohDeveloper/multiCalc/issues/26): How are effects on memory, other functions, and the display described?
+- [#81](https://github.com/tyohDeveloper/multiCalc/issues/81): How are entry functions described in the function schema?
 - [#38](https://github.com/tyohDeveloper/multiCalc/issues/38): How are functions with several results shown on an infix calculator?
 - [#39](https://github.com/tyohDeveloper/multiCalc/issues/39): Is stack depth fixed per calculator or unlimited?
 - [#40](https://github.com/tyohDeveloper/multiCalc/issues/40): Which RPN-only concepts need infix equivalents?
@@ -207,7 +221,6 @@ See the [Device emulation](../wiki/Device-Emulation.md) wiki page.
 
 - [#6](https://github.com/tyohDeveloper/multiCalc/issues/6): Emulation fidelity: faithful emulation or device-inspired?
 - [#7](https://github.com/tyohDeveloper/multiCalc/issues/7): Emulation approach: original firmware or clean-room reimplementation?
-- [#8](https://github.com/tyohDeveloper/multiCalc/issues/8): Numeric model: device precision or higher precision?
 - [#9](https://github.com/tyohDeveloper/multiCalc/issues/9): Keyboard and display: faithful layout or adaptive layout?
 - [#10](https://github.com/tyohDeveloper/multiCalc/issues/10): Which model variants are in scope for each device family?
 - [#11](https://github.com/tyohDeveloper/multiCalc/issues/11): Program and data compatibility with real devices
