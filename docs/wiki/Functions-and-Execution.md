@@ -91,13 +91,13 @@ X and Y registers and returns their sum:
 
 ## Open questions
 
-- How are functions with several results shown on an infix calculator?
+- How are functions with several results shown on an infix calculator? ([#38](https://github.com/tyohDeveloper/multiCalc/issues/38))
 - Is the stack depth fixed per calculator (for example, four levels) or
-  unlimited, and is that part of the calculator's definition?
+  unlimited, and is that part of the calculator's definition? ([#39](https://github.com/tyohDeveloper/multiCalc/issues/39))
 - Which RPN-only concepts (such as last-x, roll, and swap) need infix
-  equivalents, and which are simply absent from infix calculators?
+  equivalents, and which are simply absent from infix calculators? ([#40](https://github.com/tyohDeveloper/multiCalc/issues/40))
 - How do functions report errors (such as division by zero or domain errors)
-  consistently across entry styles?
+  consistently across entry styles? ([#41](https://github.com/tyohDeveloper/multiCalc/issues/41))
 - How should look-alike Unicode characters be handled in symbols (for
   example, `−` minus versus `-` hyphen-minus, or `×` versus `x`)? ([#23](https://github.com/tyohDeveloper/multiCalc/issues/23))
 - When popping order matters (subtraction, division, powers), how is the order
@@ -106,6 +106,6 @@ X and Y registers and returns their sum:
   exists, for example a non-English Wikipedia article? ([#25](https://github.com/tyohDeveloper/multiCalc/issues/25))
 - How are effects on memory, other functions, and the display described? ([#26](https://github.com/tyohDeveloper/multiCalc/issues/26))
 - Is a calculator-function reference resolved by symbol, and can references
-  form loops?
+  form loops? ([#42](https://github.com/tyohDeveloper/multiCalc/issues/42))
 
 [Home](Home.md)

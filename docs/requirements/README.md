@@ -36,6 +36,18 @@ develop.
 These are questions, not requirements. Each answer may become a requirement
 once it is agreed on.
 
+### General
+
+- [#45](https://github.com/tyohDeveloper/multiCalc/issues/45): What does a calculator definition look like, and who writes it?
+- [#46](https://github.com/tyohDeveloper/multiCalc/issues/46): What accessibility requirements apply?
+
+### Targets and platforms
+
+See the [Purpose and targets](../wiki/Purpose-and-Targets.md) wiki page.
+
+- [#43](https://github.com/tyohDeveloper/multiCalc/issues/43): Which browsers and minimum screen sizes are supported?
+- [#44](https://github.com/tyohDeveloper/multiCalc/issues/44): Which wrapping approach and app stores are in scope, and when?
+
 ### Data and persistence
 
 See the [Data and persistence](../wiki/Data-and-Persistence.md) wiki page.
@@ -75,6 +87,11 @@ See the [Functions and execution](../wiki/Functions-and-Execution.md) wiki page.
 - [#24](https://github.com/tyohDeveloper/multiCalc/issues/24): How is operand order stated in a function's stack effect?
 - [#25](https://github.com/tyohDeveloper/multiCalc/issues/25): Should function description links follow the user's language?
 - [#26](https://github.com/tyohDeveloper/multiCalc/issues/26): How are effects on memory, other functions, and the display described?
+- [#38](https://github.com/tyohDeveloper/multiCalc/issues/38): How are functions with several results shown on an infix calculator?
+- [#39](https://github.com/tyohDeveloper/multiCalc/issues/39): Is stack depth fixed per calculator or unlimited?
+- [#40](https://github.com/tyohDeveloper/multiCalc/issues/40): Which RPN-only concepts need infix equivalents?
+- [#41](https://github.com/tyohDeveloper/multiCalc/issues/41): How do functions report errors consistently across entry styles?
+- [#42](https://github.com/tyohDeveloper/multiCalc/issues/42): How are calculator-function references resolved, and can they loop?
 
 ### Device emulation
 
