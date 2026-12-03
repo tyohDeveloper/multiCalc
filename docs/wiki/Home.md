@@ -9,6 +9,7 @@ questions, not designs or decisions.
 
 ## Pages
 
+- [Scope](Scope.md): what multiCalc does and what it directs to other tools.
 - [Purpose and targets](Purpose-and-Targets.md): what multiCalc is for and where calculators run.
 - [Data and persistence](Data-and-Persistence.md): local-only data and tolerance of bad files.
 - [Capability tiers](Capability-Tiers.md): basic calculators now, advanced features later.

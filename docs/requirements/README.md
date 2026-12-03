@@ -52,6 +52,11 @@ develop.
   with a zero imaginary part can optionally display as real. See
   [Numbers and display](../wiki/Numbers-and-Display.md#complex-numbers)
   ([#59](https://github.com/tyohDeveloper/multiCalc/issues/59)).
+- **Angles:** radians or decimal degrees; degrees-minutes-seconds is not
+  supported. See [Numbers and display](../wiki/Numbers-and-Display.md#angles).
+- **Memory-dependent statistics wait for memory:** sum, product, mean, median,
+  and standard deviation. See [Capability tiers](../wiki/Capability-Tiers.md).
+- **Currency conversion is out of scope.** See [Scope](../wiki/Scope.md).
 
 ## Open questions
 
@@ -60,6 +65,8 @@ once it is agreed on.
 
 ### General
 
+- [#63](https://github.com/tyohDeveloper/multiCalc/issues/63): Where is the boundary between multiCalc and other tools?
+- [#64](https://github.com/tyohDeveloper/multiCalc/issues/64): How does a calculator direct the user to another tool?
 - [#45](https://github.com/tyohDeveloper/multiCalc/issues/45): What does a calculator definition look like, and who writes it?
 - [#46](https://github.com/tyohDeveloper/multiCalc/issues/46): What accessibility requirements apply?
 
@@ -102,6 +109,7 @@ See the [Numbers and display](../wiki/Numbers-and-Display.md) wiki page.
 - [#35](https://github.com/tyohDeveloper/multiCalc/issues/35): Are IEEE 754 exception flags and rounding modes needed?
 - [#36](https://github.com/tyohDeveloper/multiCalc/issues/36): What precision limits apply, and how are they shown?
 - [#37](https://github.com/tyohDeveloper/multiCalc/issues/37): Is arbitrary-precision (bignum) arithmetic supported?
+- [#65](https://github.com/tyohDeveloper/multiCalc/issues/65): Are gradians needed as an angle unit?
 
 ### Constants
 
@@ -150,6 +158,7 @@ See the [Device emulation](../wiki/Device-Emulation.md) wiki page.
 ## Where the discussion happens
 
 - Concepts and background: [wiki](../wiki/Home.md).
+- Scope: [Scope](../wiki/Scope.md) wiki page; issues labeled `scope`.
 - Data and persistence: [Data and persistence](../wiki/Data-and-Persistence.md) wiki page; issues labeled `persistence`.
 - Keys and keypad: [Keys and keypad](../wiki/Keys-and-Keypad.md) wiki page; issues labeled `keypad`.
 - Numbers and display: [Numbers and display](../wiki/Numbers-and-Display.md) wiki page; issues labeled `numerics`.
