@@ -44,6 +44,10 @@ the entry itself is not the current statement.
   Recorded on the HP 12 series wiki page.
 - 2026-12-03: Decided the display modes each calculator offers (#31). Recorded
   on the Numbers and display wiki page, Display section.
+- 2026-12-03: Decided that near-exact results are mainly a display matter:
+  stored values follow IEEE 754, and individual functions may snap to exact
+  results (#91). Recorded on the Numbers and display wiki page, Near-exact
+  results section.
 - 2026-12-03: Decided how NaN, infinities and signed zero are treated, amended
   so non-finite values are never pushed or stored (#34). Recorded on the
   Numbers and display wiki page, Special values section.
@@ -54,10 +58,6 @@ the entry itself is not the current statement.
   Recorded on the Functions and execution wiki page, Errors section.
 - 2026-12-03: Decided how the angle setting works, with degree-first reduction
   (#78). Recorded on the Numbers and display wiki page, Angles section.
-- 2026-12-03: Decided that near-exact results are mainly a display matter:
-  stored values follow IEEE 754, and individual functions may snap to exact
-  results (#91). Recorded on the Numbers and display wiki page, Near-exact
-  results section.
 - 2026-12-03: Decided which functions snap to exact results and within what
   tolerance (#92). Recorded on the Numbers and display wiki page, Near-exact
   results section.
