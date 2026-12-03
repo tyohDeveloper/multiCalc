@@ -12,12 +12,32 @@ Which constants are defined is a task in
 will be defined than any early calculator uses; a defined constant can be put
 on a key later.
 
-- **Must have:** π, e.
-- **Required:** i, though it may be handled in complex-number entry rather
-  than as a constant.
-- **Possibly secondary:** φ.
+| Constant | Symbol | Approximate value | Selection |
+|---|---|---|---|
+| Pi | π | 3.14159 | Must have |
+| Euler's number | e | 2.71828 | Must have |
+| Imaginary unit | i | √−1 | Required; possibly through complex-number entry |
+| Golden ratio | φ | 1.61803 | Possibly secondary |
+| Square root of 2 | √2 | 1.41421 | Candidate |
+| Euler–Mascheroni constant | γ | 0.577216 | Candidate |
+| Square root of 3 | √3 | 1.73205 | Candidate |
+| Natural logarithm of 2 | ln 2 | 0.693147 | Candidate |
+| Tau | τ | 6.28319 | Candidate |
+| Silver ratio | δₛ | 2.41421 | Candidate |
+| Plastic number | ρ | 1.32472 | Candidate |
+| Apéry's constant | ζ(3) | 1.20206 | Candidate |
+| Catalan's constant | G | 0.915966 | Candidate |
+| Feigenbaum constants | δ, α | 4.66920, 2.50291 | Candidate |
+| Khinchin's constant | K | 2.68545 | Candidate |
+| Glaisher–Kinkelin constant | A | 1.28243 | Candidate |
+| Omega constant | Ω | 0.567143 | Candidate |
+| Champernowne's constant | C₁₀ | 0.12345678910… | Candidate |
+| Liouville's constant | L | 0.110001000… | Candidate |
+| Chaitin's constant | Ω | (not computable) | Candidate; can't be a function that pushes a value |
 
-The tables below are candidates, not the selected set.
+Values are rounded for display; stored values use full binary64 precision.
+Symbols are provisional ([#62](https://github.com/tyohDeveloper/multiCalc/issues/62)). The core and secondary tables below
+give notes on each candidate.
 
 ## Core constants
 
