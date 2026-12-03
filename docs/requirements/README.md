@@ -18,6 +18,16 @@ each will become a requirement only after it is discussed and agreed on.
   when a calculator needs them.
 - Over time, multiCalc should be able to represent well-known calculators.
 
+## Decisions
+
+Decisions made so far. Each will be reflected in the requirements as they
+develop.
+
+- **IEEE 754 for floating point:** multiCalc adopts IEEE 754 for all
+  floating-point issues (special values, rounding, exceptions). Decimal,
+  bignum, and base-ten questions remain open. See
+  [Numbers and display](../wiki/Numbers-and-Display.md#standards).
+
 ## Open questions
 
 These are questions, not requirements. Each answer may become a requirement
@@ -39,6 +49,10 @@ See the [Numbers and display](../wiki/Numbers-and-Display.md) wiki page.
 - [#31](https://github.com/tyohDeveloper/multiCalc/issues/31): Which display modes does each calculator offer?
 - [#32](https://github.com/tyohDeveloper/multiCalc/issues/32): How do integer, hexadecimal, and octal functions handle word size and sign?
 - [#33](https://github.com/tyohDeveloper/multiCalc/issues/33): Which additional function domains are in scope, and for which tier?
+- [#34](https://github.com/tyohDeveloper/multiCalc/issues/34): How are NaN, sNaN, infinities, and signed zero treated?
+- [#35](https://github.com/tyohDeveloper/multiCalc/issues/35): Are IEEE 754 exception flags and rounding modes needed?
+- [#36](https://github.com/tyohDeveloper/multiCalc/issues/36): What precision limits apply, and how are they shown?
+- [#37](https://github.com/tyohDeveloper/multiCalc/issues/37): Is arbitrary-precision (bignum) arithmetic supported?
 
 ### Localization
 
