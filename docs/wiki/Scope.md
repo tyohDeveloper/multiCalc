@@ -4,8 +4,8 @@ multiCalc makes the simple easy and directs the complex to other tools.
 
 Calculators serve scientists, engineers, financial analysts, and auditors. At
 some point a calculator covers about 95% of what's needed, and other tools are
-much better for the rest. Users have Excel, Wolfram Alpha, R, programming
-languages, conversational LLMs, and other tools. Overloading a calculator made
+much better for the rest. Users have spreadsheets, R, MATLAB, Wolfram Alpha,
+conversational LLMs, and other tools (see [Better-suited tools](#better-suited-tools)). Overloading a calculator made
 sense in the 1990s; it makes much less sense three decades later.
 
 Enabling too much in a calculator can make the user's life worse. Sometimes a
@@ -17,6 +17,44 @@ yet known.
 
 - **Currency conversion:** like the unit-conversion apps, it isn't the point of
   the app.
+
+## Better-suited tools
+
+These are examples of tools that may be better suited to complex data and
+math analysis than the advanced features of today's most advanced graphing
+calculators. They are examples, not endorsements, and the list is open:
+
+| Kind of tool | Examples |
+|---|---|
+| Spreadsheets | Excel, Google Sheets, LibreOffice Calc |
+| Statistics and data analysis | R |
+| Numerical computing | MATLAB, GNU Octave, Python with NumPy and SciPy, Julia |
+| Symbolic math (CAS) | Wolfram Alpha, Mathematica, Maxima, SageMath |
+| Graphing | Desmos, GeoGebra |
+| Conversational LLMs | ChatGPT, Claude, Gemini, Perplexity, or whichever the user prefers |
+| Notebooks | Jupyter |
+
+There may still be cases where a calculator is the right place for some of
+these things. Those details need to be examined in more depth.
+
+## The fuzzy boundary
+
+Tracked in [#63](https://github.com/tyohDeveloper/multiCalc/issues/63).
+
+The goal is to keep calculators focused on what they do best, and to encourage
+users to adopt more suitable tools where a calculator is no longer the best way
+to meet their needs. Identifying that boundary is necessary, even though it is
+fuzzy. There are no answers yet.
+
+- **Observation:** people have used an HP 12C for hours and got the results
+  they needed. Whether they relied on memory (registers) is not known, and is
+  worth finding out ([#69](https://github.com/tyohDeveloper/multiCalc/issues/69)).
+
+### Between calculators and other tools
+
+There is an in-between space where a calculator and a more capable tool might
+overlap, such as importing and exporting `.xlsx` or `.csv` files. That seems
+unlikely, but the space should stay open for examination ([#70](https://github.com/tyohDeveloper/multiCalc/issues/70)).
 
 ## Current status of suspect features
 
