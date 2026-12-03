@@ -1,8 +1,9 @@
 # multiCalc documentation
 
 multiCalc is a tool for rapidly creating web calculators. It is in
-pre-development: this site holds concepts, aspirations, and open questions, not
-designs or decisions. Start with the [requirements](requirements/README.md) to
+pre-development: this site holds concepts, aspirations, open questions, and
+early decisions. They are not designs, and early decisions may still change as
+requirements develop. Start with the [requirements](requirements/README.md) to
 see what multiCalc aims to do.
 
 - [Wiki](wiki/Home.md): concepts, background, and open questions.
