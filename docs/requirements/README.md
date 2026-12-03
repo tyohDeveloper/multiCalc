@@ -183,6 +183,9 @@ See the [Calculator definition](../wiki/Calculator-Definition.md) wiki page.
 - [#72](https://github.com/tyohDeveloper/multiCalc/issues/72): How are the JSON Schemas versioned?
 - [#73](https://github.com/tyohDeveloper/multiCalc/issues/73): How is the binding file kept in sync with definitions and code?
 - [#74](https://github.com/tyohDeveloper/multiCalc/issues/74): When, if ever, should calculators be compiled instead of built at runtime?
+- [#75](https://github.com/tyohDeveloper/multiCalc/issues/75): How are definition files named when symbols aren't filename-friendly?
+- [#76](https://github.com/tyohDeveloper/multiCalc/issues/76): Do functions, keys, rows, and calculators share one symbol namespace?
+- [#77](https://github.com/tyohDeveloper/multiCalc/issues/77): Are shift-state names a fixed list or open?
 
 ### Function definitions
 
