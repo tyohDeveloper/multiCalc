@@ -83,6 +83,11 @@ everything IEEE 754 defines. Observed in Node 20:
 
 Anything in the "No" rows would have to be built in multiCalc.
 
+**Decision** (#35): IEEE 754 exception flags and the other rounding modes are
+not needed. Arithmetic uses JavaScript's round to nearest, ties to even. An
+invalid operation, division by zero, or overflow shows up in its result (NaN
+or ±∞), and reporting it is error reporting (#41).
+
 ### Integer overflow
 
 Integer math can handle overflow in different ways:
@@ -261,7 +266,6 @@ datatypes. Whether any of them belongs in a calculator is a scope question
 
 ## Open questions
 
-- Are IEEE 754 exception flags and rounding modes needed? (#35)
 - What precision limits apply, and how are they shown? (#36)
 - Is arbitrary-precision (bignum) arithmetic supported? (#37)
 - How does the angle setting work as a display and entry matter? (#78)
