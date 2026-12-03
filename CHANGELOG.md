@@ -48,6 +48,8 @@ the entry itself is not the current statement.
   stored values follow IEEE 754, and individual functions may snap to exact
   results (#91). Recorded on the Numbers and display wiki page, Near-exact
   results section.
+- 2026-12-03: Opened #92, which functions snap to exact results and within
+  what tolerance, at high priority. Recorded in issue #92.
 - 2026-12-03: Decided how NaN, infinities and signed zero are treated, amended
   so non-finite values are never pushed or stored (#34). Recorded on the
   Numbers and display wiki page, Special values section.
