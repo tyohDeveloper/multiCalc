@@ -92,6 +92,8 @@ develop.
 - **Memory-dependent statistics wait for memory:** sum, product, mean, median,
   and standard deviation. See [Capability tiers](../wiki/Capability-Tiers.md).
 - **Currency conversion is out of scope.** See [Scope](../wiki/Scope.md).
+- **JSON definitions:** calculator definitions (functions, keys, layout) are
+  JSON files. See [Calculator definition](../wiki/Calculator-Definition.md#format).
 
 ## Open questions
 
@@ -174,7 +176,7 @@ See the [Localization](../wiki/Localization.md) wiki page.
 See the [Calculator definition](../wiki/Calculator-Definition.md) wiki page.
 
 - [#71](https://github.com/tyohDeveloper/multiCalc/issues/71): Is the display data-defined, and how much of it?
-- [#72](https://github.com/tyohDeveloper/multiCalc/issues/72): Which data format: JSON with a schema, or something else?
+- [#72](https://github.com/tyohDeveloper/multiCalc/issues/72): How is the structure of the JSON definitions enforced?
 - [#73](https://github.com/tyohDeveloper/multiCalc/issues/73): How is the binding file kept in sync with definitions and code?
 - [#74](https://github.com/tyohDeveloper/multiCalc/issues/74): When, if ever, should calculators be compiled instead of built at runtime?
 

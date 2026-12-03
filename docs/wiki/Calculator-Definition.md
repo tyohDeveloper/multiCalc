@@ -43,8 +43,8 @@ Why the extra layer:
 
 ## Format
 
-The data files are likely JSON. YAML was considered but lacks enforceable
-structure.
+**Decision:** the data files are JSON. YAML was considered but lacks
+enforceable structure.
 
 ## Runtime
 
@@ -55,9 +55,7 @@ compiled into executable code.
 ## Open questions
 
 - Is the display data-defined, and how much of it? ([#71](https://github.com/tyohDeveloper/multiCalc/issues/71))
-- Which format: JSON (with a schema for enforceable structure), or something
-  else? The note that introduced this said "likely python files," which may
-  have meant JSON. ([#72](https://github.com/tyohDeveloper/multiCalc/issues/72))
+- How is JSON structure enforced (for example, with JSON Schema)? ([#72](https://github.com/tyohDeveloper/multiCalc/issues/72))
 - How is the binding file checked against the function definitions and the
   codebase, so that every symbol has a binding and every binding exists? ([#73](https://github.com/tyohDeveloper/multiCalc/issues/73))
 - At what point, if any, would building at runtime be too slow, so that
