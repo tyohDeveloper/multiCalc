@@ -92,7 +92,8 @@ multiCalc will follow the shared
 [engineering standards](https://github.com/tyohDeveloper/engineering-standards). They are still
 evolving, so multiCalc has **not adopted them yet**: this is a pointer only.
 No version is pinned, and no adoption record or checks are in the repository.
-Adoption will happen in a later, separate change once the standards are stable.
+The standards are not yet finished. They will be brought over at the
+appropriate time, in a later, separate change.
 
 ## Contributing
 
