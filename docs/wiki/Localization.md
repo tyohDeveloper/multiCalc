@@ -17,8 +17,7 @@ Languages are identified by tags such as `en`. Regional variants such as
 
 ## Numeric formats
 
-Number formats are chosen independently of language. Formats that are supported
-include:
+Supported number formats include:
 
 | Format | Example |
 |---|---|
@@ -44,6 +43,8 @@ These are examples to learn from, not decisions for multiCalc.
 
 - How are localizations added or changed: built in, supplied by the user as
   files, or both?
+- Is the number format chosen independently of the language, or derived from
+  it by default?
 - Does number entry follow the chosen numeric format, or only number display?
 - How does a device's own setting interact with the user's locale? For
   example, a financial calculator's date-format setting (day-month-year versus
