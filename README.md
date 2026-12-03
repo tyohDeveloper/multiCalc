@@ -60,3 +60,28 @@ Other major manufacturers and models may be added.
 
 Product names are trademarks of their respective owners. multiCalc is not
 affiliated with or endorsed by them.
+
+## Contributing
+
+multiCalc is in its pre-development phase. Contributions are welcome in these
+areas:
+
+- **Accepted now:** concepts, requirements, documentation, and wiki material.
+- **Not yet:** code and large architectural changes. These wait until the
+  shared engineering standards are ready.
+
+How to contribute:
+
+1. Open an issue that describes the problem or proposal before starting
+   significant work.
+2. Keep each issue, branch, and pull request scoped to one topic.
+3. Write short, imperative commit messages, for example `docs: add glossary`.
+4. Make sure any requirement keeps the core constraints: a standalone HTML5
+   file, no backend, local-only data, and tolerance of malformed files.
+
+By contributing, you agree that your contributions are licensed under the
+project's MIT License.
+
+## License
+
+multiCalc is released under the [MIT License](LICENSE).
