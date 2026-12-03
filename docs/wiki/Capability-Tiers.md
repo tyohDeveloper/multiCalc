@@ -9,8 +9,8 @@ later:
 - file input/output
 - graphing
 
-Which of these stay in multiCalc and which are directed to other tools is an
-open question; see [Scope](Scope.md).
+Whether each of these belongs in multiCalc or in another tool is a question to
+examine; see [Scope](Scope.md).
 
 ## Memory-dependent functions
 

@@ -2,44 +2,66 @@
 
 multiCalc makes the simple easy and directs the complex to other tools.
 
-Calculators aren't needed for everything: a computer can do most of it.
-Calculators serve scientists, engineers, financial analysts, and auditors.
-Complex work can go to tools built for it, such as Wolfram Alpha, programming
-languages, spreadsheets like Excel, and conversational LLMs.
+Calculators serve scientists, engineers, financial analysts, and auditors. At
+some point a calculator covers about 95% of what's needed, and other tools are
+much better for the rest. Users have Excel, Wolfram Alpha, R, programming
+languages, conversational LLMs, and other tools. Overloading a calculator made
+sense in the 1990s; it makes much less sense three decades later.
+
+Enabling too much in a calculator can make the user's life worse. Sometimes a
+spreadsheet or Wolfram Alpha is much less work than entering everything into a
+calculator. Finding the boundary is a balancing act, and where it falls is not
+yet known.
 
 ## Out of scope
 
 - **Currency conversion:** like the unit-conversion apps, it isn't the point of
   the app.
 
-## Where the boundary falls (open, [#63](https://github.com/tyohDeveloper/multiCalc/issues/63))
+## Questions to examine
 
-Features that might be directed to other tools instead of built in: matrix
-math, memory, user-defined functions, programming, and graphics.
+These are questions to explore, not decisions.
 
-This conflicts with earlier goals: the capability tiers list memory,
-programming, and graphing as later features, and two target devices (HP Prime
-G2 and TI-Nspire CX II CAS) are graphing and symbolic (CAS) calculators.
+### Where are the boundaries?
 
-| Option | In multiCalc | Directed to other tools | Effect on device goals |
-|---|---|---|---|
-| A. Full tiers | Everything in the capability tiers, eventually | Little | All four devices can be fully emulated; very large scope |
-| B. Keystroke calculator only | Functions, stack, modes, constants, complex, number bases | Memory, statistics, programming, matrices, graphing, CAS | HP 12C financial and statistics functions can't work, because they depend on registers |
-| C. Hybrid | B, plus small register memory (storage registers, statistics accumulation, financial registers) and later, possibly, short keystroke programs | Matrices, graphing, CAS, user-defined functions, general programming, file I/O beyond saving state | HP 12C and most of the HP 42 work; HP Prime G2 and TI-Nspire CX II CAS become "inspired by" keypads, not emulations |
+Tracked in [#63](https://github.com/tyohDeveloper/multiCalc/issues/63).
 
-**Recommendation:** option C. The target users rely on register-based work:
-the HP 12C keeps its time-value-of-money values in financial registers, and
-its statistics use accumulation registers
-([HP 12C user's guide](https://literature.hpcalc.org/official/hp12c-ug-en.pdf)).
-Dropping all memory would rule out a target device and a target audience.
-Matrices, graphing, and CAS are where other tools are clearly better.
+Candidates that might belong in another tool rather than the calculator:
+matrix math, memory, user-defined functions, programming, and graphics.
 
-## Open questions
+Examples of the balance:
 
-- Which option sets the boundary? ([#63](https://github.com/tyohDeveloper/multiCalc/issues/63))
-- How does a calculator direct the user to another tool: a help note, a
-  link, or nothing? ([#64](https://github.com/tyohDeveloper/multiCalc/issues/64))
-- If option C is chosen, what happens to the HP Prime G2 and TI-Nspire CX II
-  CAS goals, and to HP 42 matrix functions? ([#63](https://github.com/tyohDeveloper/multiCalc/issues/63))
+- **Two 12×12 matrices:** entering them into a calculator would be a
+  nightmare. A spreadsheet or Wolfram Alpha is far less work.
+- **A 4×4 transform:** might be a good fit for a calculator, but might also be
+  the wrong way to do it.
+
+### What makes something belong in a calculator?
+
+Possible considerations:
+
+- **Entry burden:** how much the user must type before getting an answer.
+- **Frequency:** how often the target users need it.
+- **Review and audit:** whether the inputs and steps need to be visible and
+  checkable later, which spreadsheets do better.
+- **Fit:** whether it suits keys, a stack, and a small display.
+- **Cost to simple use:** whether adding it clutters the calculator for
+  everyone else.
+- **Better tools:** whether a tool the user already has does it more easily.
+
+### Effects on earlier goals
+
+- The capability tiers list memory, programming, file I/O, and graphing as
+  later features.
+- Two target devices, the HP Prime G2 and TI-Nspire CX II CAS, are graphing
+  and symbolic (CAS) calculators.
+- The HP 12C's financial and statistics functions depend on registers
+  ([HP 12C user's guide](https://literature.hpcalc.org/official/hp12c-ug-en.pdf)),
+  and the HP 42 includes matrix functions.
+
+### Pointing users elsewhere
+
+- How, if at all, does a calculator direct the user to another tool?
+  ([#64](https://github.com/tyohDeveloper/multiCalc/issues/64))
 
 [Home](Home.md)
