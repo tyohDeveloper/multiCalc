@@ -2,9 +2,33 @@
   "schemaVersion": 1,
   "locale": "en",
   "functions": {
-    "cosine": { "short": "COS", "long": "COSINE" },
-    "hyperbolic-cosine": { "short": "COSH", "long": "HYPERBOLIC COSINE" },
-    "+": { "short": "+", "long": "ADD" }
+    "cosine": {
+      "short": "COS",
+      "long": "COSINE"
+    },
+    "hyperbolic-cosine": {
+      "short": "COSH",
+      "long": "HYPERBOLIC COSINE"
+    },
+    "+": {
+      "short": "+",
+      "long": "ADD"
+    },
+    "√": {
+      "short": "√x",
+      "long": "SQUARE ROOT"
+    },
+    "÷": {
+      "short": "÷",
+      "long": "DIVIDE"
+    },
+    "×": {
+      "short": "×",
+      "long": "MULTIPLY"
+    }
   },
-  "strings": { "shift.magenta": "Magenta shift", "error.divide-by-zero": "Divide by zero" }
+  "strings": {
+    "shift.magenta": "Magenta shift",
+    "error.divide-by-zero": "Divide by zero"
+  }
 }

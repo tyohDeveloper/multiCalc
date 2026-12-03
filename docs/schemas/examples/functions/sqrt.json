@@ -1,0 +1,17 @@
+{
+  "schemaVersion": 1,
+  "symbol": "√",
+  "description": "https://en.wikipedia.org/wiki/Square_root",
+  "stack": {
+    "consumes": 1,
+    "pushes": 1,
+    "notation": "(push stack (sqrt (pop stack)))"
+  },
+  "domain": [
+    "floating",
+    "complex"
+  ],
+  "effects": [
+    "reads-complex-results-setting"
+  ]
+}

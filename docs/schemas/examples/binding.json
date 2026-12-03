@@ -3,6 +3,9 @@
   "bindings": {
     "cosine": "trig.cosine",
     "hyperbolic-cosine": "Math.cosh",
-    "+": "arith.add"
+    "+": "arith.add",
+    "√": "arith.squareRoot",
+    "÷": "arith.divide",
+    "×": "arith.multiply"
   }
 }

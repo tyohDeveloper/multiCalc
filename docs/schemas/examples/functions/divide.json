@@ -1,0 +1,15 @@
+{
+  "schemaVersion": 1,
+  "symbol": "÷",
+  "description": "https://en.wikipedia.org/wiki/Division_(mathematics)",
+  "stack": {
+    "consumes": 2,
+    "pushes": 1,
+    "notation": "(let ((x (pop stack)) (y (pop stack))) (push stack (/ y x)))"
+  },
+  "domain": [
+    "floating",
+    "integer",
+    "complex"
+  ]
+}
