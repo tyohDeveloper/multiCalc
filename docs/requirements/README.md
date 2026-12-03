@@ -185,7 +185,7 @@ not lost.
 
 See the [Constants](../wiki/Constants.md) wiki page.
 
-- [#60](https://github.com/tyohDeveloper/multiCalc/issues/60): Which constants are built in by default?
+- [#60](https://github.com/tyohDeveloper/multiCalc/issues/60): Select which well-known constants are defined (task). π and e are must-have; i is required, possibly through complex entry; φ is possibly secondary.
 - [#61](https://github.com/tyohDeveloper/multiCalc/issues/61): Where do constant values come from, and how is the source recorded?
 - [#62](https://github.com/tyohDeveloper/multiCalc/issues/62): Which symbols do constants use, given clashes?
 

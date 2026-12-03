@@ -5,6 +5,20 @@ that takes nothing from the stack and pushes its value (in RPN terms, it
 consumes 0 and pushes 1). Like any function, a constant can be assigned to a
 key when a calculator wants one, but most constants won't have their own key.
 
+## Selection
+
+Which constants are defined is a task in
+[#60](https://github.com/tyohDeveloper/multiCalc/issues/60). More constants
+will be defined than any early calculator uses; a defined constant can be put
+on a key later.
+
+- **Must have:** π, e.
+- **Required:** i, though it may be handled in complex-number entry rather
+  than as a constant.
+- **Possibly secondary:** φ.
+
+The tables below are candidates, not the selected set.
+
 ## Core constants
 
 | Constant | Symbol | Approximate value | Notes |
@@ -53,7 +67,7 @@ precision.
 
 ## Open questions
 
-- Which constants are built in by default, and which are optional? ([#60](https://github.com/tyohDeveloper/multiCalc/issues/60))
+- Which well-known constants are defined? ([#60](https://github.com/tyohDeveloper/multiCalc/issues/60))
 - Where do values come from (for example, OEIS), and how is each value's
   source recorded? ([#61](https://github.com/tyohDeveloper/multiCalc/issues/61))
 - Which symbols are used, given likely clashes (for example, `e` and the
