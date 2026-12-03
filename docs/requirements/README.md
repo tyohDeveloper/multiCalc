@@ -36,6 +36,10 @@ develop.
   one-shot or sticky is set per shift in data. See
   [Keys and keypad](../wiki/Keys-and-Keypad.md#shift-decisions)
   ([#47](https://github.com/tyohDeveloper/multiCalc/issues/47), [#49](https://github.com/tyohDeveloper/multiCalc/issues/49), [#50](https://github.com/tyohDeveloper/multiCalc/issues/50), [#51](https://github.com/tyohDeveloper/multiCalc/issues/51)).
+- **Bottom and numeric functions:** the bottom function is an ordinary shift
+  state with its legend under the key; the numeric function is the character a
+  key adds during number entry, not a shift state. See
+  [Keys and keypad](../wiki/Keys-and-Keypad.md#shift-decisions) ([#48](https://github.com/tyohDeveloper/multiCalc/issues/48)).
 
 ## Open questions
 
@@ -65,7 +69,6 @@ See the [Data and persistence](../wiki/Data-and-Persistence.md) wiki page.
 
 See the [Keys and keypad](../wiki/Keys-and-Keypad.md) wiki page.
 
-- [#48](https://github.com/tyohDeveloper/multiCalc/issues/48): What are the bottom and numeric key functions?
 - [#52](https://github.com/tyohDeveloper/multiCalc/issues/52): Does alpha entry go to the X register or a separate alpha register?
 - [#53](https://github.com/tyohDeveloper/multiCalc/issues/53): How are key shapes and positions described in data?
 

@@ -105,11 +105,22 @@ through the ALPHA menu on the top-row softkeys, into a separate ALPHA register
   A one-shot shift selected while a sticky shift is on applies for one key,
   then the sticky shift resumes. HP 48-style alpha (once for one key, twice to
   lock) may be added later as a device-specific option.
+- **Bottom function** ([#48](https://github.com/tyohDeveloper/multiCalc/issues/48)): an ordinary shift state whose legend is
+  centered under the key. It has its own shift key, is one-shot by default,
+  and follows all the other shift decisions. Device precedent: the HP 12C's
+  blue `g` functions, printed on the lower face of each key
+  ([HP 12C user's guide](https://literature.hpcalc.org/official/hp12c-ug-en.pdf)).
+- **Numeric function** ([#48](https://github.com/tyohDeveloper/multiCalc/issues/48)): the character a key adds to the X
+  register during number entry: `0`–`9`, the decimal point, exponent entry,
+  and `A`–`F` in hexadecimal. It is not a shift state. It is kept separate
+  from the main function so a key can enter a digit in one number base and run
+  a function otherwise. For the `0`–`9` keys it is usually the same as the
+  main function. Digits that aren't valid in the current base (for example,
+  `8` and `9` in octal) are blank and disabled, like any key with no function
+  ([#49](https://github.com/tyohDeveloper/multiCalc/issues/49)).
 
 ## Open questions
 
-- What exactly are the bottom and numeric functions, and how do they differ
-  from the main function and digit entry? ([#48](https://github.com/tyohDeveloper/multiCalc/issues/48))
 - Does alpha always append to the X register, or can a calculator use a
   separate alpha register, as on the HP-42S? ([#52](https://github.com/tyohDeveloper/multiCalc/issues/52))
 - How are key shapes and positions described in data, and what is the
