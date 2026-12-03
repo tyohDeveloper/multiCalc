@@ -49,7 +49,7 @@ There are two kinds of function:
 
 ## Errors
 
-**Decision** (#41, in part): when an operation fails, whether it would produce
+**Decision** (#41): when an operation fails, whether it would produce
 a non-finite value (NaN or ±∞, which is never stored) or it hits a domain
 error or division by zero:
 
@@ -64,7 +64,8 @@ error or division by zero:
   may add an optional sound or vibration.
 - **Error kinds** are a short fixed list: division by zero, invalid input for
   a function (a domain error, such as √−1 with complex results off), result
-  too large (it would be ±∞), and undefined result (it would be NaN). A new
+  too large (it would be ±∞), undefined result (it would be NaN), and, on
+  infix calculators, incomplete expression. A new
   kind is added only by a decision.
 - **Wording** comes from the locale file, one semantic key per error kind (for
   example, `error.divideByZero`). A calculator may map an error kind to a
@@ -83,6 +84,11 @@ error or division by zero:
 - **Infix expressions:** any non-finite intermediate result makes the whole
   expression's result non-finite, which is then reported as an error under
   these rules.
+- **Incomplete infix expressions:** unbalanced trailing parentheses are
+  closed automatically when the expression is evaluated. A missing operand is
+  a fifth error kind, incomplete expression: the message names what is
+  missing, the expression is kept unchanged, and the entry point moves to the
+  problem.
 - **No stack underflow on HP-style calculators:** the four-level stack always
   holds values, with empty levels reading as 0, so an operation never runs
   short of operands. Infix calculators are decided separately.
@@ -159,7 +165,6 @@ X and Y registers and returns their sum:
 
 - How are functions with several results shown on an infix calculator? (#38)
 - Which RPN-only concepts need infix equivalents? (#40)
-- How do functions report errors consistently across entry styles? (#41)
 - How are look-alike Unicode characters handled in function symbols? (#23)
 - How is operand order stated in a function's stack effect? (#24)
 - Should function description links follow the user's language? (#25)
