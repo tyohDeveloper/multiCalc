@@ -7,6 +7,10 @@ alongside the code and requirements.
 The project is in pre-development: these pages hold concepts and open
 questions, not designs or decisions.
 
+The shared engineering standards are not finished and are not adopted yet;
+see the [standards pointer in the README](https://github.com/tyohDeveloper/multiCalc#engineering-standards).
+They will be brought over at the appropriate time.
+
 ## Pages
 
 - [Scope](Scope.md): what multiCalc does and what it directs to other tools.
