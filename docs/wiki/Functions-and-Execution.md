@@ -24,6 +24,53 @@ operations.
 The working assumption is that a function's meaning (its inputs, results, and
 behavior) is separate from how a particular calculator lets the user enter it.
 
+## Function definitions
+
+Functions are data-defined, most likely in JSON files. Each function has:
+
+- **Symbol:** a unique, language-independent key that identifies the function.
+  Every calculator known so far is based on English (`en` or `en-us`), so English
+  words are used, for example `cosine`. multiCalc is Unicode-based, so a Unicode
+  character is used where one exists: `√`, not `sqrt`.
+- **Labels:** localizable names, looked up through the localizations by the
+  symbol. Short and long labels are common; a medium label might be useful but is
+  doubtful. In `en`, `cosine` has the short label `COS` and the long label
+  `COSINE`.
+- **Description:** where possible, a link to Wikipedia or another common
+  standard description (for example,
+  [Sine and cosine](https://en.wikipedia.org/wiki/Sine_and_cosine)), not text
+  written inside the application.
+- **Implementation reference:** a string that names the application function
+  that executes it.
+- **Stack effect:** how much of the stack it consumes and what it pushes back.
+  The stack here is the RPN concept; infix calculators reuse the same concept.
+- **Other effects:** some functions also refer to memory, other functions, the
+  display, and so on.
+
+### Illustrative example
+
+This is an example, not a schema. Field names and structure are undecided.
+
+```json
+{
+  "symbol": "cosine",
+  "description": "https://en.wikipedia.org/wiki/Sine_and_cosine",
+  "implementation": "trig.cosine",
+  "stack": { "consumes": 1, "pushes": 1 }
+}
+```
+
+The labels live in the localizations, keyed by the symbol, for example
+`en`: `cosine` → short `COS`, long `COSINE`.
+
+Stack behavior can be described in a Lisp-like way. This is an example of the
+style, not a required notation. Addition on an RPN calculator, which takes the
+X and Y registers and returns their sum:
+
+```lisp
+(push stack (+ (pop stack) (pop stack)))
+```
+
 ## Open questions
 
 - How are functions with several results shown on an infix calculator?
@@ -33,5 +80,12 @@ behavior) is separate from how a particular calculator lets the user enter it.
   equivalents, and which are simply absent from infix calculators?
 - How do functions report errors (such as division by zero or domain errors)
   consistently across entry styles?
+- How should look-alike Unicode characters be handled in symbols (for
+  example, `−` minus versus `-` hyphen-minus, or `×` versus `x`)?
+- When popping order matters (subtraction, division, powers), how is the order
+  stated in the stack effect?
+- Should description links point to the user's language edition where one
+  exists, for example a non-English Wikipedia article?
+- How are effects on memory, other functions, and the display described?
 
 [Home](Home.md)

@@ -15,6 +15,9 @@ localizations has been specified yet.
 Languages are identified by tags such as `en`. Regional variants such as
 `en-us` sit under their base language, and other languages are possible.
 
+Function labels (short and long) are localized by function symbol; see
+[Functions and execution](Functions-and-Execution.md).
+
 ## Numeric formats
 
 Supported number formats include:
