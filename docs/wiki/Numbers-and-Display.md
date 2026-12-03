@@ -59,13 +59,13 @@ Other domains to consider:
 ## Open questions
 
 - Is double enough, or do some calculators need decimal arithmetic (for
-  example, through a maintained decimal library) to match base-ten devices?
-- Is the arithmetic precision a property of each calculator?
+  example, through a maintained decimal library) to match base-ten devices? ([#29](https://github.com/tyohDeveloper/multiCalc/issues/29))
+- Is the arithmetic precision a property of each calculator? ([#30](https://github.com/tyohDeveloper/multiCalc/issues/30))
 - Which display modes does each calculator offer, and what does
   "integer-like" display mean exactly (fixed with zero decimals, or integer
-  mode)?
+  mode)? ([#31](https://github.com/tyohDeveloper/multiCalc/issues/31))
 - Do integer, hexadecimal, and octal functions use a fixed word size (for
-  example, 32 or 64 bits) and signed or unsigned values, or `BigInt`?
-- Which of the other domains are in scope, and for which tier?
+  example, 32 or 64 bits) and signed or unsigned values, or `BigInt`? ([#32](https://github.com/tyohDeveloper/multiCalc/issues/32))
+- Which of the other domains are in scope, and for which tier? ([#33](https://github.com/tyohDeveloper/multiCalc/issues/33))
 
 [Home](Home.md)

@@ -30,6 +30,16 @@ See the [Data and persistence](../wiki/Data-and-Persistence.md) wiki page.
 - [#27](https://github.com/tyohDeveloper/multiCalc/issues/27): Should users be told when a file is ignored?
 - [#28](https://github.com/tyohDeveloper/multiCalc/issues/28): Can browser storage be used as a cache alongside download/upload?
 
+### Numbers and display
+
+See the [Numbers and display](../wiki/Numbers-and-Display.md) wiki page.
+
+- [#29](https://github.com/tyohDeveloper/multiCalc/issues/29): Is double enough, or is decimal arithmetic needed?
+- [#30](https://github.com/tyohDeveloper/multiCalc/issues/30): Is arithmetic precision a property of each calculator?
+- [#31](https://github.com/tyohDeveloper/multiCalc/issues/31): Which display modes does each calculator offer?
+- [#32](https://github.com/tyohDeveloper/multiCalc/issues/32): How do integer, hexadecimal, and octal functions handle word size and sign?
+- [#33](https://github.com/tyohDeveloper/multiCalc/issues/33): Which additional function domains are in scope, and for which tier?
+
 ### Localization
 
 See the [Localization](../wiki/Localization.md) wiki page.
@@ -65,6 +75,7 @@ See the [Device emulation](../wiki/Device-Emulation.md) wiki page.
 
 - Concepts and background: [wiki](../wiki/Home.md).
 - Data and persistence: [Data and persistence](../wiki/Data-and-Persistence.md) wiki page; issues labeled `persistence`.
+- Numbers and display: [Numbers and display](../wiki/Numbers-and-Display.md) wiki page; issues labeled `numerics`.
 - Localization: [Localization](../wiki/Localization.md) wiki page; issues labeled `localization`.
 - Function definitions: [Functions and execution](../wiki/Functions-and-Execution.md) wiki page; issues labeled `functions`.
 - Draft requirements: issue [#5](https://github.com/tyohDeveloper/multiCalc/issues/5).
