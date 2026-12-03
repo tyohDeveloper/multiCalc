@@ -60,6 +60,7 @@ local to multiCalc.
 | A question's discussion and resolution | Its GitHub issue |
 | Data structure | The schemas |
 | Status, standards pointer, contributing, license | This README |
+| Dated record of changes | CHANGELOG.md |
 
 By contributing, you agree that your contributions are licensed under the
 project's MIT License.
