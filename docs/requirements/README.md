@@ -35,6 +35,11 @@ Agreed requirements. Numbers match the drafts in issue #5.
   only. Whether each is included depends on the scope questions
   ([#63](https://github.com/tyohDeveloper/multiCalc/issues/63)): user effort
   against quality of result, and whether another tool does it better.
+- **R11. Device-modeled calculators:** over time, calculators modeled on the
+  HP Prime G2, TI-Nspire CX II CAS, HP 42 series, and HP 12 series. How
+  faithful each is ([#6](https://github.com/tyohDeveloper/multiCalc/issues/6)), and which of their features are included
+  ([#68](https://github.com/tyohDeveloper/multiCalc/issues/68)), depend on the emulation and scope questions.
+- **R12. More devices:** other major manufacturers and models may be added.
 
 ## Aspirations
 
