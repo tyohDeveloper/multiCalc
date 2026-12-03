@@ -47,6 +47,22 @@ There are two kinds of function:
 - **Entry functions:** append to the input field instead of running. Character,
   digit, delete, and parenthesis keys are entry functions.
 
+## Errors
+
+**Decision** (#41, in part): when an operation fails, whether it would produce
+a non-finite value (NaN or ±∞, which is never stored) or it hits a domain
+error or division by zero:
+
+- **The stack is restored.** The stack and LAST X stay exactly as they were
+  before the operation, so the user loses no inputs and can correct them.
+- **The error must be seen.** The message stays on the display, and the next
+  key press only dismisses it: that key doesn't run, so a typed digit doesn't
+  appear. A user entering numbers heads down can't continue past an error
+  without noticing.
+- **More than one signal:** the message, a display indicator, and a tint,
+  never color alone, with the error announced to screen readers. A calculator
+  may add an optional sound or vibration.
+
 ## Function definitions
 
 Functions are data-defined, most likely in JSON files. Each function has:
