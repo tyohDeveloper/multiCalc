@@ -1,0 +1,9 @@
+# multiCalc documentation
+
+multiCalc is a tool for rapidly creating web calculators. It is in
+pre-development: this site holds concepts, aspirations, and open questions, not
+designs or decisions.
+
+- [Wiki](wiki/Home.md): concepts, background, and open questions.
+- [Requirements](requirements/README.md): aspirations now; requirements as they develop.
+- [Repository](https://github.com/tyohDeveloper/multiCalc) and [issues](https://github.com/tyohDeveloper/multiCalc/issues).
