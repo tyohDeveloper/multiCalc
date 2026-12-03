@@ -35,6 +35,23 @@ or wraparound) is outside it; [ISO/IEC 10967](https://en.wikipedia.org/wiki/ISO/
 (Language Independent Arithmetic) is one standard that covers integer
 arithmetic.
 
+### Binary types
+
+**Decision:** binary types are at least 64 bits, for both integers and floating
+point. 32-bit types are not supported.
+
+- **Floating point:** IEEE 754 binary64 (double), which is JavaScript's number
+  type.
+- **Integers:** 64-bit integers need `BigInt` in JavaScript, because ordinary
+  numbers are exact only up to 2⁵³ − 1. `BigInt.asIntN(64, …)` and
+  `BigInt.asUintN(64, …)` give signed and unsigned 64-bit wraparound.
+- **Extended precision:** 80-bit
+  [extended precision](https://en.wikipedia.org/wiki/Extended_precision) (often stored in 96 or 128
+  bits) would be supported only if it fit naturally in JavaScript. It doesn't:
+  JavaScript has no extended-precision type. It is therefore not supported.
+
+Base-ten integers and base-ten floating point are open questions.
+
 ### Precision and accuracy
 
 Both matter, and they are different:
@@ -70,8 +87,13 @@ Integer math can handle overflow in different ways:
 - **Saturation:** the result sticks at the largest or smallest value
   ([saturation arithmetic](https://en.wikipedia.org/wiki/Saturation_arithmetic)).
 - **Wraparound (rollover):** the result wraps modulo the word size, signed or
-  unsigned. JavaScript supports this for 32-bit values and, through
-  `BigInt.asIntN` and `BigInt.asUintN`, for any word size.
+  unsigned. JavaScript supports this for 64-bit and larger word sizes through
+  `BigInt.asIntN` and `BigInt.asUintN`.
+
+Which behavior applies is an open question. Both might be offered as separate
+functions, for example a wrapping and a saturating version of integer
+multiplication. Floating point is different: IEEE 754 defines its overflow
+behavior.
 
 ## Display
 
@@ -113,15 +135,15 @@ Other domains to consider:
 
 ## Open questions
 
-- Is decimal supported, and is double enough, or do some calculators need decimal arithmetic (for
+- Are base-ten integers and/or base-ten floating point supported, and is double enough, or do some calculators need decimal arithmetic (for
   example, through a maintained decimal library) to match base-ten devices? ([#29](https://github.com/tyohDeveloper/multiCalc/issues/29))
 - Is the arithmetic precision a property of each calculator? ([#30](https://github.com/tyohDeveloper/multiCalc/issues/30))
 - Which display modes does each calculator offer, and what does
   "integer-like" display mean exactly (fixed with zero decimals, or integer
   mode)? ([#31](https://github.com/tyohDeveloper/multiCalc/issues/31))
-- Do integer, hexadecimal, and octal functions use a fixed word size (for
-  example, 32 or 64 bits) and signed or unsigned values, or `BigInt`, and is overflow saturated or
-  wrapped? ([#32](https://github.com/tyohDeveloper/multiCalc/issues/32))
+- Beyond the 64-bit minimum, which integer word sizes are offered, signed or
+  unsigned, and is overflow saturated, wrapped, or offered both ways as
+  separate functions? ([#32](https://github.com/tyohDeveloper/multiCalc/issues/32))
 - Which of the other domains are in scope, and for which tier? ([#33](https://github.com/tyohDeveloper/multiCalc/issues/33))
 - How are NaN, sNaN, infinities, and signed zero treated? ([#34](https://github.com/tyohDeveloper/multiCalc/issues/34))
 - Are IEEE 754 exception flags and rounding modes needed? ([#35](https://github.com/tyohDeveloper/multiCalc/issues/35))
