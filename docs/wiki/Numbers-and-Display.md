@@ -12,11 +12,17 @@
 
 ### Base-ten arithmetic
 
-Many calculators use base-ten (decimal) arithmetic internally. Binary doubles
-can't represent many decimal fractions exactly: in JavaScript, `0.1 + 0.2` is
-`0.30000000000000004`. A calculator that emulates a decimal device may
-therefore give different results from the device unless decimal arithmetic is
-used.
+Many calculators use base-ten (decimal) arithmetic internally; at least some HP
+calculators do, for example the HP 48 series with 12 BCD digits
+([Wikipedia: HP 48 series](https://en.wikipedia.org/wiki/HP_48_series)). Binary
+doubles can't represent many decimal fractions exactly: in JavaScript,
+`0.1 + 0.2` is `0.30000000000000004`.
+
+**Decision** ([#29](https://github.com/tyohDeveloper/multiCalc/issues/29)): multiCalc does not use base-ten floating
+point. IEEE 754 binary arithmetic is used for all floating-point functions,
+above the behavior of any particular calculator. That gives the least
+astonishment between calculators, even where an emulated device would have
+computed in decimal.
 
 ## Standards
 
@@ -25,10 +31,11 @@ used.
 rounding, and exceptions. Where IEEE gives definitions or recommendations,
 those are followed.
 
-Adopting IEEE 754 does not settle everything. These remain open: decimal
-support, arbitrary precision (bignum), and base-ten behavior. IEEE 754 itself
-defines decimal formats as well as binary ones (for example,
-[decimal64](https://en.wikipedia.org/wiki/Decimal64_floating-point_format)).
+IEEE 754 binary (binary64) is followed above any particular calculator's
+behavior. IEEE 754 also defines decimal formats (for example,
+[decimal64](https://en.wikipedia.org/wiki/Decimal64_floating-point_format));
+multiCalc does not use them. Arbitrary precision (bignum) is still open
+([#37](https://github.com/tyohDeveloper/multiCalc/issues/37)).
 
 IEEE 754 covers floating point only. Integer overflow behavior (saturation
 or wraparound) is outside it; [ISO/IEC 10967](https://en.wikipedia.org/wiki/ISO/IEC_10967)
@@ -37,8 +44,10 @@ arithmetic.
 
 ### Binary types
 
-**Decision:** binary types are at least 64 bits, for both integers and floating
-point. 32-bit types are not supported.
+**Decision:** binary types are 64 bits by default, for both integers and
+floating point. Other integer word sizes (32, 16, 8, and 4 bits) might be
+added, but are near the bottom of the desired requirements. This replaces the
+earlier decision that 32-bit types are not supported.
 
 - **Floating point:** IEEE 754 binary64 (double), which is JavaScript's number
   type.
@@ -50,7 +59,6 @@ point. 32-bit types are not supported.
   bits) would be supported only if it fit naturally in JavaScript. It doesn't:
   JavaScript has no extended-precision type. It is therefore not supported.
 
-Base-ten integers and base-ten floating point are open questions.
 
 ### Precision and accuracy
 
@@ -95,6 +103,63 @@ functions, for example a wrapping and a saturating version of integer
 multiplication. Floating point is different: IEEE 754 defines its overflow
 behavior.
 
+## Datatypes
+
+**Decision:** four datatypes: real, complex (imaginary), integer, and
+character. In order of importance:
+
+1. **Real:** IEEE 754 binary64, including NaN and ±∞.
+2. **Complex:** IEEE 754 binary64 real and imaginary parts, including NaN and
+   ±∞.
+3. **Signed integer:** 64 bits.
+4. **Hexadecimal integer notation:** digits `0`–`9` and `a`–`f`.
+5. **Character:** alphanumeric strings.
+6. **Saturated integer:** 64 bits.
+
+It's fine to start with the simpler datatypes in this order, but the
+infrastructure must allow the later datatypes to be added without massive
+refactoring.
+
+### Type rules
+
+- **Real in, real out,** with exceptions such as `√(−1)`, governed by the
+  complex-results setting.
+- **Complex in, complex out,** even when the imaginary part is zero.
+- **Conversion** between real and complex will eventually be handled by
+  softkeys.
+
+### Special values
+
+- NaN, +∞, −∞, and signed zero apply to real and complex floating point.
+- **Result only:** they appear only as results. There is no way to enter
+  them.
+- **Signalling NaN** isn't needed unless programming is supported, which is
+  unlikely ([#34](https://github.com/tyohDeveloper/multiCalc/issues/34)).
+
+### Integers
+
+**Decision** ([#32](https://github.com/tyohDeveloper/multiCalc/issues/32)): integers support signed and unsigned values, and
+both wraparound (rollover) and saturated arithmetic. 64-bit is the size for
+all integers; smaller sizes are low priority (see
+[Binary types](#binary-types)). Decimal and hexadecimal notation are
+supported; octal seems unlikely.
+
+### Characters
+
+- **Unicode only here:** converting between an integer and a character, one
+  character at a time, through UTF-8, UTF-16, or UTF-32, is possible but beyond
+  the current requirements. It is the only place Unicode would be supported.
+- **Font coverage:** as the Unicode Explorer showed, not every glyph is
+  supported by the system font.
+- **Keys:** letter keys enter only `A`–`Z`.
+
+### Memory
+
+Memory registers are a desired feature. Store and recall are the only
+operations on them. More complex operations (for example, complex matrix
+operations) would come only if matrices are ever supported, which is
+unlikely.
+
 ## Complex numbers
 
 Complex (imaginary) arithmetic is supported alongside standard real math.
@@ -128,8 +193,9 @@ complex math on calculators that use it.
 
 ## Angles
 
-**Decision:** angles are in radians or degrees. Degrees are decimal;
-degrees-minutes-seconds is not supported. Whether gradians are needed is open
+**Decision:** angles are in radians or decimal degrees, as a global setting for
+real and complex values. Degrees-minutes-seconds is not supported. The angle
+setting is a display and data-entry matter, not a datatype. Whether gradians are needed is open
 ([#65](https://github.com/tyohDeveloper/multiCalc/issues/65)).
 
 ## Display
@@ -140,8 +206,9 @@ degrees-minutes-seconds is not supported. Whether gradians are needed is open
   `roundingMode: "halfEven"`, which rounds `2.5` to `2` and `3.5` to `4`
   ([MDN: Intl.NumberFormat](https://developer.mozilla.org/en-US/docs/Web/JavaScript/Reference/Global_Objects/Intl/NumberFormat/NumberFormat)).
 - **Variable precision:** the number of displayed digits is adjustable.
-- **Display modes:** scientific, integer-like, and engineering displays are
-  all possible. `Intl.NumberFormat` provides scientific and engineering
+- **Display modes:** real and complex values support integer-like,
+  scientific, and engineering notation. Engineering may be a display-only
+  matter. `Intl.NumberFormat` provides scientific and engineering
   notation and the localized number formats (US, Indian, EU, Swiss).
 
 Rounding applies to the stored binary value, which is often not exactly the
@@ -150,42 +217,28 @@ it rounds to `2.67` under any rounding rule.
 
 ## Function domains
 
-Functions work on different kinds of values:
+A function's domain lists the datatypes it accepts (see [Datatypes](#datatypes)):
+for example, sine accepts real and complex values, and modulo accepts
+integers ([#33](https://github.com/tyohDeveloper/multiCalc/issues/33)).
 
-- **Floating point:** for example, sine.
-- **Integer:** for example, modulo.
-- **Hexadecimal and octal:** base-specific entry and display.
-- **Character:** for example, character codes.
-
-Other domains to consider:
-
-- binary (base 2) and bitwise logic
-- complex numbers
-- fractions
-- dates and times
-- units of measure
-- vectors, matrices, and lists
-- statistics
-- financial (time value of money)
-- symbolic (CAS)
-- strings
+Other kinds of values considered earlier (fractions, dates and times, units of
+measure, vectors and matrices, statistics, financial, symbolic) are not
+datatypes. Whether any of them belongs in a calculator is a scope question
+([Scope](Scope.md)).
 
 ## Open questions
 
-- Are base-ten integers and/or base-ten floating point supported, and is double enough, or do some calculators need decimal arithmetic (for
-  example, through a maintained decimal library) to match base-ten devices? ([#29](https://github.com/tyohDeveloper/multiCalc/issues/29))
-- Is the arithmetic precision a property of each calculator? ([#30](https://github.com/tyohDeveloper/multiCalc/issues/30))
 - Which display modes does each calculator offer, and what does
   "integer-like" display mean exactly (fixed with zero decimals, or integer
   mode)? ([#31](https://github.com/tyohDeveloper/multiCalc/issues/31))
-- Beyond the 64-bit minimum, which integer word sizes are offered, signed or
-  unsigned, and is overflow saturated, wrapped, or offered both ways as
-  separate functions? ([#32](https://github.com/tyohDeveloper/multiCalc/issues/32))
-- Which of the other domains are in scope, and for which tier? ([#33](https://github.com/tyohDeveloper/multiCalc/issues/33))
-- How are NaN, sNaN, infinities, and signed zero treated? ([#34](https://github.com/tyohDeveloper/multiCalc/issues/34))
+- How are NaN, infinities, and signed zero displayed? ([#34](https://github.com/tyohDeveloper/multiCalc/issues/34))
 - Are IEEE 754 exception flags and rounding modes needed? ([#35](https://github.com/tyohDeveloper/multiCalc/issues/35))
 - What precision limits apply, and how are they shown? ([#36](https://github.com/tyohDeveloper/multiCalc/issues/36))
 - Is arbitrary-precision (bignum) arithmetic supported? ([#37](https://github.com/tyohDeveloper/multiCalc/issues/37))
 - Are gradians needed as an angle unit? ([#65](https://github.com/tyohDeveloper/multiCalc/issues/65))
+- How does the angle setting work as a display and entry matter: are values
+  stored in radians and converted at entry and display, and how does a
+  function such as cosine know its input is an angle? ([#78](https://github.com/tyohDeveloper/multiCalc/issues/78))
+- Is the character datatype a single character or a string? ([#79](https://github.com/tyohDeveloper/multiCalc/issues/79))
 
 [Home](Home.md)

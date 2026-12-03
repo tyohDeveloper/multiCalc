@@ -13,7 +13,8 @@ Other major manufacturers and models may be added.
 
 - Fidelity: faithful emulation or device-inspired? ([#6](https://github.com/tyohDeveloper/multiCalc/issues/6))
 - Original firmware or clean-room reimplementation? ([#7](https://github.com/tyohDeveloper/multiCalc/issues/7))
-- Device precision or higher precision? ([#8](https://github.com/tyohDeveloper/multiCalc/issues/8))
+- Device precision or higher precision? Decided: IEEE 754 binary64 above any
+  device ([#8](https://github.com/tyohDeveloper/multiCalc/issues/8))
 - Faithful keyboard and display layout or adaptive layout? ([#9](https://github.com/tyohDeveloper/multiCalc/issues/9))
 - Which model variants are in scope? ([#10](https://github.com/tyohDeveloper/multiCalc/issues/10))
 - Program and data compatibility with real devices ([#11](https://github.com/tyohDeveloper/multiCalc/issues/11))

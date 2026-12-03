@@ -24,9 +24,13 @@ Green is the single top shift: a key that has only one top shift uses green,
 centered, instead of magenta and cyan.
 
 Keys also have a numeric function, used during number entry (see
-[Shift decisions](#shift-decisions)). Entry functions append to the X
-register: typing a digit appends the digit, and the alpha function appends its
-character.
+[Shift decisions](#shift-decisions)). Entry functions append to the input field rather than running a stack
+function: typing a digit appends the digit, and the alpha function appends its
+character (see [Function kinds](Functions-and-Execution.md#function-kinds)).
+
+**Key characters:** letter keys enter only `A`–`Z`. Hexadecimal digits are
+`0`–`9` and `a`–`f`. Unicode is supported only through character conversion
+(see [Numbers and display](Numbers-and-Display.md#characters)).
 
 ## Shift behavior
 
@@ -182,7 +186,7 @@ through the ALPHA menu on the top-row softkeys, into a separate ALPHA register
   ([HP 12C user's guide](https://literature.hpcalc.org/official/hp12c-ug-en.pdf)).
 - **Numeric function** ([#48](https://github.com/tyohDeveloper/multiCalc/issues/48)): the character a key adds to the X
   register during number entry: `0`–`9`, the decimal point, exponent entry,
-  and `A`–`F` in hexadecimal. It is not a shift state. It is kept separate
+  and `a`–`f` in hexadecimal. It is not a shift state. It is kept separate
   from the main function so a key can enter a digit in one number base and run
   a function otherwise. For the `0`–`9` keys it is usually the same as the
   main function. Digits that aren't valid in the current base (for example,
@@ -200,5 +204,6 @@ through the ALPHA menu on the top-row softkeys, into a separate ALPHA register
 - Which soft-shift sets are there, and are they defined per calculator? ([#56](https://github.com/tyohDeveloper/multiCalc/issues/56))
 - How does the user move between soft-shift sets and leave them? ([#57](https://github.com/tyohDeveloper/multiCalc/issues/57))
 - How does the key face show the function that will run: changed text, a highlighted legend, or another cue? ([#58](https://github.com/tyohDeveloper/multiCalc/issues/58))
+- Can the user type with the device keyboard and use copy and paste? ([#80](https://github.com/tyohDeveloper/multiCalc/issues/80))
 
 [Home](Home.md)

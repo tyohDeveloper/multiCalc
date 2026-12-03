@@ -24,6 +24,15 @@ operations.
 The working assumption is that a function's meaning (its inputs, results, and
 behavior) is separate from how a particular calculator lets the user enter it.
 
+## Function kinds
+
+There are two kinds of function:
+
+- **Stack functions:** take their inputs from the stack and push their results
+  (push, pop, execute). Most functions are this kind.
+- **Entry functions:** append to the input field instead of running. Character,
+  digit, delete, and parenthesis keys are entry functions.
+
 ## Function definitions
 
 Functions are data-defined, most likely in JSON files. Each function has:
@@ -110,5 +119,6 @@ X and Y registers and returns their sum:
 - How are effects on memory, other functions, and the display described? ([#26](https://github.com/tyohDeveloper/multiCalc/issues/26))
 - Is a calculator-function reference resolved by symbol, and can references
   form loops? ([#42](https://github.com/tyohDeveloper/multiCalc/issues/42))
+- How are entry functions described in the function schema? ([#81](https://github.com/tyohDeveloper/multiCalc/issues/81))
 
 [Home](Home.md)
