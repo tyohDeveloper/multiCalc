@@ -4,10 +4,18 @@
   "title": "multiCalc function",
   "description": "One function, one file. Labels live in the locale files, keyed by symbol. The code that runs it lives in the binding file, keyed by symbol. Draft.",
   "type": "object",
-  "required": ["schemaVersion", "symbol", "stack"],
+  "required": [
+    "schemaVersion",
+    "symbol",
+    "stack"
+  ],
   "properties": {
-    "schemaVersion": { "$ref": "common.schema.json#/$defs/schemaVersion" },
-    "symbol": { "$ref": "common.schema.json#/$defs/symbol" },
+    "schemaVersion": {
+      "$ref": "common.schema.json#/$defs/schemaVersion"
+    },
+    "symbol": {
+      "$ref": "common.schema.json#/$defs/symbol"
+    },
     "description": {
       "description": "Link to a standard description, such as a Wikipedia article.",
       "type": "string",
@@ -16,10 +24,19 @@
     "stack": {
       "description": "Stack effect in RPN terms; infix calculators reuse the concept.",
       "type": "object",
-      "required": ["consumes", "pushes"],
+      "required": [
+        "consumes",
+        "pushes"
+      ],
       "properties": {
-        "consumes": { "type": "integer", "minimum": 0 },
-        "pushes": { "type": "integer", "minimum": 0 },
+        "consumes": {
+          "type": "integer",
+          "minimum": 0
+        },
+        "pushes": {
+          "type": "integer",
+          "minimum": 0
+        },
         "notation": {
           "description": "Optional informal description, for example (push stack (+ (pop stack) (pop stack))). Non-normative.",
           "type": "string"
@@ -28,14 +45,27 @@
       "additionalProperties": false
     },
     "domain": {
-      "description": "Kind of values the function works on.",
-      "type": "string",
-      "enum": ["floating", "integer", "base-n", "character", "complex", "any"]
+      "description": "Kinds of values the function accepts. List every kind that applies.",
+      "type": "array",
+      "minItems": 1,
+      "uniqueItems": true,
+      "items": {
+        "type": "string",
+        "enum": [
+          "floating",
+          "integer",
+          "base-n",
+          "character",
+          "complex"
+        ]
+      }
     },
     "effects": {
       "description": "Effects beyond the stack. The set of effect kinds is open (issue #26).",
       "type": "array",
-      "items": { "type": "string" },
+      "items": {
+        "type": "string"
+      },
       "uniqueItems": true
     }
   },

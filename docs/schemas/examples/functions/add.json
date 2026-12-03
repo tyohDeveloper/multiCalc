@@ -2,6 +2,14 @@
   "schemaVersion": 1,
   "symbol": "+",
   "description": "https://en.wikipedia.org/wiki/Addition",
-  "stack": { "consumes": 2, "pushes": 1, "notation": "(push stack (+ (pop stack) (pop stack)))" },
-  "domain": "any"
+  "stack": {
+    "consumes": 2,
+    "pushes": 1,
+    "notation": "(push stack (+ (pop stack) (pop stack)))"
+  },
+  "domain": [
+    "floating",
+    "integer",
+    "complex"
+  ]
 }
