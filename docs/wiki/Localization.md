@@ -16,7 +16,7 @@ Languages are identified by tags such as `en`. Regional variants such as
 `en-us` sit under their base language, and other languages are possible.
 
 Function labels (short and long) are localized by function symbol; see
-[Functions and execution](Functions-and-Execution.md).
+Functions and execution.
 
 ## Numeric formats
 
@@ -44,10 +44,10 @@ These are examples to learn from, not decisions for multiCalc.
 
 ## Open questions
 
-- How are localizations added or changed? ([#18](https://github.com/tyohDeveloper/multiCalc/issues/18))
-- Is the number format independent of the language? ([#19](https://github.com/tyohDeveloper/multiCalc/issues/19))
-- Does number entry follow the number format, or only display? ([#20](https://github.com/tyohDeveloper/multiCalc/issues/20))
-- How do device settings interact with the user's locale? ([#21](https://github.com/tyohDeveloper/multiCalc/issues/21))
-- Which date and time features do calculators need? ([#22](https://github.com/tyohDeveloper/multiCalc/issues/22))
+- How are localizations added or changed? (#18)
+- Is the number format independent of the language? (#19)
+- Does number entry follow the number format, or only display? (#20)
+- How do device settings interact with the user's locale? (#21)
+- Which date and time features do calculators need? (#22)
 
 [Home](Home.md)

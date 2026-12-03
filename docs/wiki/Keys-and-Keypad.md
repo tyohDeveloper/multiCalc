@@ -24,13 +24,13 @@ Green is the single top shift: a key that has only one top shift uses green,
 centered, instead of magenta and cyan.
 
 Keys also have a numeric function, used during number entry (see
-[Shift decisions](#shift-decisions)). Entry functions append to the input field rather than running a stack
+Shift decisions). Entry functions append to the input field rather than running a stack
 function: typing a digit appends the digit, and the alpha function appends its
-character (see [Function kinds](Functions-and-Execution.md#function-kinds)).
+character (see Function kinds (Functions and execution)).
 
 **Key characters:** letter keys enter only `A`–`Z`. Hexadecimal digits are
-under [Datatypes](Numbers-and-Display.md#datatypes). Unicode is supported only through character conversion
-(see [Numbers and display](Numbers-and-Display.md#characters)).
+under Datatypes (Numbers and display). Unicode is supported only through character conversion
+(see Numbers and display).
 
 ## Shift behavior
 
@@ -123,13 +123,13 @@ A proposal for HP 42S and HP 48G style softkeys only. Not yet agreed.
 
 - **Menus as a separate layer:** on the HP 48G, a menu stays open while alpha
   is on, and the menu keys type letters. That conflicts with the decision that
-  at most one sticky shift is active ([#47](https://github.com/tyohDeveloper/multiCalc/issues/47)). The proposal treats an open
+  at most one sticky shift is active (#47). The proposal treats an open
   menu as its own layer: at most one menu, one sticky shift, and one one-shot
   shift at a time.
 - **Schema:** the draft key schema's per-key `softSets` would be replaced by
   menu files, so key files stay unchanged when menus change.
 
-Related questions: [#55](https://github.com/tyohDeveloper/multiCalc/issues/55), [#56](https://github.com/tyohDeveloper/multiCalc/issues/56), [#57](https://github.com/tyohDeveloper/multiCalc/issues/57).
+Related questions: #55, #56, #57.
 
 ## Key shapes and layout
 
@@ -158,50 +158,50 @@ through the ALPHA menu on the top-row softkeys, into a separate ALPHA register
 
 ## Shift decisions
 
-- **Combining** ([#47](https://github.com/tyohDeveloper/multiCalc/issues/47)): at most one sticky shift and one one-shot
+- **Combining** (#47): at most one sticky shift and one one-shot
   shift can be active together. A one-shot shift applies on top of a sticky
   shift for one key press, for example alpha plus magenta for a lowercase
   letter. Two one-shot shifts never combine: selecting a second one replaces
   the first. Each combination is a named state in a key's data (for example,
   `alpha+magenta`); a key that doesn't define it has no function in that
   state.
-- **No function in a state** ([#49](https://github.com/tyohDeveloper/multiCalc/issues/49)): the key is blank and visibly
+- **No function in a state** (#49): the key is blank and visibly
   disabled. Pressing it does nothing except clear a one-shot shift, consistent
   with one-shot shifts reverting after any key press. It never falls back to
   the unshifted function.
-- **Showing the state** ([#50](https://github.com/tyohDeveloper/multiCalc/issues/50)): three signals together, so color is
+- **Showing the state** (#50): three signals together, so color is
   never the only one: the key face showing what will run, an indicator in the
   display area naming the shift (for example, `MAG` or `α`), and a keypad tint
   as a secondary cue. Shift changes are announced to screen readers.
-- **Persistence** ([#51](https://github.com/tyohDeveloper/multiCalc/issues/51)): whether a shift is one-shot or sticky is a
+- **Persistence** (#51): whether a shift is one-shot or sticky is a
   property of each shift in the calculator's data. Pressing an active shift's
   key turns it off. Selecting a different shift of the same kind replaces it.
   A one-shot shift selected while a sticky shift is on applies for one key,
   then the sticky shift resumes. HP 48-style alpha (once for one key, twice to
   lock) may be added later as a device-specific option.
-- **Black shift** ([#48](https://github.com/tyohDeveloper/multiCalc/issues/48)): an ordinary shift whose legend is centered
+- **Black shift** (#48): an ordinary shift whose legend is centered
   under the key (formerly called the bottom function). It has its own shift
   key, is one-shot by default, and follows all the other shift decisions. Device precedent: the HP 12C's
   blue `g` functions, printed on the lower face of each key
   ([HP 12C user's guide](https://literature.hpcalc.org/official/hp12c-ug-en.pdf)).
-- **Numeric function** ([#48](https://github.com/tyohDeveloper/multiCalc/issues/48)): the character a key adds to the X
+- **Numeric function** (#48): the character a key adds to the X
   register during number entry: `0`–`9`, the decimal point, exponent entry,
   and `a`–`f` in hexadecimal. It is not a shift state. It is kept separate
   from the main function so a key can enter a digit in one number base and run
   a function otherwise. For the `0`–`9` keys it is usually the same as the
   main function. Digits that aren't valid in the current base (for example,
   `8` and `9` in octal) are blank and disabled, like any key with no function
-  ([#49](https://github.com/tyohDeveloper/multiCalc/issues/49)).
+  (#49).
 
 ## Open questions
 
-- Does alpha entry go to the X register or a separate alpha register? ([#52](https://github.com/tyohDeveloper/multiCalc/issues/52))
-- How are key shapes and positions described in data? ([#53](https://github.com/tyohDeveloper/multiCalc/issues/53))
-- Where does the plain shifted legend appear? ([#54](https://github.com/tyohDeveloper/multiCalc/issues/54))
-- Which shifts does a soft shift replace? ([#55](https://github.com/tyohDeveloper/multiCalc/issues/55))
-- Which soft-shift sets are there? ([#56](https://github.com/tyohDeveloper/multiCalc/issues/56))
-- How does the user move between soft-shift sets? ([#57](https://github.com/tyohDeveloper/multiCalc/issues/57))
-- How does the key face show the function that will run? ([#58](https://github.com/tyohDeveloper/multiCalc/issues/58))
-- Can the user type with the device keyboard and use copy and paste? ([#80](https://github.com/tyohDeveloper/multiCalc/issues/80))
+- Does alpha entry go to the X register or a separate alpha register? (#52)
+- How are key shapes and positions described in data? (#53)
+- Where does the plain shifted legend appear? (#54)
+- Which shifts does a soft shift replace? (#55)
+- Which soft-shift sets are there? (#56)
+- How does the user move between soft-shift sets? (#57)
+- How does the key face show the function that will run? (#58)
+- Can the user type with the device keyboard and use copy and paste? (#80)
 
 [Home](Home.md)

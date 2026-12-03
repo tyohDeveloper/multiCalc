@@ -2,7 +2,7 @@
 
 multiCalc's agreed requirements. Requirements are discovered through the
 process, not written up front. The first drafts were collected in
-[issue #5](https://github.com/tyohDeveloper/multiCalc/issues/5), now closed. New requirements are proposed in their own
+issue #5, now closed. New requirements are proposed in their own
 issues and are added here only after they are discussed and agreed on.
 
 ## Requirements
@@ -30,19 +30,50 @@ Agreed requirements. R1–R12 match the drafts in issue #5.
 - **R10. Advanced features only where they earn their place:** memory,
   programming, file I/O, and graphing are possible for advanced calculators
   only. Whether each is included depends on the scope questions
-  ([#63](https://github.com/tyohDeveloper/multiCalc/issues/63)): user effort
+  (#63): user effort
   against quality of result, and whether another tool does it better.
 - **R11. Device-modeled calculators:** over time, calculators modeled on the
   HP Prime G2, TI-Nspire CX II CAS, HP 42 series, and HP 12 series. How
-  faithful each is ([#6](https://github.com/tyohDeveloper/multiCalc/issues/6)), and which of their features are included
-  ([#68](https://github.com/tyohDeveloper/multiCalc/issues/68)), depend on the emulation and scope questions.
+  faithful each is (#6), and which of their features are included
+  (#68), depend on the emulation and scope questions.
 - **R12. More devices:** other major manufacturers and models may be added.
 - **R13. Calculator selection (medium priority):** multiCalc offers multiple
   calculators, and the user can switch between them on the fly. See
-  [Calculator selection](../wiki/Calculator-Selection.md).
+  Calculator selection.
+
+## Priorities
+
+Each requirement and decision task has a priority in two layers:
+
+1. **What it supports:** the datatype or feature it belongs to, in the order
+   set on the Numbers and display
+   wiki page (real, then complex, and so on). Work for an earlier datatype
+   comes before work for a later one.
+2. **Level,** within that layer:
+
+| Level | Label |
+|---|---|
+| Must | `priority: must` |
+| High | `priority: high` |
+| Medium | `priority: medium` |
+| Nice to have | `priority: nice to have` |
+| Low | `priority: low` |
+| Very low | `priority: very low` |
+| Almost certainly never | `priority: almost never` |
+
+An item's level is recorded once: as its issue's label, or, for an agreed
+requirement, beside it above.
+
+## Dependencies
+
+Decisions should form a directed acyclic graph (DAG) where possible: a
+decision depends only on decisions that can be made before it, so they can be
+worked through in order. A cycle isn't forbidden, but it should be noticed and
+broken where it can be. Dependencies are recorded once, as GitHub's "blocked
+by" relationships between issues, not in the text.
 
 ## Decisions and open questions
 
 Decisions, directions, and open questions are kept on the topic pages of the
-[wiki](../wiki/Home.md), not here. When one is agreed as a requirement, it is
+wiki, not here. When one is agreed as a requirement, it is
 added above and removed from its wiki page.

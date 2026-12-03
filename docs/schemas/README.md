@@ -19,4 +19,4 @@ carries a `schemaVersion`.
 [`examples/`](examples) holds sample files that validate against these
 schemas. They are illustrations, not a calculator.
 
-See [Calculator definition](../wiki/Calculator-Definition.md) for the concepts and decisions.
+See Calculator definition for the concepts and decisions.

@@ -5,7 +5,7 @@ repository so it has version history and is reviewed through pull requests
 alongside the code and requirements.
 
 For status and the engineering standards pointer, see the
-[README](https://github.com/tyohDeveloper/multiCalc#readme).
+README.
 
 ## Pages
 

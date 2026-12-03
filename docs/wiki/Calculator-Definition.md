@@ -1,6 +1,6 @@
 # Calculator definition
 
-Related: [#45](https://github.com/tyohDeveloper/multiCalc/issues/45).
+Related: #45.
 
 Most of a calculator is defined in data, not code. Data files describe the
 functions, the keys, the key layout, and most of the calculator's appearance.
@@ -9,10 +9,10 @@ The application builds each calculator from these data structures at runtime.
 ## What is data-defined
 
 - **Function library:** a fairly large library of functions, each completely
-  defined in data (see [Functions and execution](Functions-and-Execution.md)).
+  defined in data (see Functions and execution).
   There may be hundreds of function files.
 - **Keys:** each key lists the functions it supports in its unshifted and
-  shifted states (see [Keys and keypad](Keys-and-Keypad.md)). Keys are one of
+  shifted states (see Keys and keypad). Keys are one of
   two kinds:
   - **Function keys:** run a function that uses only the stack or operating
     registers.
@@ -53,7 +53,7 @@ file, so no single file becomes intractably large:
   are never mixed in one file.
 - **One file per key.** Keys are already complex enough.
 - **Rows reference keys, and the calculator references rows.** This may change
-  if keys of different heights need a grid instead ([#53](https://github.com/tyohDeveloper/multiCalc/issues/53)), but the concept is
+  if keys of different heights need a grid instead (#53), but the concept is
   the same: each level references the one below by symbol.
 - **One binding file** for all symbol-to-code links.
 
@@ -62,14 +62,14 @@ straightforward. Whether the runtime loads each file separately or the files
 are merged at build time is an optimization question; see the open questions
 below.
 
-Draft schemas for each file kind are in [`docs/schemas/`](../schemas/README.md).
+Draft schemas for each file kind are in `docs/schemas/`.
 
 ## Format
 
 **Decision:** the data files are JSON. YAML was considered but lacks
 enforceable structure.
 
-**Decision** ([#72](https://github.com/tyohDeveloper/multiCalc/issues/72)): structure is enforced with
+**Decision** (#72): structure is enforced with
 [JSON Schema](https://json-schema.org/specification). Each kind of definition
 file (function, key, layout, and so on) has a schema. Files that don't match
 their schema are malformed and are ignored, not fatal (R8).
@@ -82,12 +82,12 @@ compiled into executable code.
 
 ## Open questions
 
-- Is the display data-defined, and how much of it? ([#71](https://github.com/tyohDeveloper/multiCalc/issues/71))
-- How are the JSON Schemas versioned? ([#72](https://github.com/tyohDeveloper/multiCalc/issues/72))
-- How is the binding file kept in sync with definitions and code? ([#73](https://github.com/tyohDeveloper/multiCalc/issues/73))
-- When, if ever, should calculators be compiled instead of built at runtime? ([#74](https://github.com/tyohDeveloper/multiCalc/issues/74))
-- How are definition files named when symbols aren't filename-friendly? ([#75](https://github.com/tyohDeveloper/multiCalc/issues/75))
-- Do functions, keys, rows, and calculators share one symbol namespace? ([#76](https://github.com/tyohDeveloper/multiCalc/issues/76))
-- Are shift-state names a fixed list or open? ([#77](https://github.com/tyohDeveloper/multiCalc/issues/77))
+- Is the display data-defined, and how much of it? (#71)
+- How are the JSON Schemas versioned? (#72)
+- How is the binding file kept in sync with definitions and code? (#73)
+- When, if ever, should calculators be compiled instead of built at runtime? (#74)
+- How are definition files named when symbols aren't filename-friendly? (#75)
+- Do functions, keys, rows, and calculators share one symbol namespace? (#76)
+- Are shift-state names a fixed list or open? (#77)
 
 [Home](Home.md)

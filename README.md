@@ -2,7 +2,7 @@
 
 Tools for rapidly creating web calculators.
 
-> Status: pre-development. See [Contributing](#contributing) for what is
+> Status: pre-development. See Contributing for what is
 > accepted now.
 
 ## Documentation
@@ -42,8 +42,11 @@ How to contribute:
 ### One place for everything
 
 Each requirement, decision, direction, and open question is recorded in exactly
-one place. Other places don't restate it; a link is the most they carry, and
-only where it is needed.
+one place. Other places don't restate it. Where an item must be referred to
+from another area (rarely), the reference is by name, never a hyperlink: for
+example R13, #28, or "the Calculator selection wiki page". Hyperlinks are used
+only for navigation (this README's Documentation list, the documentation index,
+the wiki Home page, and page footers) and for external sources.
 
 | Item | Its one place |
 |---|---|

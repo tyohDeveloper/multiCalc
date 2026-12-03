@@ -8,7 +8,7 @@ key when a calculator wants one, but most constants won't have their own key.
 ## Selection
 
 Which constants are defined is a task in
-[#60](https://github.com/tyohDeveloper/multiCalc/issues/60). More constants
+#60. More constants
 will be defined than any early calculator uses; a defined constant can be put
 on a key later.
 
@@ -69,7 +69,7 @@ Constants are grouped below by selection status.
 
 ## Open questions
 
-- Where do constant values come from, and how is the source recorded? ([#61](https://github.com/tyohDeveloper/multiCalc/issues/61))
-- Which symbols do constants use, given clashes? ([#62](https://github.com/tyohDeveloper/multiCalc/issues/62))
+- Where do constant values come from, and how is the source recorded? (#61)
+- Which symbols do constants use, given clashes? (#62)
 
 [Home](Home.md)

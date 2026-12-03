@@ -5,7 +5,7 @@ multiCalc makes the simple easy and directs the complex to other tools.
 Calculators serve scientists, engineers, financial analysts, and auditors. At
 some point a calculator covers about 95% of what's needed, and other tools are
 much better for the rest. Users have spreadsheets, R, MATLAB, Wolfram Alpha,
-conversational LLMs, and other tools (see [Better-suited tools](#better-suited-tools)). Overloading a calculator made
+conversational LLMs, and other tools (see Better-suited tools). Overloading a calculator made
 sense in the 1990s; it makes much less sense three decades later.
 
 Enabling too much in a calculator can make the user's life worse. Sometimes a
@@ -46,13 +46,13 @@ fuzzy. There are no answers yet.
 
 - **Observation:** people have used an HP 12C for hours and got the results
   they needed. Whether they relied on memory (registers) is not known, and is
-  worth finding out ([#69](https://github.com/tyohDeveloper/multiCalc/issues/69)).
+  worth finding out (#69).
 
 ### Between calculators and other tools
 
 There is an in-between space where a calculator and a more capable tool might
 overlap, such as importing and exporting `.xlsx` or `.csv` files. That seems
-unlikely, but the space should stay open for examination ([#70](https://github.com/tyohDeveloper/multiCalc/issues/70)).
+unlikely, but the space should stay open for examination (#70).
 
 ## Current status of suspect features
 
@@ -66,7 +66,7 @@ These are questions to explore, not decisions.
 
 ### Where are the boundaries?
 
-Tracked in [#63](https://github.com/tyohDeveloper/multiCalc/issues/63).
+Tracked in #63.
 
 Candidates that might belong in another tool rather than the calculator:
 matrix math, memory, user-defined functions, programming, and graphics.
@@ -80,7 +80,7 @@ Examples of the balance:
 
 ### Should graphics be done here at all?
 
-Tracked in [#66](https://github.com/tyohDeveloper/multiCalc/issues/66).
+Tracked in #66.
 
 Nearly all of the tools users already have will do a better job of graphing
 than any calculator. Calculators are the right tool for a great deal of work,
@@ -89,7 +89,7 @@ out.
 
 ### User effort and quality of result
 
-Tracked in [#67](https://github.com/tyohDeveloper/multiCalc/issues/67).
+Tracked in #67.
 
 The question for each feature is user effort against the quality of the
 result.
@@ -101,7 +101,7 @@ result.
 
 ### Device emulations
 
-Tracked in [#68](https://github.com/tyohDeveloper/multiCalc/issues/68).
+Tracked in #68.
 
 If and when HP 42, HP 48, HP Prime G2, or TI-Nspire CX II CAS calculators are
 created, their matrix, graphing, and programming functions might be useless to
@@ -132,6 +132,6 @@ Possible considerations, all forms of user effort and quality of result:
 
 ### Pointing users elsewhere
 
-- How does a calculator direct the user to another tool? ([#64](https://github.com/tyohDeveloper/multiCalc/issues/64))
+- How does a calculator direct the user to another tool? (#64)
 
 [Home](Home.md)

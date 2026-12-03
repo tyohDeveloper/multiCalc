@@ -26,7 +26,7 @@ behavior) is separate from how a particular calculator lets the user enter it.
 
 ## Stack
 
-**Decision** ([#39](https://github.com/tyohDeveloper/multiCalc/issues/39)):
+**Decision** (#39):
 
 - **HP-style RPN first:** HP-style calculators are a higher priority than
   infix calculators. The first implementation covers them, with the
@@ -65,8 +65,8 @@ Functions are data-defined, most likely in JSON files. Each function has:
   written inside the application.
 - **Implementation:** resolved through the symbol. A single binding file maps
   each executable symbol to the code that runs it; see
-  [Calculator definition](Calculator-Definition.md#the-codedata-link) and
-  [Implementation sources](#implementation-sources).
+  Calculator definition and
+  Implementation sources.
 - **Stack effect:** how much of the stack it consumes and what it pushes back.
   The stack here is the RPN concept; infix calculators reuse the same concept.
 - **Other effects:** some functions also refer to memory, other functions, the
@@ -117,14 +117,14 @@ X and Y registers and returns their sum:
 
 ## Open questions
 
-- How are functions with several results shown on an infix calculator? ([#38](https://github.com/tyohDeveloper/multiCalc/issues/38))
-- Which RPN-only concepts need infix equivalents? ([#40](https://github.com/tyohDeveloper/multiCalc/issues/40))
-- How do functions report errors consistently across entry styles? ([#41](https://github.com/tyohDeveloper/multiCalc/issues/41))
-- How are look-alike Unicode characters handled in function symbols? ([#23](https://github.com/tyohDeveloper/multiCalc/issues/23))
-- How is operand order stated in a function's stack effect? ([#24](https://github.com/tyohDeveloper/multiCalc/issues/24))
-- Should function description links follow the user's language? ([#25](https://github.com/tyohDeveloper/multiCalc/issues/25))
-- How are effects on memory, other functions, and the display described? ([#26](https://github.com/tyohDeveloper/multiCalc/issues/26))
-- How are calculator-function references resolved, and can they loop? ([#42](https://github.com/tyohDeveloper/multiCalc/issues/42))
-- How are entry functions described in the function schema? ([#81](https://github.com/tyohDeveloper/multiCalc/issues/81))
+- How are functions with several results shown on an infix calculator? (#38)
+- Which RPN-only concepts need infix equivalents? (#40)
+- How do functions report errors consistently across entry styles? (#41)
+- How are look-alike Unicode characters handled in function symbols? (#23)
+- How is operand order stated in a function's stack effect? (#24)
+- Should function description links follow the user's language? (#25)
+- How are effects on memory, other functions, and the display described? (#26)
+- How are calculator-function references resolved, and can they loop? (#42)
+- How are entry functions described in the function schema? (#81)
 
 [Home](Home.md)
