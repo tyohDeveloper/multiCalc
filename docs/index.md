@@ -12,5 +12,4 @@ They will be brought over at the appropriate time.
 
 - [Wiki](wiki/Home.md): concepts, background, and open questions.
 - [Requirements](requirements/README.md): aspirations now; requirements as they develop.
-- [Engineering standards](https://github.com/tyohDeveloper/engineering-standards): pointer only; not yet adopted while the standards are still evolving.
 - [Repository](https://github.com/tyohDeveloper/multiCalc) and [issues](https://github.com/tyohDeveloper/multiCalc/issues).
