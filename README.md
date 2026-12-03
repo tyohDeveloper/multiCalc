@@ -35,8 +35,7 @@ How to contribute:
    significant work.
 2. Keep each issue, branch, and pull request scoped to one topic.
 3. Write short, imperative commit messages, for example `docs: add glossary`.
-4. Make sure any change keeps the agreed
-   [requirements](docs/requirements/README.md).
+4. Make sure any change keeps the agreed requirements.
 5. Record each item in one place only (see below).
 
 ### One place for everything
@@ -50,10 +49,10 @@ the wiki Home page, and page footers) and for external sources.
 
 | Item | Its one place |
 |---|---|
-| Agreed requirements | [Requirements](docs/requirements/README.md) |
-| Concepts, decisions, directions, and open questions | The topic's [wiki](docs/wiki/Home.md) page |
+| Agreed requirements | Requirements page |
+| Concepts, decisions, directions, and open questions | The topic's wiki page |
 | A question's discussion and resolution | Its GitHub issue |
-| Data structure | The [schemas](docs/schemas/README.md) |
+| Data structure | The schemas |
 | Status, standards pointer, contributing, license | This README |
 
 By contributing, you agree that your contributions are licensed under the
