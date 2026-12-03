@@ -5,6 +5,7 @@ Requirements.
 
 ## Fidelity
 
+**Decision** (#6): every device-modeled calculator starts at **inspired by**:
 similar layout and functions, with behavior that can differ. Each device may
 later move up to **behavioral**: the same keystrokes give the same results and
 display, except where a multiCalc decision overrides the device (for example,
