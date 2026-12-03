@@ -95,6 +95,32 @@ functions, for example a wrapping and a saturating version of integer
 multiplication. Floating point is different: IEEE 754 defines its overflow
 behavior.
 
+## Complex numbers
+
+Complex (imaginary) arithmetic is supported alongside standard real math.
+JavaScript has no built-in complex type, so complex arithmetic needs a
+maintained library or multiCalc's own functions.
+
+How values are stored is an open question ([#59](https://github.com/tyohDeveloper/multiCalc/issues/59)). Options:
+
+| Option | How it works | Trade-offs |
+|---|---|---|
+| A. Everything complex | Every register and intermediate holds a complex value; when the imaginary part is 0, the display can show only the real part (perhaps as an option) | Uniform, but every real operation pays for complex handling, and `√(−1)` gives `i` instead of NaN unless a mode says otherwise |
+| B. Typed values | Each value is real or complex. Real values stay real; a setting decides whether a real function may return a complex result (such as `√(−1)` = `i`) or a NaN/error | Real arithmetic stays exactly IEEE 754 binary64; only complex values pay for complex handling |
+| C. Real only | No complex values | Not acceptable: complex math is required |
+
+The HP-42S uses option B: values are real or complex, and its `CPXRES` and
+`REALRES` modes decide whether real-number functions may return complex
+results
+([HP-42S Owner's Manual](https://archive.org/stream/hp-42s-owners-manual/HP-42s-Owners-Manual_djvu.txt)).
+A complex value whose imaginary part becomes 0 stays complex there (for
+example, `-1.0000 i0.0000`).
+
+**Recommendation:** option B, with an optional display setting that shows a
+complex value with a zero imaginary part as a real number. It keeps real
+arithmetic exact to the IEEE decision, matches established calculator
+practice, and keeps the cost of complex math on calculators that use it.
+
 ## Display
 
 - **Rounding:** displayed values use round half to even. JavaScript's
@@ -149,5 +175,6 @@ Other domains to consider:
 - Are IEEE 754 exception flags and rounding modes needed? ([#35](https://github.com/tyohDeveloper/multiCalc/issues/35))
 - What precision limits apply, and how are they shown? ([#36](https://github.com/tyohDeveloper/multiCalc/issues/36))
 - Is arbitrary-precision (bignum) arithmetic supported? ([#37](https://github.com/tyohDeveloper/multiCalc/issues/37))
+- Are all values complex, or typed real or complex? ([#59](https://github.com/tyohDeveloper/multiCalc/issues/59))
 
 [Home](Home.md)
