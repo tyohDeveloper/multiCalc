@@ -42,6 +42,18 @@ See the [Functions and execution](../wiki/Functions-and-Execution.md) wiki page.
 - [#25](https://github.com/tyohDeveloper/multiCalc/issues/25): Should function description links follow the user's language?
 - [#26](https://github.com/tyohDeveloper/multiCalc/issues/26): How are effects on memory, other functions, and the display described?
 
+### Device emulation
+
+See the [Device emulation](../wiki/Device-Emulation.md) wiki page.
+
+- [#6](https://github.com/tyohDeveloper/multiCalc/issues/6): Emulation fidelity: faithful emulation or device-inspired?
+- [#7](https://github.com/tyohDeveloper/multiCalc/issues/7): Emulation approach: original firmware or clean-room reimplementation?
+- [#8](https://github.com/tyohDeveloper/multiCalc/issues/8): Numeric model: device precision or higher precision?
+- [#9](https://github.com/tyohDeveloper/multiCalc/issues/9): Keyboard and display: faithful layout or adaptive layout?
+- [#10](https://github.com/tyohDeveloper/multiCalc/issues/10): Which model variants are in scope for each device family?
+- [#11](https://github.com/tyohDeveloper/multiCalc/issues/11): Program and data compatibility with real devices
+- [#12](https://github.com/tyohDeveloper/multiCalc/issues/12): Naming and visual likeness of emulated devices
+
 ## Where the discussion happens
 
 - Concepts and background: [wiki](../wiki/Home.md).
