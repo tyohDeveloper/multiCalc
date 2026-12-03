@@ -15,6 +15,7 @@ questions, not designs or decisions.
 - [Functions and execution](Functions-and-Execution.md): functions described in RPN terms, intended for infix too.
 - [Keys and keypad](Keys-and-Keypad.md): key functions, shift states, softkeys, and key shapes.
 - [Numbers and display](Numbers-and-Display.md): arithmetic, rounding, display modes, and function domains.
+- [Constants](Constants.md): mathematical constants as functions that push a value.
 - [Localization](Localization.md): language, numeric, date, and time.
 - [Device emulation](Device-Emulation.md): long-term device goals and their open questions.
 

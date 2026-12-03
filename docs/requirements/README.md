@@ -44,6 +44,9 @@ develop.
   with its legend centered under the key; the numeric function is the character a
   key adds during number entry, not a shift state. See
   [Keys and keypad](../wiki/Keys-and-Keypad.md#shift-decisions) ([#48](https://github.com/tyohDeveloper/multiCalc/issues/48)).
+- **Constants are functions:** each constant is a function that pushes its
+  value (consumes 0, pushes 1), assignable to a key if wanted. See
+  [Constants](../wiki/Constants.md).
 
 ## Open questions
 
@@ -94,6 +97,15 @@ See the [Numbers and display](../wiki/Numbers-and-Display.md) wiki page.
 - [#35](https://github.com/tyohDeveloper/multiCalc/issues/35): Are IEEE 754 exception flags and rounding modes needed?
 - [#36](https://github.com/tyohDeveloper/multiCalc/issues/36): What precision limits apply, and how are they shown?
 - [#37](https://github.com/tyohDeveloper/multiCalc/issues/37): Is arbitrary-precision (bignum) arithmetic supported?
+- [#59](https://github.com/tyohDeveloper/multiCalc/issues/59): Are all values complex, or are values typed real or complex?
+
+### Constants
+
+See the [Constants](../wiki/Constants.md) wiki page.
+
+- [#60](https://github.com/tyohDeveloper/multiCalc/issues/60): Which constants are built in by default?
+- [#61](https://github.com/tyohDeveloper/multiCalc/issues/61): Where do constant values come from, and how is the source recorded?
+- [#62](https://github.com/tyohDeveloper/multiCalc/issues/62): Which symbols do constants use, given clashes?
 
 ### Localization
 
@@ -137,6 +149,7 @@ See the [Device emulation](../wiki/Device-Emulation.md) wiki page.
 - Data and persistence: [Data and persistence](../wiki/Data-and-Persistence.md) wiki page; issues labeled `persistence`.
 - Keys and keypad: [Keys and keypad](../wiki/Keys-and-Keypad.md) wiki page; issues labeled `keypad`.
 - Numbers and display: [Numbers and display](../wiki/Numbers-and-Display.md) wiki page; issues labeled `numerics`.
+- Constants: [Constants](../wiki/Constants.md) wiki page; issues labeled `constants`.
 - Localization: [Localization](../wiki/Localization.md) wiki page; issues labeled `localization`.
 - Function definitions: [Functions and execution](../wiki/Functions-and-Execution.md) wiki page; issues labeled `functions`.
 - Draft requirements: issue [#5](https://github.com/tyohDeveloper/multiCalc/issues/5).

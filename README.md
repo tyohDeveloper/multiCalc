@@ -78,7 +78,8 @@ The wiki lives in [`docs/wiki/`](docs/wiki/Home.md), starting from its Home page
 | [Capability tiers](docs/wiki/Capability-Tiers.md) | Basic calculators now; memory, programming, file I/O, graphing later |
 | [Functions and execution](docs/wiki/Functions-and-Execution.md) | Function definitions, described in RPN terms and intended for infix too |
 | [Keys and keypad](docs/wiki/Keys-and-Keypad.md) | Key functions, shift states, softkeys, and key shapes |
-| [Numbers and display](docs/wiki/Numbers-and-Display.md) | Arithmetic precision, rounding, display modes, and function domains |
+| [Numbers and display](docs/wiki/Numbers-and-Display.md) | Arithmetic precision, complex numbers, rounding, display modes, and function domains |
+| [Constants](docs/wiki/Constants.md) | Mathematical constants as functions that push a value |
 | [Localization](docs/wiki/Localization.md) | Language, numeric, date, and time localization |
 | [Device emulation](docs/wiki/Device-Emulation.md) | Long-term device goals, open questions, and research |
 
