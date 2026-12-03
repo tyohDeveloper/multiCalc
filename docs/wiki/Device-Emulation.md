@@ -3,9 +3,17 @@
 Calculators modeled on well-known devices are requirements R11 and R12; see
 Requirements.
 
+## Fidelity
+
+similar layout and functions, with behavior that can differ. Each device may
+later move up to **behavioral**: the same keystrokes give the same results and
+display, except where a multiCalc decision overrides the device (for example,
+IEEE 754 binary64 arithmetic). Each behavioral device lists its overrides.
+**Faithful** emulation, matching a device's precision, rounding, error
+messages, edge cases, and timing, is not a target.
+
 ## Open questions
 
-- Emulation fidelity: faithful emulation or device-inspired? (#6)
 - Emulation approach: original firmware or clean-room reimplementation? (#7)
 - Keyboard and display: faithful layout or adaptive layout? (#9)
 - Which model variants are in scope for each device family? (#10)
