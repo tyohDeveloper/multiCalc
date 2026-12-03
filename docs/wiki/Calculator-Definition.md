@@ -83,15 +83,11 @@ compiled into executable code.
 ## Open questions
 
 - Is the display data-defined, and how much of it? ([#71](https://github.com/tyohDeveloper/multiCalc/issues/71))
-- How are the schemas versioned, so older definition files can still be read
-  or are safely ignored? ([#72](https://github.com/tyohDeveloper/multiCalc/issues/72))
-- How is the binding file checked against the function definitions and the
-  codebase, so that every symbol has a binding and every binding exists? ([#73](https://github.com/tyohDeveloper/multiCalc/issues/73))
-- At what point, if any, would building at runtime be too slow, so that
-  compiling is needed? ([#74](https://github.com/tyohDeveloper/multiCalc/issues/74))
-- How are definition files named when symbols (such as `√` or `+`) aren't
-  filename-friendly? ([#75](https://github.com/tyohDeveloper/multiCalc/issues/75))
+- How are the JSON Schemas versioned? ([#72](https://github.com/tyohDeveloper/multiCalc/issues/72))
+- How is the binding file kept in sync with definitions and code? ([#73](https://github.com/tyohDeveloper/multiCalc/issues/73))
+- When, if ever, should calculators be compiled instead of built at runtime? ([#74](https://github.com/tyohDeveloper/multiCalc/issues/74))
+- How are definition files named when symbols aren't filename-friendly? ([#75](https://github.com/tyohDeveloper/multiCalc/issues/75))
 - Do functions, keys, rows, and calculators share one symbol namespace? ([#76](https://github.com/tyohDeveloper/multiCalc/issues/76))
-- Are shift-state names a fixed list, or open and declared per calculator? ([#77](https://github.com/tyohDeveloper/multiCalc/issues/77))
+- Are shift-state names a fixed list or open? ([#77](https://github.com/tyohDeveloper/multiCalc/issues/77))
 
 [Home](Home.md)

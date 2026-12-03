@@ -227,16 +227,12 @@ datatypes. Whether any of them belongs in a calculator is a scope question
 
 ## Open questions
 
-- Which display modes does each calculator offer, and what does
-  "integer-like" display mean exactly (fixed with zero decimals, or integer
-  mode)? ([#31](https://github.com/tyohDeveloper/multiCalc/issues/31))
-- How are NaN, infinities, and signed zero displayed? ([#34](https://github.com/tyohDeveloper/multiCalc/issues/34))
+- Which display modes does each calculator offer? ([#31](https://github.com/tyohDeveloper/multiCalc/issues/31))
+- How are NaN, sNaN, infinities, and signed zero treated? ([#34](https://github.com/tyohDeveloper/multiCalc/issues/34))
 - Are IEEE 754 exception flags and rounding modes needed? ([#35](https://github.com/tyohDeveloper/multiCalc/issues/35))
 - What precision limits apply, and how are they shown? ([#36](https://github.com/tyohDeveloper/multiCalc/issues/36))
 - Is arbitrary-precision (bignum) arithmetic supported? ([#37](https://github.com/tyohDeveloper/multiCalc/issues/37))
-- How does the angle setting work as a display and entry matter: are values
-  stored in radians and converted at entry and display, and how does a
-  function such as cosine know its input is an angle? ([#78](https://github.com/tyohDeveloper/multiCalc/issues/78))
+- How does the angle setting work as a display and entry matter? ([#78](https://github.com/tyohDeveloper/multiCalc/issues/78))
 - Is the character datatype a single character or a string? ([#79](https://github.com/tyohDeveloper/multiCalc/issues/79))
 
 [Home](Home.md)

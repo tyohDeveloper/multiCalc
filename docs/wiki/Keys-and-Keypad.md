@@ -195,15 +195,13 @@ through the ALPHA menu on the top-row softkeys, into a separate ALPHA register
 
 ## Open questions
 
-- Does alpha always append to the X register, or can a calculator use a
-  separate alpha register, as on the HP-42S? ([#52](https://github.com/tyohDeveloper/multiCalc/issues/52))
-- How are key shapes and positions described in data, and what is the
-  minimum touch size for a key? ([#53](https://github.com/tyohDeveloper/multiCalc/issues/53))
-- Where does the plain shifted legend appear, and is shifted its own shift key? ([#54](https://github.com/tyohDeveloper/multiCalc/issues/54))
-- Does a soft shift also replace green and alpha, and can a soft shift and alpha be on together? ([#55](https://github.com/tyohDeveloper/multiCalc/issues/55))
-- Which soft-shift sets are there, and are they defined per calculator? ([#56](https://github.com/tyohDeveloper/multiCalc/issues/56))
-- How does the user move between soft-shift sets and leave them? ([#57](https://github.com/tyohDeveloper/multiCalc/issues/57))
-- How does the key face show the function that will run: changed text, a highlighted legend, or another cue? ([#58](https://github.com/tyohDeveloper/multiCalc/issues/58))
+- Does alpha entry go to the X register or a separate alpha register? ([#52](https://github.com/tyohDeveloper/multiCalc/issues/52))
+- How are key shapes and positions described in data? ([#53](https://github.com/tyohDeveloper/multiCalc/issues/53))
+- Where does the plain shifted legend appear? ([#54](https://github.com/tyohDeveloper/multiCalc/issues/54))
+- Which shifts does a soft shift replace? ([#55](https://github.com/tyohDeveloper/multiCalc/issues/55))
+- Which soft-shift sets are there? ([#56](https://github.com/tyohDeveloper/multiCalc/issues/56))
+- How does the user move between soft-shift sets? ([#57](https://github.com/tyohDeveloper/multiCalc/issues/57))
+- How does the key face show the function that will run? ([#58](https://github.com/tyohDeveloper/multiCalc/issues/58))
 - Can the user type with the device keyboard and use copy and paste? ([#80](https://github.com/tyohDeveloper/multiCalc/issues/80))
 
 [Home](Home.md)

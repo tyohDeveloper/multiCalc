@@ -69,10 +69,7 @@ Constants are grouped below by selection status.
 
 ## Open questions
 
-- Where do values come from (for example, OEIS), and how is each value's
-  source recorded? ([#61](https://github.com/tyohDeveloper/multiCalc/issues/61))
-- Which symbols are used, given likely clashes (for example, `e` and the
-  exponent key `E`, `i` and an index variable, Ω for both omega and Chaitin's
-  constant, δ for Feigenbaum and the silver ratio)? ([#62](https://github.com/tyohDeveloper/multiCalc/issues/62))
+- Where do constant values come from, and how is the source recorded? ([#61](https://github.com/tyohDeveloper/multiCalc/issues/61))
+- Which symbols do constants use, given clashes? ([#62](https://github.com/tyohDeveloper/multiCalc/issues/62))
 
 [Home](Home.md)

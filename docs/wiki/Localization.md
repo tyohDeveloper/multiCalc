@@ -44,15 +44,10 @@ These are examples to learn from, not decisions for multiCalc.
 
 ## Open questions
 
-- How are localizations added or changed: built in, supplied by the user as
-  files, or both? ([#18](https://github.com/tyohDeveloper/multiCalc/issues/18))
-- Is the number format chosen independently of the language, or derived from
-  it by default? ([#19](https://github.com/tyohDeveloper/multiCalc/issues/19))
-- Does number entry follow the chosen numeric format, or only number display? ([#20](https://github.com/tyohDeveloper/multiCalc/issues/20))
-- How does a device's own setting interact with the user's locale? For
-  example, a financial calculator's date-format setting (day-month-year versus
-  month-day-year). ([#21](https://github.com/tyohDeveloper/multiCalc/issues/21))
-- Which dates and times do calculators need at all (date arithmetic, time
-  arithmetic, a clock)? ([#22](https://github.com/tyohDeveloper/multiCalc/issues/22))
+- How are localizations added or changed? ([#18](https://github.com/tyohDeveloper/multiCalc/issues/18))
+- Is the number format independent of the language? ([#19](https://github.com/tyohDeveloper/multiCalc/issues/19))
+- Does number entry follow the number format, or only display? ([#20](https://github.com/tyohDeveloper/multiCalc/issues/20))
+- How do device settings interact with the user's locale? ([#21](https://github.com/tyohDeveloper/multiCalc/issues/21))
+- Which date and time features do calculators need? ([#22](https://github.com/tyohDeveloper/multiCalc/issues/22))
 
 [Home](Home.md)

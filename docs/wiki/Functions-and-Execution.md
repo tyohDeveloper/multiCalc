@@ -118,19 +118,13 @@ X and Y registers and returns their sum:
 ## Open questions
 
 - How are functions with several results shown on an infix calculator? ([#38](https://github.com/tyohDeveloper/multiCalc/issues/38))
-- Which RPN-only concepts (such as last-x, roll, and swap) need infix
-  equivalents, and which are simply absent from infix calculators? ([#40](https://github.com/tyohDeveloper/multiCalc/issues/40))
-- How do functions report errors (such as division by zero or domain errors)
-  consistently across entry styles? ([#41](https://github.com/tyohDeveloper/multiCalc/issues/41))
-- How should look-alike Unicode characters be handled in symbols (for
-  example, `−` minus versus `-` hyphen-minus, or `×` versus `x`)? ([#23](https://github.com/tyohDeveloper/multiCalc/issues/23))
-- When popping order matters (subtraction, division, powers), how is the order
-  stated in the stack effect? ([#24](https://github.com/tyohDeveloper/multiCalc/issues/24))
-- Should description links point to the user's language edition where one
-  exists, for example a non-English Wikipedia article? ([#25](https://github.com/tyohDeveloper/multiCalc/issues/25))
+- Which RPN-only concepts need infix equivalents? ([#40](https://github.com/tyohDeveloper/multiCalc/issues/40))
+- How do functions report errors consistently across entry styles? ([#41](https://github.com/tyohDeveloper/multiCalc/issues/41))
+- How are look-alike Unicode characters handled in function symbols? ([#23](https://github.com/tyohDeveloper/multiCalc/issues/23))
+- How is operand order stated in a function's stack effect? ([#24](https://github.com/tyohDeveloper/multiCalc/issues/24))
+- Should function description links follow the user's language? ([#25](https://github.com/tyohDeveloper/multiCalc/issues/25))
 - How are effects on memory, other functions, and the display described? ([#26](https://github.com/tyohDeveloper/multiCalc/issues/26))
-- Is a calculator-function reference resolved by symbol, and can references
-  form loops? ([#42](https://github.com/tyohDeveloper/multiCalc/issues/42))
+- How are calculator-function references resolved, and can they loop? ([#42](https://github.com/tyohDeveloper/multiCalc/issues/42))
 - How are entry functions described in the function schema? ([#81](https://github.com/tyohDeveloper/multiCalc/issues/81))
 
 [Home](Home.md)

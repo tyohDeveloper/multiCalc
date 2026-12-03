@@ -132,7 +132,6 @@ Possible considerations, all forms of user effort and quality of result:
 
 ### Pointing users elsewhere
 
-- How, if at all, does a calculator direct the user to another tool?
-  ([#64](https://github.com/tyohDeveloper/multiCalc/issues/64))
+- How does a calculator direct the user to another tool? ([#64](https://github.com/tyohDeveloper/multiCalc/issues/64))
 
 [Home](Home.md)
