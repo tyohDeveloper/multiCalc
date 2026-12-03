@@ -57,6 +57,8 @@ See the [Device emulation](../wiki/Device-Emulation.md) wiki page.
 ## Where the discussion happens
 
 - Concepts and background: [wiki](../wiki/Home.md).
+- Localization: [Localization](../wiki/Localization.md) wiki page; issues labeled `localization`.
+- Function definitions: [Functions and execution](../wiki/Functions-and-Execution.md) wiki page; issues labeled `functions`.
 - Draft requirements: issue [#5](https://github.com/tyohDeveloper/multiCalc/issues/5).
 - Open questions and decisions: issues labeled `question` and `decision`.
 - Device emulation: issues labeled `emulation`.
