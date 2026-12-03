@@ -21,6 +21,8 @@ README.
 - [Constants](Constants.md): mathematical constants as functions that push a value.
 - [Localization](Localization.md): language, numeric, date, and time.
 - [Device emulation](Device-Emulation.md): long-term device goals and their open questions.
+- [HP 42 series](HP-42-Series.md): reference material for the HP 42 series.
+- [HP 12 series](HP-12-Series.md): reference material for the HP 12 series.
 
 ## Related
 
