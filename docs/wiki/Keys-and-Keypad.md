@@ -29,7 +29,7 @@ function: typing a digit appends the digit, and the alpha function appends its
 character (see [Function kinds](Functions-and-Execution.md#function-kinds)).
 
 **Key characters:** letter keys enter only `A`–`Z`. Hexadecimal digits are
-`0`–`9` and `a`–`f`. Unicode is supported only through character conversion
+under [Datatypes](Numbers-and-Display.md#datatypes). Unicode is supported only through character conversion
 (see [Numbers and display](Numbers-and-Display.md#characters)).
 
 ## Shift behavior

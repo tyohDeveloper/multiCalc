@@ -1,7 +1,7 @@
 # Calculator selection
 
-multiCalc offers multiple calculators, and the user can switch between them on
-the fly. This is a medium-priority requirement (R13).
+Switching between calculators is requirement R13; see
+[Requirements](../requirements/README.md).
 
 Each topic below gives the working direction, which is not yet a decision, and
 the decision task for it.

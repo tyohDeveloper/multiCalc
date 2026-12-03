@@ -3,8 +3,7 @@
 ## Arithmetic
 
 - JavaScript numbers are IEEE 754 double-precision (64-bit binary) values
-  ([MDN: Number](https://developer.mozilla.org/en-US/docs/Web/JavaScript/Reference/Global_Objects/Number)). JavaScript has no extended-precision (80-bit)
-  type, so double is the working precision.
+  ([MDN: Number](https://developer.mozilla.org/en-US/docs/Web/JavaScript/Reference/Global_Objects/Number)).
 - Double gives about 15–17 significant decimal digits and exact integers up to
   9,007,199,254,740,991 (2⁵³ − 1).
 - Arbitrary-size integers are available separately as
@@ -31,11 +30,9 @@ computed in decimal.
 rounding, and exceptions. Where IEEE gives definitions or recommendations,
 those are followed.
 
-IEEE 754 binary (binary64) is followed above any particular calculator's
-behavior. IEEE 754 also defines decimal formats (for example,
+IEEE 754 also defines decimal formats (for example,
 [decimal64](https://en.wikipedia.org/wiki/Decimal64_floating-point_format));
-multiCalc does not use them. Arbitrary precision (bignum) is still open
-([#37](https://github.com/tyohDeveloper/multiCalc/issues/37)).
+multiCalc does not use them (see [Base-ten arithmetic](#base-ten-arithmetic)).
 
 IEEE 754 covers floating point only. Integer overflow behavior (saturation
 or wraparound) is outside it; [ISO/IEC 10967](https://en.wikipedia.org/wiki/ISO/IEC_10967)
@@ -59,7 +56,6 @@ earlier decision that 32-bit types are not supported.
   bits) would be supported only if it fit naturally in JavaScript. It doesn't:
   JavaScript has no extended-precision type. It is therefore not supported.
 
-
 ### Precision and accuracy
 
 Both matter, and they are different:
@@ -67,8 +63,7 @@ Both matter, and they are different:
 - **Precision:** how many digits a value carries or displays.
 - **Accuracy:** how close the result is to the true value.
 
-A double carries about 15–17 significant digits, but a long calculation can be
-accurate to far fewer. Showing more digits than are accurate is misleading.
+A long calculation can be accurate to far fewer digits than a double carries. Showing more digits than are accurate is misleading.
 
 ### IEEE 754 in JavaScript
 
@@ -139,9 +134,8 @@ refactoring.
 ### Integers
 
 **Decision** ([#32](https://github.com/tyohDeveloper/multiCalc/issues/32)): integers support signed and unsigned values, and
-both wraparound (rollover) and saturated arithmetic. 64-bit is the size for
-all integers; smaller sizes are low priority (see
-[Binary types](#binary-types)). Decimal and hexadecimal notation are
+both wraparound (rollover) and saturated arithmetic. Word sizes are under
+[Binary types](#binary-types). Decimal and hexadecimal notation are
 supported; octal seems unlikely.
 
 ### Characters
@@ -151,7 +145,6 @@ supported; octal seems unlikely.
   the current requirements. It is the only place Unicode would be supported.
 - **Font coverage:** as the Unicode Explorer showed, not every glyph is
   supported by the system font.
-- **Keys:** letter keys enter only `A`–`Z`.
 
 ### Memory
 
@@ -241,11 +234,9 @@ datatypes. Whether any of them belongs in a calculator is a scope question
 - Are IEEE 754 exception flags and rounding modes needed? ([#35](https://github.com/tyohDeveloper/multiCalc/issues/35))
 - What precision limits apply, and how are they shown? ([#36](https://github.com/tyohDeveloper/multiCalc/issues/36))
 - Is arbitrary-precision (bignum) arithmetic supported? ([#37](https://github.com/tyohDeveloper/multiCalc/issues/37))
-- Are gradians needed as an angle unit? ([#65](https://github.com/tyohDeveloper/multiCalc/issues/65))
 - How does the angle setting work as a display and entry matter: are values
   stored in radians and converted at entry and display, and how does a
   function such as cosine know its input is an angle? ([#78](https://github.com/tyohDeveloper/multiCalc/issues/78))
 - Is the character datatype a single character or a string? ([#79](https://github.com/tyohDeveloper/multiCalc/issues/79))
-- Are solid angles and their functions supported in the future? ([#82](https://github.com/tyohDeveloper/multiCalc/issues/82))
 
 [Home](Home.md)

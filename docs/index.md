@@ -1,16 +1,9 @@
 # multiCalc documentation
 
-multiCalc is a tool for rapidly creating web calculators. It is in
-pre-development: this site holds concepts, aspirations, open questions, and
-early decisions. They are not designs, and early decisions may still change as
-requirements develop. Start with the [requirements](requirements/README.md) to
-see what multiCalc aims to do.
+Tools for rapidly creating web calculators. For status, see the
+[README](https://github.com/tyohDeveloper/multiCalc#readme).
 
-The shared engineering standards are not finished and are not adopted yet;
-see the [standards pointer in the README](https://github.com/tyohDeveloper/multiCalc#engineering-standards).
-They will be brought over at the appropriate time.
-
-- [Wiki](wiki/Home.md): concepts, background, and open questions.
-- [Requirements](requirements/README.md): aspirations now; requirements as they develop.
-- [Schemas](schemas/README.md): draft JSON Schemas for data-defined calculators.
-- [Repository](https://github.com/tyohDeveloper/multiCalc) and [issues](https://github.com/tyohDeveloper/multiCalc/issues).
+- [Requirements](requirements/README.md)
+- [Wiki](wiki/Home.md)
+- [Schemas](schemas/README.md)
+- [Repository](https://github.com/tyohDeveloper/multiCalc) and [issues](https://github.com/tyohDeveloper/multiCalc/issues)

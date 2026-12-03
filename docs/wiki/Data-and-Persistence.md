@@ -1,14 +1,8 @@
 # Data and persistence
 
-## Principles
-
-- **No backend.** Nothing is stored on a server.
-- **Local to the user.** Any datastore a calculator needs stays on the user's
-  device, so no authentication or authorization is needed.
-- **Download/upload.** The preferred way to persist data is saving to and
-  loading from the user's own file system.
-- **Tolerant of bad data.** Malformed or corrupt files are ignored, not fatal.
-  A calculator keeps working and never throws because of data it can't read.
+The data principles are requirements R5–R8: no backend, local data,
+download/upload persistence, and tolerance of bad data; see
+[Requirements](../requirements/README.md).
 
 ## Open questions
 

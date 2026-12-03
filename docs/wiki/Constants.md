@@ -13,8 +13,7 @@ will be defined than any early calculator uses; a defined constant can be put
 on a key later.
 
 Values are rounded for display; stored values use full binary64 precision.
-Symbols are provisional ([#62](https://github.com/tyohDeveloper/multiCalc/issues/62)). Constants are grouped below by
-selection status.
+Constants are grouped below by selection status.
 
 ### Must have
 
@@ -70,7 +69,6 @@ selection status.
 
 ## Open questions
 
-- Which well-known constants are defined? ([#60](https://github.com/tyohDeveloper/multiCalc/issues/60))
 - Where do values come from (for example, OEIS), and how is each value's
   source recorded? ([#61](https://github.com/tyohDeveloper/multiCalc/issues/61))
 - Which symbols are used, given likely clashes (for example, `e` and the

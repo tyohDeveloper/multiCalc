@@ -4,13 +4,8 @@ Concepts, background, and working notes for multiCalc. This wiki is kept in the
 repository so it has version history and is reviewed through pull requests
 alongside the code and requirements.
 
-The project is in pre-development: these pages hold concepts, aspirations, open
-questions, and early decisions. They are not designs, and early decisions may still
-change as requirements develop.
-
-The shared engineering standards are not finished and are not adopted yet;
-see the [standards pointer in the README](https://github.com/tyohDeveloper/multiCalc#engineering-standards).
-They will be brought over at the appropriate time.
+For status and the engineering standards pointer, see the
+[README](https://github.com/tyohDeveloper/multiCalc#readme).
 
 ## Pages
 
@@ -29,7 +24,5 @@ They will be brought over at the appropriate time.
 
 ## Related
 
-- [Documentation site](https://tyohdeveloper.github.io/multiCalc/): the published docs on GitHub Pages.
-- [README](https://github.com/tyohDeveloper/multiCalc#readme)
-- [Requirements](../requirements/README.md): aspirations now; requirements as they develop.
-- Original draft requirements: issue [#5](https://github.com/tyohDeveloper/multiCalc/issues/5) (closed).
+- [Requirements](../requirements/README.md)
+- [Documentation site](https://tyohdeveloper.github.io/multiCalc/)

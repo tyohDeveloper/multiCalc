@@ -59,7 +59,8 @@ file, so no single file becomes intractably large:
 
 Every function and key has its own unique symbol, so linking them is
 straightforward. Whether the runtime loads each file separately or the files
-are merged at build time is an optimization question ([#74](https://github.com/tyohDeveloper/multiCalc/issues/74)).
+are merged at build time is an optimization question; see the open questions
+below.
 
 Draft schemas for each file kind are in [`docs/schemas/`](../schemas/README.md).
 
@@ -71,8 +72,7 @@ enforceable structure.
 **Decision** ([#72](https://github.com/tyohDeveloper/multiCalc/issues/72)): structure is enforced with
 [JSON Schema](https://json-schema.org/specification). Each kind of definition
 file (function, key, layout, and so on) has a schema. Files that don't match
-their schema are malformed and are ignored, not fatal (R8). Which JSON Schema
-version to use, and how schemas themselves are versioned, are still open.
+their schema are malformed and are ignored, not fatal (R8).
 
 ## Runtime
 

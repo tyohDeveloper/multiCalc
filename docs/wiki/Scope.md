@@ -39,8 +39,6 @@ these things. Those details need to be examined in more depth.
 
 ## The fuzzy boundary
 
-Tracked in [#63](https://github.com/tyohDeveloper/multiCalc/issues/63).
-
 The goal is to keep calculators focused on what they do best, and to encourage
 users to adopt more suitable tools where a calculator is no longer the best way
 to meet their needs. Identifying that boundary is necessary, even though it is
