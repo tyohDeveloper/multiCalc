@@ -60,9 +60,17 @@ Each requirement and decision task has a priority in two layers:
 | Low | `priority: low` |
 | Very low | `priority: very low` |
 | Almost certainly never | `priority: almost never` |
+| Unspecified | `priority: unspecified` |
 
 An item's level is recorded once: as its issue's label, or, for an agreed
 requirement, beside it above.
+
+**Unspecified** is a valid level. An unspecified item may be brought up for
+decision earlier, because setting its priority is itself a decision.
+
+**Asking a decision question:** the choices offered always include changing the
+item's priority (to any level, including deferring it), as well as the answer
+options. Choosing a new priority is a complete response; the answer can wait.
 
 ## Dependencies
 
