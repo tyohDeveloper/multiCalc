@@ -1,0 +1,21 @@
+# multiCalc wiki
+
+Concepts, background, and working notes for multiCalc. This wiki is kept in the
+repository so it has version history and is reviewed through pull requests
+alongside the code and requirements.
+
+The project is in pre-development: these pages hold concepts and open
+questions, not designs or decisions.
+
+## Pages
+
+- [Purpose and targets](Purpose-and-Targets.md): what multiCalc is for and where calculators run.
+- [Data and persistence](Data-and-Persistence.md): local-only data and tolerance of bad files.
+- [Capability tiers](Capability-Tiers.md): basic calculators now, advanced features later.
+- [Device emulation](Device-Emulation.md): long-term device goals and their open questions.
+
+## Related
+
+- [README](../README.md)
+- [Requirements](../docs/requirements/README.md): aspirations now; requirements as they develop.
+- Draft requirements: issue #5.
