@@ -11,7 +11,7 @@ discussed and agreed on.
 
 ## Requirements
 
-Agreed requirements. Numbers match the drafts in issue #5.
+Agreed requirements. R1–R12 match the drafts in issue #5.
 
 - **R1. Rapid creation:** it is fast to create new web calculators from a
   description or definition, instead of building each one from scratch.
@@ -41,6 +41,9 @@ Agreed requirements. Numbers match the drafts in issue #5.
   faithful each is ([#6](https://github.com/tyohDeveloper/multiCalc/issues/6)), and which of their features are included
   ([#68](https://github.com/tyohDeveloper/multiCalc/issues/68)), depend on the emulation and scope questions.
 - **R12. More devices:** other major manufacturers and models may be added.
+- **R13. Calculator selection (medium priority):** multiCalc offers multiple
+  calculators, and the user can switch between them on the fly. See
+  [Calculator selection](../wiki/Calculator-Selection.md).
 
 ## Aspirations
 
@@ -180,6 +183,18 @@ Questions that are unlikely to become requirements. They are kept so they are
 not lost.
 
 - [#82](https://github.com/tyohDeveloper/multiCalc/issues/82): Are solid angles (3D) and their functions supported in the future? If ever, steradians only; other units are even less likely.
+- [#88](https://github.com/tyohDeveloper/multiCalc/issues/88): Does multiCalc define its own calculators (RPN, infix, Lisp-style, or other)?
+- [#89](https://github.com/tyohDeveloper/multiCalc/issues/89): Can users define their own calculators? (very low probability)
+
+### Calculator selection
+
+See the [Calculator selection](../wiki/Calculator-Selection.md) wiki page.
+
+- [#83](https://github.com/tyohDeveloper/multiCalc/issues/83): Is the selected calculator remembered between sessions, and how?
+- [#84](https://github.com/tyohDeveloper/multiCalc/issues/84): Are registers and memory cleared when the calculator changes?
+- [#85](https://github.com/tyohDeveloper/multiCalc/issues/85): Which calculator is the initial default?
+- [#86](https://github.com/tyohDeveloper/multiCalc/issues/86): How does the user choose a calculator?
+- [#87](https://github.com/tyohDeveloper/multiCalc/issues/87): Which calculators beyond the modeled devices are defined?
 
 ### Constants
 
@@ -188,7 +203,6 @@ See the [Constants](../wiki/Constants.md) wiki page.
 - [#60](https://github.com/tyohDeveloper/multiCalc/issues/60): Select which well-known constants are defined (task). The current selection is kept only on the [Constants](../wiki/Constants.md#selection) wiki page.
 - [#61](https://github.com/tyohDeveloper/multiCalc/issues/61): Where do constant values come from, and how is the source recorded?
 - [#62](https://github.com/tyohDeveloper/multiCalc/issues/62): Which symbols do constants use, given clashes?
-
 
 ### Localization
 
@@ -244,6 +258,7 @@ See the [Device emulation](../wiki/Device-Emulation.md) wiki page.
 - Data and persistence: [Data and persistence](../wiki/Data-and-Persistence.md) wiki page; issues labeled `persistence`.
 - Keys and keypad: [Keys and keypad](../wiki/Keys-and-Keypad.md) wiki page; issues labeled `keypad`.
 - Numbers and display: [Numbers and display](../wiki/Numbers-and-Display.md) wiki page; issues labeled `numerics`.
+- Calculator selection: [Calculator selection](../wiki/Calculator-Selection.md) wiki page; issues labeled `calculators`.
 - Constants: [Constants](../wiki/Constants.md) wiki page; issues labeled `constants`.
 - Localization: [Localization](../wiki/Localization.md) wiki page; issues labeled `localization`.
 - Calculator definition: [Calculator definition](../wiki/Calculator-Definition.md) wiki page; issues labeled `definitions`.
