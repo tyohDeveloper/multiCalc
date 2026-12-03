@@ -205,10 +205,15 @@ steradians only (#82). Whether gradians are needed is open
   `roundingMode: "halfEven"`, which rounds `2.5` to `2` and `3.5` to `4`
   ([MDN: Intl.NumberFormat](https://developer.mozilla.org/en-US/docs/Web/JavaScript/Reference/Global_Objects/Intl/NumberFormat/NumberFormat)).
 - **Variable precision:** the number of displayed digits is adjustable.
-- **Display modes:** real and complex values support integer-like,
-  scientific, and engineering notation. Engineering may be a display-only
-  matter. `Intl.NumberFormat` provides scientific and engineering
-  notation and the localized number formats (US, Indian, EU, Swiss).
+- **Display modes** (decided, #31): one shared set for real and complex
+  values. **FIX n** shows n decimal places; **SCI n** is scientific notation
+  with n decimals; **ENG n** is like SCI with the exponent a multiple of 3;
+  **ALL** shows as many digits as the value needs. Integer-like display is
+  FIX 0 (2.5 shows as 2 under round half to even); showing exact integers
+  belongs to the integer datatype. Each calculator declares which modes it
+  offers and its default. Precision limits per mode are left to #36.
+  `Intl.NumberFormat` provides scientific and engineering notation and the
+  localized number formats (US, Indian, EU, Swiss).
 
 Rounding applies to the stored binary value, which is often not exactly the
 decimal value typed. For example, `2.675` is stored slightly below 2.675, so
@@ -227,12 +232,12 @@ datatypes. Whether any of them belongs in a calculator is a scope question
 
 ## Open questions
 
-- Which display modes does each calculator offer? (#31)
 - How are NaN, sNaN, infinities, and signed zero treated? (#34)
 - Are IEEE 754 exception flags and rounding modes needed? (#35)
 - What precision limits apply, and how are they shown? (#36)
 - Is arbitrary-precision (bignum) arithmetic supported? (#37)
 - How does the angle setting work as a display and entry matter? (#78)
 - Is the character datatype a single character or a string? (#79)
+- How are nearly equal and nearly zero results handled? (#91)
 
 [Home](Home.md)
