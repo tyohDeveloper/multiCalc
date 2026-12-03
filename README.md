@@ -80,7 +80,7 @@ The wiki lives in [`docs/wiki/`](docs/wiki/Home.md), starting from its Home page
 | [Localization](docs/wiki/Localization.md) | Language, numeric, date, and time localization |
 | [Device emulation](docs/wiki/Device-Emulation.md) | Long-term device goals, open questions, and research |
 
-Each page ends with its open questions, linked to issues where one exists.
+Most pages end with open questions, linked to issues where one has been opened.
 
 ## Engineering standards
 
