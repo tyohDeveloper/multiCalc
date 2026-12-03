@@ -77,6 +77,7 @@ The wiki lives in [`docs/wiki/`](docs/wiki/Home.md), starting from its Home page
 | [Purpose and targets](docs/wiki/Purpose-and-Targets.md) | What multiCalc is for and where calculators run |
 | [Data and persistence](docs/wiki/Data-and-Persistence.md) | Local-only data, download/upload, tolerance of bad files |
 | [Capability tiers](docs/wiki/Capability-Tiers.md) | Basic calculators now; memory, programming, file I/O, graphing later |
+| [Calculator definition](docs/wiki/Calculator-Definition.md) | Calculators defined in data, and the single code–data binding file |
 | [Functions and execution](docs/wiki/Functions-and-Execution.md) | Function definitions, described in RPN terms and intended for infix too |
 | [Keys and keypad](docs/wiki/Keys-and-Keypad.md) | Key functions, shift states, softkeys, and key shapes |
 | [Numbers and display](docs/wiki/Numbers-and-Display.md) | Arithmetic precision, complex numbers, angles, rounding, display modes, and function domains |

@@ -169,6 +169,15 @@ See the [Localization](../wiki/Localization.md) wiki page.
 - [#21](https://github.com/tyohDeveloper/multiCalc/issues/21): How do device settings interact with the user's locale?
 - [#22](https://github.com/tyohDeveloper/multiCalc/issues/22): Which date and time features do calculators need?
 
+### Calculator definition
+
+See the [Calculator definition](../wiki/Calculator-Definition.md) wiki page.
+
+- [#71](https://github.com/tyohDeveloper/multiCalc/issues/71): Is the display data-defined, and how much of it?
+- [#72](https://github.com/tyohDeveloper/multiCalc/issues/72): Which data format: JSON with a schema, or something else?
+- [#73](https://github.com/tyohDeveloper/multiCalc/issues/73): How is the binding file kept in sync with definitions and code?
+- [#74](https://github.com/tyohDeveloper/multiCalc/issues/74): When, if ever, should calculators be compiled instead of built at runtime?
+
 ### Function definitions
 
 See the [Functions and execution](../wiki/Functions-and-Execution.md) wiki page.
@@ -204,6 +213,7 @@ See the [Device emulation](../wiki/Device-Emulation.md) wiki page.
 - Numbers and display: [Numbers and display](../wiki/Numbers-and-Display.md) wiki page; issues labeled `numerics`.
 - Constants: [Constants](../wiki/Constants.md) wiki page; issues labeled `constants`.
 - Localization: [Localization](../wiki/Localization.md) wiki page; issues labeled `localization`.
+- Calculator definition: [Calculator definition](../wiki/Calculator-Definition.md) wiki page; issues labeled `definitions`.
 - Function definitions: [Functions and execution](../wiki/Functions-and-Execution.md) wiki page; issues labeled `functions`.
 - Original draft requirements: issue [#5](https://github.com/tyohDeveloper/multiCalc/issues/5) (closed).
 - Open questions and decisions: issues labeled `question` and `decision`.
