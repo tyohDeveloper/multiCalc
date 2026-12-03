@@ -4,9 +4,10 @@ This directory will hold multiCalc's requirements as they develop. It is
 intentionally almost empty: requirements are discovered through the process,
 not written up front.
 
-Aspirations are not commitments. Draft requirements are collected in
-[issue #5](https://github.com/tyohDeveloper/multiCalc/issues/5); each one moves to the Requirements section below only after
-it is discussed and agreed on, keeping its R number.
+Aspirations are not commitments. The first draft requirements were collected
+in [issue #5](https://github.com/tyohDeveloper/multiCalc/issues/5), now closed. New requirements are proposed in their own
+issues and move to the Requirements section below only after they are
+discussed and agreed on.
 
 ## Requirements
 
@@ -204,6 +205,6 @@ See the [Device emulation](../wiki/Device-Emulation.md) wiki page.
 - Constants: [Constants](../wiki/Constants.md) wiki page; issues labeled `constants`.
 - Localization: [Localization](../wiki/Localization.md) wiki page; issues labeled `localization`.
 - Function definitions: [Functions and execution](../wiki/Functions-and-Execution.md) wiki page; issues labeled `functions`.
-- Draft requirements: issue [#5](https://github.com/tyohDeveloper/multiCalc/issues/5).
+- Original draft requirements: issue [#5](https://github.com/tyohDeveloper/multiCalc/issues/5) (closed).
 - Open questions and decisions: issues labeled `question` and `decision`.
 - Device emulation: [Device emulation](../wiki/Device-Emulation.md) wiki page; issues labeled `emulation`.
