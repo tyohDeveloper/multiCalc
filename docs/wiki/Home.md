@@ -29,6 +29,5 @@ They will be brought over at the appropriate time.
 
 - [Documentation site](https://tyohdeveloper.github.io/multiCalc/): the published docs on GitHub Pages.
 - [README](https://github.com/tyohDeveloper/multiCalc#readme)
-- [Engineering standards](https://github.com/tyohDeveloper/engineering-standards): pointer only; not yet adopted.
 - [Requirements](../requirements/README.md): aspirations now; requirements as they develop.
 - Draft requirements: issue [#5](https://github.com/tyohDeveloper/multiCalc/issues/5).
