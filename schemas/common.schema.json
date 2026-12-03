@@ -1,0 +1,29 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "$id": "https://tyohdeveloper.github.io/multiCalc/schemas/common.schema.json",
+  "title": "multiCalc common definitions",
+  "description": "Shared definitions used by the other multiCalc schemas. Draft.",
+  "$defs": {
+    "symbol": {
+      "description": "Unique, language-independent key. English words or Unicode characters (for example, cosine or √). Must not contain whitespace.",
+      "type": "string",
+      "minLength": 1,
+      "pattern": "^\\S+$"
+    },
+    "shiftState": {
+      "description": "A shift state: a standard name, a soft-shift set name, or a combination of one sticky and one one-shot state joined by + (for example, alpha+magenta).",
+      "type": "string",
+      "pattern": "^[a-z][a-z0-9-]*(\\+[a-z][a-z0-9-]*)?$"
+    },
+    "localeTag": {
+      "description": "BCP 47-style language tag in lowercase, for example en or en-us.",
+      "type": "string",
+      "pattern": "^[a-z]{2,3}(-[a-z0-9]{2,8})*$"
+    },
+    "schemaVersion": {
+      "description": "Version of the schema this file was written against.",
+      "type": "integer",
+      "minimum": 1
+    }
+  }
+}

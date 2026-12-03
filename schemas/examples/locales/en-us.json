@@ -1,0 +1,6 @@
+{
+  "schemaVersion": 1,
+  "locale": "en-us",
+  "cascadesTo": "en",
+  "strings": { "error.divide-by-zero": "Division by zero" }
+}

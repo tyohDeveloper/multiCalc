@@ -1,0 +1,21 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "$id": "https://tyohdeveloper.github.io/multiCalc/schemas/binding.schema.json",
+  "title": "multiCalc binding file",
+  "description": "The single file that maps each executable function symbol to the name of the code that runs it. It is the only code–data link. Draft.",
+  "type": "object",
+  "required": ["schemaVersion", "bindings"],
+  "properties": {
+    "schemaVersion": { "$ref": "common.schema.json#/$defs/schemaVersion" },
+    "bindings": {
+      "type": "object",
+      "propertyNames": { "$ref": "common.schema.json#/$defs/symbol" },
+      "additionalProperties": {
+        "description": "Name of the executing code: a calculator function symbol, a standard JavaScript function, or an application function.",
+        "type": "string",
+        "minLength": 1
+      }
+    }
+  },
+  "additionalProperties": false
+}

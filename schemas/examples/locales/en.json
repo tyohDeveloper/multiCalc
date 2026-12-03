@@ -1,0 +1,10 @@
+{
+  "schemaVersion": 1,
+  "locale": "en",
+  "functions": {
+    "cosine": { "short": "COS", "long": "COSINE" },
+    "hyperbolic-cosine": { "short": "COSH", "long": "HYPERBOLIC COSINE" },
+    "+": { "short": "+", "long": "ADD" }
+  },
+  "strings": { "shift.magenta": "Magenta shift", "error.divide-by-zero": "Divide by zero" }
+}

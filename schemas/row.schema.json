@@ -1,0 +1,18 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "$id": "https://tyohdeveloper.github.io/multiCalc/schemas/row.schema.json",
+  "title": "multiCalc key row",
+  "description": "A row of keys, referenced by key symbol and spread evenly. Rows may change if keys of different heights need a grid instead (issue #53). Draft.",
+  "type": "object",
+  "required": ["schemaVersion", "symbol", "keys"],
+  "properties": {
+    "schemaVersion": { "$ref": "common.schema.json#/$defs/schemaVersion" },
+    "symbol": { "$ref": "common.schema.json#/$defs/symbol" },
+    "keys": {
+      "type": "array",
+      "minItems": 1,
+      "items": { "$ref": "common.schema.json#/$defs/symbol" }
+    }
+  },
+  "additionalProperties": false
+}

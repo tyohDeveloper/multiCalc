@@ -66,6 +66,7 @@ affiliated with or endorsed by them.
 - [Documentation site](https://tyohdeveloper.github.io/multiCalc/): the published docs on GitHub Pages.
 - [Requirements](docs/requirements/README.md): aspirations now; requirements as they develop.
 - [Wiki](docs/wiki/Home.md): concepts, background, and open questions.
+- [Schemas](docs/schemas/README.md): draft JSON Schemas for data-defined calculators.
 
 ### Wiki structure
 

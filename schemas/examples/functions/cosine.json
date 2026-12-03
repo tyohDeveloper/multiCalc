@@ -1,0 +1,7 @@
+{
+  "schemaVersion": 1,
+  "symbol": "cosine",
+  "description": "https://en.wikipedia.org/wiki/Sine_and_cosine",
+  "stack": { "consumes": 1, "pushes": 1 },
+  "domain": "floating"
+}

@@ -1,0 +1,39 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "$id": "https://tyohdeveloper.github.io/multiCalc/schemas/calculator.schema.json",
+  "title": "multiCalc calculator",
+  "description": "A calculator: its rows of keys and its shift states. Draft.",
+  "type": "object",
+  "required": ["schemaVersion", "symbol", "entry", "rows"],
+  "properties": {
+    "schemaVersion": { "$ref": "common.schema.json#/$defs/schemaVersion" },
+    "symbol": { "$ref": "common.schema.json#/$defs/symbol" },
+    "entry": { "type": "string", "enum": ["rpn", "infix"] },
+    "rows": {
+      "description": "Rows from top to bottom, by row symbol.",
+      "type": "array",
+      "minItems": 1,
+      "items": { "$ref": "common.schema.json#/$defs/symbol" }
+    },
+    "shifts": {
+      "description": "Shift states this calculator uses, with persistence for each (one-shot or sticky).",
+      "type": "object",
+      "propertyNames": { "type": "string", "pattern": "^[a-z][a-z0-9-]*$" },
+      "additionalProperties": {
+        "type": "object",
+        "required": ["persistence"],
+        "properties": {
+          "persistence": { "type": "string", "enum": ["one-shot", "sticky"] },
+          "soft": { "description": "True for a soft-shift set.", "type": "boolean", "default": false }
+        },
+        "additionalProperties": false
+      }
+    },
+    "stackDepth": {
+      "description": "Fixed stack depth, or omitted for unlimited (issue #39).",
+      "type": "integer",
+      "minimum": 1
+    }
+  },
+  "additionalProperties": false
+}

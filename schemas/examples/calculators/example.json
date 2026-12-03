@@ -1,0 +1,8 @@
+{
+  "schemaVersion": 1,
+  "symbol": "example-rpn",
+  "entry": "rpn",
+  "rows": ["row-1"],
+  "shifts": { "magenta": { "persistence": "one-shot" }, "alpha": { "persistence": "sticky" } },
+  "stackDepth": 4
+}

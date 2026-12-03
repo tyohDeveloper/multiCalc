@@ -1,0 +1,7 @@
+{
+  "schemaVersion": 1,
+  "symbol": "hyperbolic-cosine",
+  "description": "https://en.wikipedia.org/wiki/Hyperbolic_functions",
+  "stack": { "consumes": 1, "pushes": 1 },
+  "domain": "floating"
+}

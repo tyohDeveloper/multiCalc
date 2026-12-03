@@ -1,0 +1,59 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "$id": "https://tyohdeveloper.github.io/multiCalc/schemas/key.schema.json",
+  "title": "multiCalc key",
+  "description": "One key, one file. A key is either a function key or a shift key. Draft.",
+  "type": "object",
+  "required": ["schemaVersion", "symbol", "kind"],
+  "properties": {
+    "schemaVersion": { "$ref": "common.schema.json#/$defs/schemaVersion" },
+    "symbol": { "$ref": "common.schema.json#/$defs/symbol" },
+    "kind": { "type": "string", "enum": ["function", "shift"] },
+    "size": {
+      "description": "Size in layout units. Default 1 by 1; ENTER might be 2 by 1.",
+      "type": "object",
+      "properties": {
+        "width": { "type": "integer", "minimum": 1, "default": 1 },
+        "height": { "type": "integer", "minimum": 1, "default": 1 }
+      },
+      "additionalProperties": false
+    },
+    "functions": {
+      "description": "Function keys: the function symbol for each shift state this key supports. A state not listed has no function (blank and disabled).",
+      "type": "object",
+      "propertyNames": { "$ref": "common.schema.json#/$defs/shiftState" },
+      "additionalProperties": { "$ref": "common.schema.json#/$defs/symbol" }
+    },
+    "numeric": {
+      "description": "Function keys: the character added to the X register during number entry, for example 7, ., or A.",
+      "type": "string",
+      "minLength": 1,
+      "maxLength": 1
+    },
+    "softSets": {
+      "description": "Softkeys: for each soft-shift set, a replacement set of functions for this key.",
+      "type": "object",
+      "propertyNames": { "type": "string", "pattern": "^[a-z][a-z0-9-]*$" },
+      "additionalProperties": {
+        "type": "object",
+        "propertyNames": { "$ref": "common.schema.json#/$defs/shiftState" },
+        "additionalProperties": { "$ref": "common.schema.json#/$defs/symbol" }
+      }
+    },
+    "shift": {
+      "description": "Shift keys: the shift state this key turns on or off.",
+      "$ref": "common.schema.json#/$defs/shiftState"
+    }
+  },
+  "allOf": [
+    {
+      "if": { "properties": { "kind": { "const": "function" } } },
+      "then": { "anyOf": [ { "required": ["functions"] }, { "required": ["numeric"] } ], "not": { "required": ["shift"] } }
+    },
+    {
+      "if": { "properties": { "kind": { "const": "shift" } } },
+      "then": { "required": ["shift"], "not": { "anyOf": [ { "required": ["functions"] }, { "required": ["numeric"] }, { "required": ["softSets"] } ] } }
+    }
+  ],
+  "additionalProperties": false
+}

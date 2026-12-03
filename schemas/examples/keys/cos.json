@@ -1,0 +1,6 @@
+{
+  "schemaVersion": 1,
+  "symbol": "key-cos",
+  "kind": "function",
+  "functions": { "unshifted": "cosine", "magenta": "hyperbolic-cosine" }
+}

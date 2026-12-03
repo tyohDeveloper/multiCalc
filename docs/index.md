@@ -12,4 +12,5 @@ They will be brought over at the appropriate time.
 
 - [Wiki](wiki/Home.md): concepts, background, and open questions.
 - [Requirements](requirements/README.md): aspirations now; requirements as they develop.
+- [Schemas](schemas/README.md): draft JSON Schemas for data-defined calculators.
 - [Repository](https://github.com/tyohDeveloper/multiCalc) and [issues](https://github.com/tyohDeveloper/multiCalc/issues).

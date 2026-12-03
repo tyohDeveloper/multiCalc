@@ -1,0 +1,43 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "$id": "https://tyohdeveloper.github.io/multiCalc/schemas/locale.schema.json",
+  "title": "multiCalc locale",
+  "description": "One locale, one file. A regional variant (for example, en-us) names its base (en) and holds only the strings that differ; everything else cascades from the base. Draft.",
+  "type": "object",
+  "required": ["schemaVersion", "locale"],
+  "properties": {
+    "schemaVersion": { "$ref": "common.schema.json#/$defs/schemaVersion" },
+    "locale": { "$ref": "common.schema.json#/$defs/localeTag" },
+    "cascadesTo": {
+      "description": "Base locale this file falls back to.",
+      "$ref": "common.schema.json#/$defs/localeTag"
+    },
+    "functions": {
+      "description": "Function labels, keyed by function symbol.",
+      "type": "object",
+      "propertyNames": { "$ref": "common.schema.json#/$defs/symbol" },
+      "additionalProperties": {
+        "type": "object",
+        "properties": {
+          "short": { "type": "string", "minLength": 1 },
+          "medium": { "type": "string", "minLength": 1 },
+          "long": { "type": "string", "minLength": 1 },
+          "description": {
+            "description": "Language-specific link to a standard description, if it differs from the function's own (issue #25).",
+            "type": "string",
+            "format": "uri"
+          }
+        },
+        "minProperties": 1,
+        "additionalProperties": false
+      }
+    },
+    "strings": {
+      "description": "Interface text, keyed by semantic key.",
+      "type": "object",
+      "propertyNames": { "type": "string", "pattern": "^[a-z0-9]+([.-][a-z0-9]+)*$" },
+      "additionalProperties": { "type": "string" }
+    }
+  },
+  "additionalProperties": false
+}

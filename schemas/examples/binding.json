@@ -1,0 +1,8 @@
+{
+  "schemaVersion": 1,
+  "bindings": {
+    "cosine": "trig.cosine",
+    "hyperbolic-cosine": "Math.cosh",
+    "+": "arith.add"
+  }
+}
