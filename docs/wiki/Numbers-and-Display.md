@@ -203,7 +203,15 @@ complex math on calculators that use it.
 
 **Decision:** angles are in radians or decimal degrees, as a global setting for
 real and complex values. Degrees-minutes-seconds is not supported. The angle
-setting is a display and data-entry matter, not a datatype.
+setting is not a datatype.
+
+**How the setting works** (decided, #78; rewords "a display and data-entry
+matter"): values are plain numbers, stored as entered, with no conversion at
+entry or display. Angle functions read the setting: sin, cos, and tan take
+their input in the current unit, and asin, acos, atan, and the angle of a
+complex number return their result in it. Switching the setting changes no
+displayed value. In degree mode, trigonometric functions reduce the input in
+degrees before converting to radians, so sin 180° and cos 90° are exactly 0.
 
 **Trigonometric functions:** circular (Euclidean) functions are supported
 first, then hyperbolic functions.
@@ -272,7 +280,6 @@ datatypes. Whether any of them belongs in a calculator is a scope question
 
 - What precision limits apply, and how are they shown? (#36)
 - Is arbitrary-precision (bignum) arithmetic supported? (#37)
-- How does the angle setting work as a display and entry matter? (#78)
 - Is the character datatype a single character or a string? (#79)
 - Which functions snap to exact results, and within what tolerance? (#92)
 
