@@ -18,6 +18,30 @@ each will become a requirement only after it is discussed and agreed on.
   when a calculator needs them.
 - Over time, multiCalc should be able to represent well-known calculators.
 
+## Open questions
+
+These are questions, not requirements. Each answer may become a requirement
+once it is agreed on.
+
+### Localization
+
+See the [Localization](../wiki/Localization.md) wiki page.
+
+- [#18](https://github.com/tyohDeveloper/multiCalc/issues/18): How are localizations added or changed?
+- [#19](https://github.com/tyohDeveloper/multiCalc/issues/19): Is the number format independent of the language?
+- [#20](https://github.com/tyohDeveloper/multiCalc/issues/20): Does number entry follow the number format, or only display?
+- [#21](https://github.com/tyohDeveloper/multiCalc/issues/21): How do device settings interact with the user's locale?
+- [#22](https://github.com/tyohDeveloper/multiCalc/issues/22): Which date and time features do calculators need?
+
+### Function definitions
+
+See the [Functions and execution](../wiki/Functions-and-Execution.md) wiki page.
+
+- [#23](https://github.com/tyohDeveloper/multiCalc/issues/23): How are look-alike Unicode characters handled in function symbols?
+- [#24](https://github.com/tyohDeveloper/multiCalc/issues/24): How is operand order stated in a function's stack effect?
+- [#25](https://github.com/tyohDeveloper/multiCalc/issues/25): Should function description links follow the user's language?
+- [#26](https://github.com/tyohDeveloper/multiCalc/issues/26): How are effects on memory, other functions, and the display described?
+
 ## Where the discussion happens
 
 - Concepts and background: [wiki](../wiki/Home.md).
