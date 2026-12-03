@@ -18,6 +18,12 @@ yet known.
 - **Currency conversion:** like the unit-conversion apps, it isn't the point of
   the app.
 
+## Current status of suspect features
+
+Matrix math, graphing, and programming are currently suspect. They remain
+possible functions, possibly unlikely ones. Eventually the scope questions
+below need answers.
+
 ## Questions to examine
 
 These are questions to explore, not decisions.
@@ -45,9 +51,29 @@ than any calculator. Calculators are the right tool for a great deal of work,
 but much better graphing tools exist now than when the HP 42 and HP 48 came
 out.
 
+### User effort and quality of result
+
+Tracked in [#67](https://github.com/tyohDeveloper/multiCalc/issues/67).
+
+The question for each feature is user effort against the quality of the
+result.
+
+- **High school final:** doing all of that on a calculator would take too much
+  of the student's time, and most likely isn't what the exam is testing.
+- **Engineers, scientists, and auditors:** other tools are more likely to be
+  used.
+
+### Device emulations
+
+Tracked in [#68](https://github.com/tyohDeveloper/multiCalc/issues/68).
+
+If and when HP 42, HP 48, HP Prime G2, or TI-Nspire CX II CAS calculators are
+created, their matrix, graphing, and programming functions might be useless to
+the user. Whether emulations include them is a question to examine.
+
 ### What makes something belong in a calculator?
 
-Possible considerations:
+Possible considerations, all forms of user effort and quality of result:
 
 - **Entry burden:** how much the user must type before getting an answer.
 - **Frequency:** how often the target users need it.

@@ -68,6 +68,8 @@ once it is agreed on.
 - [#63](https://github.com/tyohDeveloper/multiCalc/issues/63): Where are the boundaries between multiCalc and other tools? (to examine)
 - [#64](https://github.com/tyohDeveloper/multiCalc/issues/64): How does a calculator direct the user to another tool?
 - [#66](https://github.com/tyohDeveloper/multiCalc/issues/66): Should multiCalc do graphics at all? (to examine)
+- [#67](https://github.com/tyohDeveloper/multiCalc/issues/67): Is user effort against quality of result the boundary test? (to examine)
+- [#68](https://github.com/tyohDeveloper/multiCalc/issues/68): Do device emulations include matrix, graphing, and programming functions? (to examine)
 - [#45](https://github.com/tyohDeveloper/multiCalc/issues/45): What does a calculator definition look like, and who writes it?
 - [#46](https://github.com/tyohDeveloper/multiCalc/issues/46): What accessibility requirements apply?
 
