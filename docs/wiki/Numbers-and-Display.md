@@ -199,6 +199,14 @@ Option B was chosen because it keeps real arithmetic exact to the IEEE
 decision, matches established calculator practice, and keeps the cost of
 complex math on calculators that use it.
 
+**Branch cuts** (decided, following established practice): complex functions
+with branch cuts (√, logarithms, powers, and the inverse trig and hyperbolic
+functions) follow Kahan's conventions, as C99 Annex G and Python's `cmath` do
+([Kahan, Branch Cuts for Complex Elementary Functions](https://www.arithmazium.org/classroom/lib/Kahan_Branch_Cuts_for_Elementary_Functions.pdf);
+[Python cmath](https://docs.python.org/3/library/cmath.html)). The sign of a
+zero part chooses the side of the cut, so √(−4 + 0i) is 2i and √(−4 − 0i)
+is −2i. This is why signed zero is kept internally even though it shows as 0.
+
 ## Angles
 
 **Decision:** angles are in radians or decimal degrees, as a global setting for
