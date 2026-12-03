@@ -40,7 +40,9 @@ Functions are data-defined, most likely in JSON files. Each function has:
   standard description (for example,
   [Sine and cosine](https://en.wikipedia.org/wiki/Sine_and_cosine)), not text
   written inside the application.
-- **Implementation reference:** a string that names what executes it; see
+- **Implementation:** resolved through the symbol. A single binding file maps
+  each executable symbol to the code that runs it; see
+  [Calculator definition](Calculator-Definition.md#the-codedata-link) and
   [Implementation sources](#implementation-sources).
 - **Stack effect:** how much of the stack it consumes and what it pushes back.
   The stack here is the RPN concept; infix calculators reuse the same concept.
@@ -49,7 +51,7 @@ Functions are data-defined, most likely in JSON files. Each function has:
 
 ## Implementation sources
 
-A function's implementation reference points to one of these:
+The binding file maps a function's symbol to one of these:
 
 1. **A calculator function:** another function defined in the calculator, by
    its name.
@@ -73,12 +75,13 @@ This is an example, not a schema. Field names and structure are undecided.
 {
   "symbol": "cosine",
   "description": "https://en.wikipedia.org/wiki/Sine_and_cosine",
-  "implementation": "trig.cosine",
   "stack": { "consumes": 1, "pushes": 1 }
 }
 ```
 
-The labels live in the localizations, keyed by the symbol, for example
+The code that runs it lives in the binding file, for example
+`cosine` → `trig.cosine`. The labels live in the localizations, keyed by the
+symbol, for example
 `en`: `cosine` → short `COS`, long `COSINE`.
 
 Stack behavior can be described in a Lisp-like way. This is an example of the
