@@ -81,11 +81,11 @@ X and Y registers and returns their sum:
 - How do functions report errors (such as division by zero or domain errors)
   consistently across entry styles?
 - How should look-alike Unicode characters be handled in symbols (for
-  example, `−` minus versus `-` hyphen-minus, or `×` versus `x`)?
+  example, `−` minus versus `-` hyphen-minus, or `×` versus `x`)? ([#23](https://github.com/tyohDeveloper/multiCalc/issues/23))
 - When popping order matters (subtraction, division, powers), how is the order
-  stated in the stack effect?
+  stated in the stack effect? ([#24](https://github.com/tyohDeveloper/multiCalc/issues/24))
 - Should description links point to the user's language edition where one
-  exists, for example a non-English Wikipedia article?
-- How are effects on memory, other functions, and the display described?
+  exists, for example a non-English Wikipedia article? ([#25](https://github.com/tyohDeveloper/multiCalc/issues/25))
+- How are effects on memory, other functions, and the display described? ([#26](https://github.com/tyohDeveloper/multiCalc/issues/26))
 
 [Home](Home.md)
