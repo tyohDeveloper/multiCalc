@@ -20,6 +20,7 @@ each will become a requirement only after it is discussed and agreed on.
 
 ## Where the discussion happens
 
+- Concepts and background: [wiki](../wiki/Home.md).
 - Draft requirements: issue [#5](https://github.com/tyohDeveloper/multiCalc/issues/5).
 - Open questions and decisions: issues labeled `question` and `decision`.
 - Device emulation: issues labeled `emulation`.

@@ -64,7 +64,7 @@ affiliated with or endorsed by them.
 ## Documentation
 
 - [Requirements](docs/requirements/README.md): aspirations now; requirements as they develop.
-- [Wiki](wiki/Home.md): concepts, background, and open questions.
+- [Wiki](docs/wiki/Home.md): concepts, background, and open questions.
 
 ## Contributing
 

@@ -16,6 +16,6 @@ questions, not designs or decisions.
 
 ## Related
 
-- [README](../README.md)
-- [Requirements](../docs/requirements/README.md): aspirations now; requirements as they develop.
+- [README](../../README.md)
+- [Requirements](../requirements/README.md): aspirations now; requirements as they develop.
 - Draft requirements: issue [#5](https://github.com/tyohDeveloper/multiCalc/issues/5).
