@@ -219,6 +219,24 @@ Rounding applies to the stored binary value, which is often not exactly the
 decimal value typed. For example, `2.675` is stored slightly below 2.675, so
 it rounds to `2.67` under any rounding rule.
 
+## Near-exact results
+
+**Decision** (#91): binary floating point leaves residues (in JavaScript,
+`Math.sin(Math.PI)` is 1.2246467991473532e-16, because `Math.PI` is only the
+nearest binary64 value to π). This is handled as follows:
+
+- **Mainly a display matter.** Residues matter mostly for programming (for
+  example, looping until a result equals 0), which isn't planned, so no
+  tolerant comparisons are needed now.
+- **Stored values follow IEEE 754 precision rules.**
+- **Functions may snap to exact results.** A function may check its result
+  against the known exact value and return that value when it is really close:
+  sin(π) returns 0. An input within the last few bits of a special point also
+  snaps. The risk, returning 0 for an input that differs from π only in its
+  last bits, is accepted: "close enough" suits calculator users, as slide rules
+  and analog computers built it in, and multiCalc isn't for work at the limits
+  of precision. Which functions, points, and tolerances is open (#92).
+
 ## Function domains
 
 A function's domain lists the datatypes it accepts (see Datatypes):
@@ -238,6 +256,6 @@ datatypes. Whether any of them belongs in a calculator is a scope question
 - Is arbitrary-precision (bignum) arithmetic supported? (#37)
 - How does the angle setting work as a display and entry matter? (#78)
 - Is the character datatype a single character or a string? (#79)
-- How are nearly equal and nearly zero results handled? (#91)
+- Which functions snap to exact results, and within what tolerance? (#92)
 
 [Home](Home.md)
