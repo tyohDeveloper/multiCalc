@@ -3,9 +3,9 @@
 Tools for rapidly creating web calculators.
 
 > Status: pre-development. This repository currently holds concepts,
-> requirements, and documentation only. No code or architecture has been
-> committed yet; both will follow the shared engineering standards once those
-> are ready.
+> [requirements](docs/requirements/README.md), and documentation only. No code
+> or architecture has been committed yet; both will follow the shared
+> [engineering standards](https://github.com/tyohDeveloper/engineering-standards) once those are ready.
 
 ## Purpose
 
@@ -66,6 +66,14 @@ affiliated with or endorsed by them.
 - [Documentation site](https://tyohdeveloper.github.io/multiCalc/): the published docs on GitHub Pages.
 - [Requirements](docs/requirements/README.md): aspirations now; requirements as they develop.
 - [Wiki](docs/wiki/Home.md): concepts, background, and open questions.
+
+## Engineering standards
+
+multiCalc will follow the shared
+[engineering standards](https://github.com/tyohDeveloper/engineering-standards). They are still
+evolving, so multiCalc has **not adopted them yet**: this is a pointer only.
+No version is pinned, and no adoption record or checks are in the repository.
+Adoption will happen in a later, separate change once the standards are stable.
 
 ## Contributing
 
