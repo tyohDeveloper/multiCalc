@@ -12,9 +12,15 @@ it is discussed and agreed on, keeping its R number.
 
 Agreed requirements. Numbers match the drafts in issue #5.
 
+- **R1. Rapid creation:** it is fast to create new web calculators from a
+  description or definition, instead of building each one from scratch.
 - **R2. Single standalone file:** the primary deliverable is a single,
   standalone HTML5 file that runs in a modern browser with no server, install,
   or network connection.
+- **R3. Native wrapping:** a calculator can be wrapped as a native app for
+  iOS, macOS, Windows, and Android, and possibly Linux.
+- **R4. Many devices:** where possible, a calculator runs on desktop browsers,
+  tablets and phones of different sizes, and in the wrapped apps.
 - **R5. No backend:** nothing is stored on a server.
 - **R6. Local data:** any datastore is local to the user, so no authentication
   or authorization is needed.
@@ -22,6 +28,8 @@ Agreed requirements. Numbers match the drafts in issue #5.
   download/upload to and from the user's file system.
 - **R8. Tolerance of bad data:** malformed or corrupt local files are ignored,
   not treated as fatal. The calculator keeps working and doesn't throw.
+- **R9. Basic by default:** most calculators need only basic input,
+  computation, and display.
 
 ## Aspirations
 
