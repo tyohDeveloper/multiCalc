@@ -4,8 +4,24 @@ This directory will hold multiCalc's requirements as they develop. It is
 intentionally almost empty: requirements are discovered through the process,
 not written up front.
 
-Until then, this page records aspirations only. They are not commitments, and
-each will become a requirement only after it is discussed and agreed on.
+Aspirations are not commitments. Draft requirements are collected in
+[issue #5](https://github.com/tyohDeveloper/multiCalc/issues/5); each one moves to the Requirements section below only after
+it is discussed and agreed on, keeping its R number.
+
+## Requirements
+
+Agreed requirements. Numbers match the drafts in issue #5.
+
+- **R2. Single standalone file:** the primary deliverable is a single,
+  standalone HTML5 file that runs in a modern browser with no server, install,
+  or network connection.
+- **R5. No backend:** nothing is stored on a server.
+- **R6. Local data:** any datastore is local to the user, so no authentication
+  or authorization is needed.
+- **R7. Download/upload persistence:** persistent data is saved and loaded by
+  download/upload to and from the user's file system.
+- **R8. Tolerance of bad data:** malformed or corrupt local files are ignored,
+  not treated as fatal. The calculator keeps working and doesn't throw.
 
 ## Aspirations
 
