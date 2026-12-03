@@ -13,5 +13,38 @@
   ],
   "effects": [
     "reads-angle-mode"
-  ]
+  ],
+  "exactResults": {
+    "toleranceUlps": 4,
+    "points": [
+      {
+        "at": "k*2*pi",
+        "result": 1
+      },
+      {
+        "at": "pi + k*2*pi",
+        "result": -1
+      },
+      {
+        "at": "pi/2 + k*pi",
+        "result": 0
+      },
+      {
+        "at": "pi/3 + k*2*pi",
+        "result": 0.5
+      },
+      {
+        "at": "-pi/3 + k*2*pi",
+        "result": 0.5
+      },
+      {
+        "at": "2*pi/3 + k*2*pi",
+        "result": -0.5
+      },
+      {
+        "at": "-2*pi/3 + k*2*pi",
+        "result": -0.5
+      }
+    ]
+  }
 }

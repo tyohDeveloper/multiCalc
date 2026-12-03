@@ -258,7 +258,26 @@ nearest binary64 value to π). This is handled as follows:
   snaps. The risk, returning 0 for an input that differs from π only in its
   last bits, is accepted: "close enough" suits calculator users, as slide rules
   and analog computers built it in, and multiCalc isn't for work at the limits
-  of precision. Which functions, points, and tolerances is open (#92).
+  of precision.
+- **Which functions snap** (decided, #92):
+  - **sin, cos, and tan** snap where the exact value is representable: 0 and
+    ±1 at multiples of π/2; ±½ at the π/6 points (sin) and π/3 points (cos);
+    tan is 0 at multiples of π and ±1 at π/4 + kπ/2. Values such as √2/2 have
+    no exact binary64 value and are not snapped.
+  - **tan at π/2 + kπ** reports invalid input instead of a huge finite value.
+  - **asin, acos, and atan** return the exact special angle for inputs of
+    exactly 0, ±½, and ±1 (in degree mode, asin 0.5 is exactly 30).
+  - **Complex results:** the real and imaginary parts snap separately to 0, 1,
+    or −1.
+  - **Not snapped:** +, −, ×, ÷, √, ∛, logarithms, exp, and powers, which are
+    correctly rounded or already exact. Residues from chained steps, such as
+    e^(ln 10) = 10.000000000000002, are left to the display.
+  - **Tolerance:** within 4 units in the last place (ulps) of the input.
+  - **Declared in each function's definition** (the `exactResults` field of the
+    function schema), and always on.
+  - **Practice followed:** degree mode works like the IEEE 754 recommended
+    sinPi and cosPi functions (C23 `sinpi`, `cospi`), which reduce angles
+    exactly ([IEEE Std 754-2008](https://pub.sergev.org/doc/ieee754-2008.pdf)).
 - **Infix intermediates are not cleaned.** Residues near 1, 0, or −1 in the
   middle of an infix expression are handled only in the display of the final
   result, not corrected before the next operation. A function that already
@@ -281,6 +300,5 @@ datatypes. Whether any of them belongs in a calculator is a scope question
 - What precision limits apply, and how are they shown? (#36)
 - Is arbitrary-precision (bignum) arithmetic supported? (#37)
 - Is the character datatype a single character or a string? (#79)
-- Which functions snap to exact results, and within what tolerance? (#92)
 
 [Home](Home.md)

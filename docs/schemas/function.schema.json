@@ -66,6 +66,51 @@
         "type": "string"
       },
       "uniqueItems": true
+    },
+    "exactResults": {
+      "description": "Optional snapping to exact results (Numbers and display wiki page, Near-exact results). When an input lies within toleranceUlps of a listed point, the function returns the listed result exactly. For complex results, the real and imaginary parts snap separately to 0, 1, or -1.",
+      "type": "object",
+      "required": [
+        "toleranceUlps",
+        "points"
+      ],
+      "additionalProperties": false,
+      "properties": {
+        "toleranceUlps": {
+          "type": "integer",
+          "minimum": 0,
+          "description": "Units in the last place of the input."
+        },
+        "points": {
+          "type": "array",
+          "minItems": 1,
+          "items": {
+            "type": "object",
+            "required": [
+              "at",
+              "result"
+            ],
+            "additionalProperties": false,
+            "properties": {
+              "at": {
+                "type": "string",
+                "description": "The input points, for example \"k*pi\" or \"pi/6 + 2*k*pi\", with k any integer."
+              },
+              "result": {
+                "description": "The exact result, or \"invalid\" to report invalid input (for example, tan at pi/2 + k*pi).",
+                "oneOf": [
+                  {
+                    "type": "number"
+                  },
+                  {
+                    "const": "invalid"
+                  }
+                ]
+              }
+            }
+          }
+        }
+      }
     }
   },
   "additionalProperties": false
