@@ -68,6 +68,65 @@ includes hyperbolic functions.
 In multiCalc there is no technical reason for softkeys to be limited to the
 top row: any key could be a softkey. That is likely too confusing for now.
 
+## Softkeys and menus (proposed)
+
+A proposal for HP 42S and HP 48G style softkeys only. Not yet agreed.
+
+### How the devices work
+
+- **HP 48G:** six blank white menu keys sit under the display. The current
+  menu's six labels are shown along the bottom of the display. Menus with more
+  than six entries have pages: `NXT` shows the next page and left-shift `NXT`
+  (`PREV`) the previous one, cycling back to the first page. A label with a
+  folder tab opens a submenu
+  ([HP 48G Series User's Guide](https://archive.org/stream/hp-48g-series-users-guide-english-e-00048-90126/HP%2048g%20series_user's%20guide_English_E_00048-90126_djvu.txt)).
+- **HP 42S:** the top row of keys acts as menu keys when a menu is open, with
+  labels on the display. Multi-row menus are moved through with the up and
+  down keys, menus lead to submenus, and `EXIT` returns to the previous menu
+  ([HP Museum: HP-42S](https://www.hpmuseum.org/hp42s.htm)). Its alphabet is a
+  menu, too: letters are typed through the ALPHA menu.
+
+### Proposed model
+
+- **Menus are data.** One file per menu. A menu has a symbol and one or more
+  pages; each page has one slot per softkey (six for these devices). A slot
+  holds a function (optionally with functions for other shift states), a
+  submenu reference, or nothing.
+- **Softkeys are declared by the calculator.** The calculator names its
+  softkey row. With no menu open, those keys run their own functions (as on
+  the HP 42S top row) or are blank (as on the HP 48G).
+- **Opening a menu is a function.** A key's function can name a menu, for
+  example a shifted `MODES` key that opens the modes menu.
+- **A menu is sticky.** It stays open until the user leaves it, which matches
+  the soft-shift decision.
+- **Navigation is functions bound to keys.** Next page, previous page, and
+  exit (back to the parent menu, or out) are ordinary functions, so the HP 48G
+  binds them to `NXT` and `PREV` and the HP 42S binds them to its up, down, and
+  `EXIT` keys. Paging wraps from the last page to the first.
+- **Submenus keep a trail.** Opening a submenu remembers its parent, so exit
+  returns there.
+- **Labels follow the key-face rule.** Each softkey's face shows its slot's
+  label. For device fidelity, the menu labels can also appear on the display's
+  bottom line, as on both devices, with submenu slots marked (the HP 48G uses a
+  folder tab).
+- **Shifts still apply.** A one-shot shift applies on top of the open menu for
+  one key press, so a slot can define shifted functions (for example, lowercase
+  letters in an HP 42S-style ALPHA menu).
+- **Dynamic menus wait.** Menus built from memory contents (variable catalogs,
+  a custom menu) wait for memory.
+
+### Changes this would need
+
+- **Menus as a separate layer:** on the HP 48G, a menu stays open while alpha
+  is on, and the menu keys type letters. That conflicts with the decision that
+  at most one sticky shift is active ([#47](https://github.com/tyohDeveloper/multiCalc/issues/47)). The proposal treats an open
+  menu as its own layer: at most one menu, one sticky shift, and one one-shot
+  shift at a time.
+- **Schema:** the draft key schema's per-key `softSets` would be replaced by
+  menu files, so key files stay unchanged when menus change.
+
+Related questions: [#55](https://github.com/tyohDeveloper/multiCalc/issues/55), [#56](https://github.com/tyohDeveloper/multiCalc/issues/56), [#57](https://github.com/tyohDeveloper/multiCalc/issues/57).
+
 ## Key shapes and layout
 
 - **Widths vary.** For example, on an HP the `9` key is single width and the
