@@ -48,7 +48,8 @@ only for navigation (this README's Documentation list, the documentation index,
 the wiki Home page, and page footers) and for external sources.
 
 These rules, together with the priorities and dependencies on the Requirements
-page, are candidates for the shared engineering standards. The standards
+page, are proposed for the shared engineering standards (engineering-standards
+issue #43). The standards
 already apply similar rules to code. Until the standards adopt them, they are
 local to multiCalc.
 
