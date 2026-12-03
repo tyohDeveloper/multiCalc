@@ -85,18 +85,18 @@ through the ALPHA menu on the top-row softkeys, into a separate ALPHA register
 ## Open questions
 
 - Can shifts combine (for example, alpha plus magenta for lowercase letters,
-  as on the HP 48)?
+  as on the HP 48)? ([#47](https://github.com/tyohDeveloper/multiCalc/issues/47))
 - What exactly are the bottom and numeric functions, and how do they differ
-  from the main function and digit entry?
+  from the main function and digit entry? ([#48](https://github.com/tyohDeveloper/multiCalc/issues/48))
 - What does a key show in a shift state where it has no function: blank,
-  dimmed, or its unshifted label?
+  dimmed, or its unshifted label? ([#49](https://github.com/tyohDeveloper/multiCalc/issues/49))
 - How is the current shift state shown (for example, annunciators or a
-  colored keypad background)?
+  colored keypad background)? ([#50](https://github.com/tyohDeveloper/multiCalc/issues/50))
 - Does a second press of a sticky shift turn it off, and can alpha be
-  one-shot as well as locked, as on the HP 48?
+  one-shot as well as locked, as on the HP 48? ([#51](https://github.com/tyohDeveloper/multiCalc/issues/51))
 - Does alpha always append to the X register, or can a calculator use a
-  separate alpha register, as on the HP-42S?
+  separate alpha register, as on the HP-42S? ([#52](https://github.com/tyohDeveloper/multiCalc/issues/52))
 - How are key shapes and positions described in data, and what is the
-  minimum touch size for a key?
+  minimum touch size for a key? ([#53](https://github.com/tyohDeveloper/multiCalc/issues/53))
 
 [Home](Home.md)

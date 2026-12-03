@@ -55,6 +55,18 @@ See the [Data and persistence](../wiki/Data-and-Persistence.md) wiki page.
 - [#27](https://github.com/tyohDeveloper/multiCalc/issues/27): Should users be told when a file is ignored?
 - [#28](https://github.com/tyohDeveloper/multiCalc/issues/28): Can browser storage be used as a cache alongside download/upload?
 
+### Keys and keypad
+
+See the [Keys and keypad](../wiki/Keys-and-Keypad.md) wiki page.
+
+- [#47](https://github.com/tyohDeveloper/multiCalc/issues/47): Can shift states combine?
+- [#48](https://github.com/tyohDeveloper/multiCalc/issues/48): What are the bottom and numeric key functions?
+- [#49](https://github.com/tyohDeveloper/multiCalc/issues/49): What does a key show in a shift state where it has no function?
+- [#50](https://github.com/tyohDeveloper/multiCalc/issues/50): How is the current shift state shown?
+- [#51](https://github.com/tyohDeveloper/multiCalc/issues/51): How do sticky shifts turn on and off?
+- [#52](https://github.com/tyohDeveloper/multiCalc/issues/52): Does alpha entry go to the X register or a separate alpha register?
+- [#53](https://github.com/tyohDeveloper/multiCalc/issues/53): How are key shapes and positions described in data?
+
 ### Numbers and display
 
 See the [Numbers and display](../wiki/Numbers-and-Display.md) wiki page.
@@ -109,6 +121,7 @@ See the [Device emulation](../wiki/Device-Emulation.md) wiki page.
 
 - Concepts and background: [wiki](../wiki/Home.md).
 - Data and persistence: [Data and persistence](../wiki/Data-and-Persistence.md) wiki page; issues labeled `persistence`.
+- Keys and keypad: [Keys and keypad](../wiki/Keys-and-Keypad.md) wiki page; issues labeled `keypad`.
 - Numbers and display: [Numbers and display](../wiki/Numbers-and-Display.md) wiki page; issues labeled `numerics`.
 - Localization: [Localization](../wiki/Localization.md) wiki page; issues labeled `localization`.
 - Function definitions: [Functions and execution](../wiki/Functions-and-Execution.md) wiki page; issues labeled `functions`.
