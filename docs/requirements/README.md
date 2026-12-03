@@ -173,7 +173,13 @@ See the [Numbers and display](../wiki/Numbers-and-Display.md) wiki page.
 - [#78](https://github.com/tyohDeveloper/multiCalc/issues/78): How does the angle setting work as a display and entry matter?
 - [#79](https://github.com/tyohDeveloper/multiCalc/issues/79): Is the character datatype a single character or a string?
 - [#65](https://github.com/tyohDeveloper/multiCalc/issues/65): Are gradians needed as an angle unit?
-- [#82](https://github.com/tyohDeveloper/multiCalc/issues/82): Are solid angles and their functions supported in the future? (low probability)
+
+### Low priority
+
+Questions that are unlikely to become requirements. They are kept so they are
+not lost.
+
+- [#82](https://github.com/tyohDeveloper/multiCalc/issues/82): Are solid angles (3D) and their functions supported in the future? If ever, steradians only; other units are even less likely.
 
 ### Constants
 
