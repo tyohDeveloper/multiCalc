@@ -36,10 +36,16 @@ Brouhaha table is the more detailed source.
 
 ## Variants and firmware
 
+Reference release (most current, per the Device emulation wiki page): the
+HP-12C "Euro" (2022, firmware 2015-01-30) for the HP-12C family. For the
+Platinum family, the most current release identified is the "2×CR2032" model
+(2008, firmware Ver 02).
+
 Two families, with many variants:
 
 | Variant | Year | What changed | Source |
 |---|---|---|---|
+| HP 12c Platinum "2×CR2032" | 2008 | Second coin cell; same Ver 02 firmware as the "parens" model | [Tangentsoft](https://tangentsoft.com/rpn/wiki?name=Recognizing+HP-12C+Variants) |
 | HP-12C original | 1981 | Voyager-series launch model; Nut CPU | [Tangentsoft](https://tangentsoft.com/rpn/wiki?name=Recognizing+HP-12C+Variants) |
 | HP-12C 3 V Nut | 2001 | Nut redesign for a lower voltage; one CR2032 cell | [Tangentsoft](https://tangentsoft.com/rpn/wiki?name=Recognizing+HP-12C+Variants) |
 | HP 12c Platinum | 2003 | New 6502-compatible hardware; adds algebraic (ALG) mode | [Tangentsoft](https://tangentsoft.com/rpn/wiki?name=Recognizing+HP-12C+Variants), [Brouhaha](http://www.brouhaha.com/~eric/hpcalc/voyager/variants.html) |

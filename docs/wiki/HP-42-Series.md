@@ -32,7 +32,8 @@ The sources disagree on the display's pixel width: 131 × 16
 
 ## Variants and firmware
 
-HP made one model. Its ROM version can be read through a built-in debugger
+HP made one model, so it is the reference release (per the Device emulation
+wiki page); where ROM revisions differ, the latest applies. Its ROM version can be read through a built-in debugger
 (ON and LOG together, then the decimal point)
 ([Thimet](https://www.thimet.de/CalcCollection/Calculators/HP-42S/Contents.htm)),
 but no source found lists the ROM revisions or how they differ.

@@ -13,6 +13,11 @@ IEEE 754 binary64 arithmetic). Each behavioral device lists its overrides.
 **Faithful** emulation, matching a device's precision, rounding, error
 messages, edge cases, and timing, is not a target.
 
+## Reference release
+
+**Decision:** where a device's releases conflict, the most current release is
+the reference. Which variants are in scope at all is still open (#10).
+
 ## Open questions
 
 - Emulation approach: original firmware or clean-room reimplementation? (#7)
