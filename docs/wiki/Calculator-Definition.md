@@ -41,6 +41,28 @@ Why the extra layer:
   one in step with the codebase could become intractable. A single binding
   file makes every data-to-code link visible in one place.
 
+## File organization
+
+**Decision:** while the project is in early development, each item has its own
+file, so no single file becomes intractably large:
+
+- **One file per function.** Function text strings are not in the function
+  file; they are linked by symbol to the locale files.
+- **One file per locale.** For example, `en`, then `en-us`, which cascades to
+  `en` and holds only what differs, then `fr` for French, and so on. Languages
+  are never mixed in one file.
+- **One file per key.** Keys are already complex enough.
+- **Rows reference keys, and the calculator references rows.** This may change
+  if keys of different heights need a grid instead ([#53](https://github.com/tyohDeveloper/multiCalc/issues/53)), but the concept is
+  the same: each level references the one below by symbol.
+- **One binding file** for all symbol-to-code links.
+
+Every function and key has its own unique symbol, so linking them is
+straightforward. Whether the runtime loads each file separately or the files
+are merged at build time is an optimization question ([#74](https://github.com/tyohDeveloper/multiCalc/issues/74)).
+
+Draft schemas for each file kind are in [`docs/schemas/`](../schemas/README.md).
+
 ## Format
 
 **Decision:** the data files are JSON. YAML was considered but lacks

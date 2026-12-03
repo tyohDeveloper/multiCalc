@@ -95,6 +95,9 @@ develop.
 - **JSON definitions:** calculator definitions (functions, keys, layout) are
   JSON files, with structure enforced by JSON Schema; files that fail their
   schema are ignored (R8). See [Calculator definition](../wiki/Calculator-Definition.md#format).
+- **One file per item:** one file per function, locale, and key; rows
+  reference keys and calculators reference rows; one binding file. See
+  [Calculator definition](../wiki/Calculator-Definition.md#file-organization).
 
 ## Open questions
 
