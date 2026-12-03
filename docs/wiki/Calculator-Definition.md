@@ -46,6 +46,12 @@ Why the extra layer:
 **Decision:** the data files are JSON. YAML was considered but lacks
 enforceable structure.
 
+**Decision** ([#72](https://github.com/tyohDeveloper/multiCalc/issues/72)): structure is enforced with
+[JSON Schema](https://json-schema.org/specification). Each kind of definition
+file (function, key, layout, and so on) has a schema. Files that don't match
+their schema are malformed and are ignored, not fatal (R8). Which JSON Schema
+version to use, and how schemas themselves are versioned, are still open.
+
 ## Runtime
 
 The application is expected to be fast enough to build each calculator from
@@ -55,7 +61,8 @@ compiled into executable code.
 ## Open questions
 
 - Is the display data-defined, and how much of it? ([#71](https://github.com/tyohDeveloper/multiCalc/issues/71))
-- How is JSON structure enforced (for example, with JSON Schema)? ([#72](https://github.com/tyohDeveloper/multiCalc/issues/72))
+- How are the schemas versioned, so older definition files can still be read
+  or are safely ignored? ([#72](https://github.com/tyohDeveloper/multiCalc/issues/72))
 - How is the binding file checked against the function definitions and the
   codebase, so that every symbol has a binding and every binding exists? ([#73](https://github.com/tyohDeveloper/multiCalc/issues/73))
 - At what point, if any, would building at runtime be too slow, so that
