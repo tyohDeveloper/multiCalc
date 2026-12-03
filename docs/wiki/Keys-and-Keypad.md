@@ -82,18 +82,34 @@ above the keys. It has no letters on the keyboard: characters are typed
 through the ALPHA menu on the top-row softkeys, into a separate ALPHA register
 ([HP-42S Owner's Manual](https://archive.org/stream/hp-42s-owners-manual/HP-42s-Owners-Manual_djvu.txt)).
 
+## Shift decisions
+
+- **Combining** ([#47](https://github.com/tyohDeveloper/multiCalc/issues/47)): at most one sticky shift and one one-shot
+  shift can be active together. A one-shot shift applies on top of a sticky
+  shift for one key press, for example alpha plus magenta for a lowercase
+  letter. Two one-shot shifts never combine: selecting a second one replaces
+  the first. Each combination is a named state in a key's data (for example,
+  `alpha+magenta`); a key that doesn't define it has no function in that
+  state.
+- **No function in a state** ([#49](https://github.com/tyohDeveloper/multiCalc/issues/49)): the key is blank and visibly
+  disabled. Pressing it does nothing except clear a one-shot shift, consistent
+  with one-shot shifts reverting after any key press. It never falls back to
+  the unshifted function.
+- **Showing the state** ([#50](https://github.com/tyohDeveloper/multiCalc/issues/50)): three signals together, so color is
+  never the only one: the changed key labels, an indicator in the display area
+  naming the shift (for example, `MAG` or `α`), and a keypad tint as a
+  secondary cue. Shift changes are announced to screen readers.
+- **Persistence** ([#51](https://github.com/tyohDeveloper/multiCalc/issues/51)): whether a shift is one-shot or sticky is a
+  property of each shift in the calculator's data. Pressing an active shift's
+  key turns it off. Selecting a different shift of the same kind replaces it.
+  A one-shot shift selected while a sticky shift is on applies for one key,
+  then the sticky shift resumes. HP 48-style alpha (once for one key, twice to
+  lock) may be added later as a device-specific option.
+
 ## Open questions
 
-- Can shifts combine (for example, alpha plus magenta for lowercase letters,
-  as on the HP 48)? ([#47](https://github.com/tyohDeveloper/multiCalc/issues/47))
 - What exactly are the bottom and numeric functions, and how do they differ
   from the main function and digit entry? ([#48](https://github.com/tyohDeveloper/multiCalc/issues/48))
-- What does a key show in a shift state where it has no function: blank,
-  dimmed, or its unshifted label? ([#49](https://github.com/tyohDeveloper/multiCalc/issues/49))
-- How is the current shift state shown (for example, annunciators or a
-  colored keypad background)? ([#50](https://github.com/tyohDeveloper/multiCalc/issues/50))
-- Does a second press of a sticky shift turn it off, and can alpha be
-  one-shot as well as locked, as on the HP 48? ([#51](https://github.com/tyohDeveloper/multiCalc/issues/51))
 - Does alpha always append to the X register, or can a calculator use a
   separate alpha register, as on the HP-42S? ([#52](https://github.com/tyohDeveloper/multiCalc/issues/52))
 - How are key shapes and positions described in data, and what is the

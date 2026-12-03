@@ -30,6 +30,12 @@ develop.
 - **At least 64-bit binary types:** integers and floating point are at least
   64 bits; 32-bit types are not supported. 80-bit extended precision is not
   supported, because it doesn't fit naturally in JavaScript.
+- **Shift behavior:** at most one sticky and one one-shot shift combine;
+  keys with no function in a state are blank and disabled; the shift state is
+  shown by labels, a display indicator, and a tint, never color alone; and
+  one-shot or sticky is set per shift in data. See
+  [Keys and keypad](../wiki/Keys-and-Keypad.md#shift-decisions)
+  ([#47](https://github.com/tyohDeveloper/multiCalc/issues/47), [#49](https://github.com/tyohDeveloper/multiCalc/issues/49), [#50](https://github.com/tyohDeveloper/multiCalc/issues/50), [#51](https://github.com/tyohDeveloper/multiCalc/issues/51)).
 
 ## Open questions
 
@@ -59,11 +65,7 @@ See the [Data and persistence](../wiki/Data-and-Persistence.md) wiki page.
 
 See the [Keys and keypad](../wiki/Keys-and-Keypad.md) wiki page.
 
-- [#47](https://github.com/tyohDeveloper/multiCalc/issues/47): Can shift states combine?
 - [#48](https://github.com/tyohDeveloper/multiCalc/issues/48): What are the bottom and numeric key functions?
-- [#49](https://github.com/tyohDeveloper/multiCalc/issues/49): What does a key show in a shift state where it has no function?
-- [#50](https://github.com/tyohDeveloper/multiCalc/issues/50): How is the current shift state shown?
-- [#51](https://github.com/tyohDeveloper/multiCalc/issues/51): How do sticky shifts turn on and off?
 - [#52](https://github.com/tyohDeveloper/multiCalc/issues/52): Does alpha entry go to the X register or a separate alpha register?
 - [#53](https://github.com/tyohDeveloper/multiCalc/issues/53): How are key shapes and positions described in data?
 
