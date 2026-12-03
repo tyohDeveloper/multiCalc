@@ -195,7 +195,13 @@ complex math on calculators that use it.
 
 **Decision:** angles are in radians or decimal degrees, as a global setting for
 real and complex values. Degrees-minutes-seconds is not supported. The angle
-setting is a display and data-entry matter, not a datatype. Whether gradians are needed is open
+setting is a display and data-entry matter, not a datatype.
+
+**Trigonometric functions:** circular (Euclidean) functions are supported
+first, then hyperbolic functions.
+
+**Solid angles** (3D) are a low-probability future requirement; if ever
+supported, likely steradians only ([#82](https://github.com/tyohDeveloper/multiCalc/issues/82)). Whether gradians are needed is open
 ([#65](https://github.com/tyohDeveloper/multiCalc/issues/65)).
 
 ## Display
@@ -240,5 +246,6 @@ datatypes. Whether any of them belongs in a calculator is a scope question
   stored in radians and converted at entry and display, and how does a
   function such as cosine know its input is an angle? ([#78](https://github.com/tyohDeveloper/multiCalc/issues/78))
 - Is the character datatype a single character or a string? ([#79](https://github.com/tyohDeveloper/multiCalc/issues/79))
+- Are solid angles and their functions supported in the future? ([#82](https://github.com/tyohDeveloper/multiCalc/issues/82))
 
 [Home](Home.md)

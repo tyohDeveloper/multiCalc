@@ -30,7 +30,7 @@
       }
     },
     "stackDepth": {
-      "description": "Fixed stack depth, or omitted for unlimited (issue #39).",
+      "description": "Stack depth. HP-style RPN calculators use 4 (X, Y, Z, T) in the first implementation (issue #39).",
       "type": "integer",
       "minimum": 1
     }

@@ -24,6 +24,20 @@ operations.
 The working assumption is that a function's meaning (its inputs, results, and
 behavior) is separate from how a particular calculator lets the user enter it.
 
+## Stack
+
+**Decision** ([#39](https://github.com/tyohDeveloper/multiCalc/issues/39)):
+
+- **HP-style RPN first:** HP-style calculators are a higher priority than
+  infix calculators. The first implementation covers them, with the
+  infrastructure in place to add infix later without major rework.
+- **Four-level stack:** HP-style calculators have X, Y, Z, and T registers.
+  The first implementation supports a four-element stack, including HP
+  behavior such as the T value being duplicated when the stack drops.
+- **Different stack models:** that T behavior would be unwanted in an infix
+  calculator, so RPN and infix stacks differ. Infix calculators, and other RPN
+  calculators, may need a larger stack than four entries.
+
 ## Function kinds
 
 There are two kinds of function:
@@ -104,8 +118,6 @@ X and Y registers and returns their sum:
 ## Open questions
 
 - How are functions with several results shown on an infix calculator? ([#38](https://github.com/tyohDeveloper/multiCalc/issues/38))
-- Is the stack depth fixed per calculator (for example, four levels) or
-  unlimited, and is that part of the calculator's definition? ([#39](https://github.com/tyohDeveloper/multiCalc/issues/39))
 - Which RPN-only concepts (such as last-x, roll, and swap) need infix
   equivalents, and which are simply absent from infix calculators? ([#40](https://github.com/tyohDeveloper/multiCalc/issues/40))
 - How do functions report errors (such as division by zero or domain errors)

@@ -112,6 +112,10 @@ develop.
 - **One file per item:** one file per function, locale, and key; rows
   reference keys and calculators reference rows; one binding file. See
   [Calculator definition](../wiki/Calculator-Definition.md#file-organization).
+- **HP-style RPN first, four-level stack:** HP-style calculators (X, Y, Z, T,
+  with HP stack behavior) come before infix; infix uses a different stack
+  model, added later without major rework ([#39](https://github.com/tyohDeveloper/multiCalc/issues/39)).
+- **Trigonometric order:** circular (Euclidean) functions, then hyperbolic.
 
 ## Open questions
 
@@ -169,6 +173,7 @@ See the [Numbers and display](../wiki/Numbers-and-Display.md) wiki page.
 - [#78](https://github.com/tyohDeveloper/multiCalc/issues/78): How does the angle setting work as a display and entry matter?
 - [#79](https://github.com/tyohDeveloper/multiCalc/issues/79): Is the character datatype a single character or a string?
 - [#65](https://github.com/tyohDeveloper/multiCalc/issues/65): Are gradians needed as an angle unit?
+- [#82](https://github.com/tyohDeveloper/multiCalc/issues/82): Are solid angles and their functions supported in the future? (low probability)
 
 ### Constants
 
@@ -210,7 +215,6 @@ See the [Functions and execution](../wiki/Functions-and-Execution.md) wiki page.
 - [#26](https://github.com/tyohDeveloper/multiCalc/issues/26): How are effects on memory, other functions, and the display described?
 - [#81](https://github.com/tyohDeveloper/multiCalc/issues/81): How are entry functions described in the function schema?
 - [#38](https://github.com/tyohDeveloper/multiCalc/issues/38): How are functions with several results shown on an infix calculator?
-- [#39](https://github.com/tyohDeveloper/multiCalc/issues/39): Is stack depth fixed per calculator or unlimited?
 - [#40](https://github.com/tyohDeveloper/multiCalc/issues/40): Which RPN-only concepts need infix equivalents?
 - [#41](https://github.com/tyohDeveloper/multiCalc/issues/41): How do functions report errors consistently across entry styles?
 - [#42](https://github.com/tyohDeveloper/multiCalc/issues/42): How are calculator-function references resolved, and can they loop?
