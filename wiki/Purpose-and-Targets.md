@@ -13,7 +13,7 @@ multiCalc exists to make creating a new web calculator fast.
 
 ## Open questions
 
-- Which browsers and minimum screen sizes are supported? (#5)
-- Which wrapping approach and app stores are in scope, and when? (#5)
+- Which browsers and minimum screen sizes are supported? ([#5](https://github.com/tyohDeveloper/multiCalc/issues/5))
+- Which wrapping approach and app stores are in scope, and when? ([#5](https://github.com/tyohDeveloper/multiCalc/issues/5))
 
 [Home](Home.md)
