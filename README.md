@@ -63,6 +63,7 @@ affiliated with or endorsed by them.
 
 ## Documentation
 
+- [Documentation site](https://tyohdeveloper.github.io/multiCalc/): the published docs on GitHub Pages.
 - [Requirements](docs/requirements/README.md): aspirations now; requirements as they develop.
 - [Wiki](docs/wiki/Home.md): concepts, background, and open questions.
 
