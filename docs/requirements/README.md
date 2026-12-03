@@ -12,7 +12,7 @@ and never reused, so they don't show the hierarchy. Top-level requirements are
 R1 and R14–R17; every other requirement names its one parent, and a parent
 doesn't list its children.
 
-- **R1. Rapid creation:** it is fast to create new web calculators from a
+- **R1. Rapid creation (must):** it is fast to create new web calculators from a
   description or definition, instead of building each one from scratch.
 - **R2. Single standalone file (parent R14):** the primary deliverable is a single,
   standalone HTML5 file that runs in a modern browser with no server, install,
