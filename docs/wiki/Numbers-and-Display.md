@@ -126,6 +126,12 @@ Option B was chosen because it keeps real arithmetic exact to the IEEE
 decision, matches established calculator practice, and keeps the cost of
 complex math on calculators that use it.
 
+## Angles
+
+**Decision:** angles are in radians or degrees. Degrees are decimal;
+degrees-minutes-seconds is not supported. Whether gradians are needed is open
+([#65](https://github.com/tyohDeveloper/multiCalc/issues/65)).
+
 ## Display
 
 - **Rounding:** displayed values use round half to even. JavaScript's
@@ -180,5 +186,6 @@ Other domains to consider:
 - Are IEEE 754 exception flags and rounding modes needed? ([#35](https://github.com/tyohDeveloper/multiCalc/issues/35))
 - What precision limits apply, and how are they shown? ([#36](https://github.com/tyohDeveloper/multiCalc/issues/36))
 - Is arbitrary-precision (bignum) arithmetic supported? ([#37](https://github.com/tyohDeveloper/multiCalc/issues/37))
+- Are gradians needed as an angle unit? ([#65](https://github.com/tyohDeveloper/multiCalc/issues/65))
 
 [Home](Home.md)
