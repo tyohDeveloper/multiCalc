@@ -67,6 +67,21 @@ affiliated with or endorsed by them.
 - [Requirements](docs/requirements/README.md): aspirations now; requirements as they develop.
 - [Wiki](docs/wiki/Home.md): concepts, background, and open questions.
 
+### Wiki structure
+
+The wiki lives in [`docs/wiki/`](docs/wiki/Home.md), starting from its Home page:
+
+| Page | Covers |
+|---|---|
+| [Purpose and targets](docs/wiki/Purpose-and-Targets.md) | What multiCalc is for and where calculators run |
+| [Data and persistence](docs/wiki/Data-and-Persistence.md) | Local-only data, download/upload, tolerance of bad files |
+| [Capability tiers](docs/wiki/Capability-Tiers.md) | Basic calculators now; memory, programming, file I/O, graphing later |
+| [Functions and execution](docs/wiki/Functions-and-Execution.md) | Function definitions, described in RPN terms and intended for infix too |
+| [Localization](docs/wiki/Localization.md) | Language, numeric, date, and time localization |
+| [Device emulation](docs/wiki/Device-Emulation.md) | Long-term device goals, open questions, and research |
+
+Each page ends with its open questions, linked to issues where one exists.
+
 ## Engineering standards
 
 multiCalc will follow the shared
