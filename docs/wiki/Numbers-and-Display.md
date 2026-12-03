@@ -129,7 +129,16 @@ refactoring.
 - **Result only:** they appear only as results. There is no way to enter
   them.
 - **Signalling NaN** isn't needed unless programming is supported, which is
-  unlikely (#34).
+  unlikely.
+- **Display** (decided, #34): by default the IEEE value is shown. +∞ shows as
+  ∞, −∞ as −∞, and NaN as a label from the locale file ("NaN" by default). A
+  calculator may instead declare device-style error messages for these
+  results.
+- **Signed zero** shows as 0; its sign is kept internally, so 1 ÷ −0 is still
+  −∞.
+- **Propagation:** operations on NaN and ±∞ continue under IEEE 754 (NaN + 1 is
+  NaN; ∞ − ∞ is NaN). Saying why a value became NaN or ∞ is error reporting
+  (#41).
 
 ### Integers
 
@@ -250,7 +259,6 @@ datatypes. Whether any of them belongs in a calculator is a scope question
 
 ## Open questions
 
-- How are NaN, sNaN, infinities, and signed zero treated? (#34)
 - Are IEEE 754 exception flags and rounding modes needed? (#35)
 - What precision limits apply, and how are they shown? (#36)
 - Is arbitrary-precision (bignum) arithmetic supported? (#37)
