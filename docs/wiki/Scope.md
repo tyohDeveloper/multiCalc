@@ -36,6 +36,15 @@ Examples of the balance:
 - **A 4×4 transform:** might be a good fit for a calculator, but might also be
   the wrong way to do it.
 
+### Should graphics be done here at all?
+
+Tracked in [#66](https://github.com/tyohDeveloper/multiCalc/issues/66).
+
+Nearly all of the tools users already have will do a better job of graphing
+than any calculator. Calculators are the right tool for a great deal of work,
+but much better graphing tools exist now than when the HP 42 and HP 48 came
+out.
+
 ### What makes something belong in a calculator?
 
 Possible considerations:
