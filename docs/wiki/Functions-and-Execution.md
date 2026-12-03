@@ -62,6 +62,18 @@ error or division by zero:
 - **More than one signal:** the message, a display indicator, and a tint,
   never color alone, with the error announced to screen readers. A calculator
   may add an optional sound or vibration.
+- **Error kinds** are a short fixed list: division by zero, invalid input for
+  a function (a domain error, such as √−1 with complex results off), result
+  too large (it would be ±∞), and undefined result (it would be NaN). A new
+  kind is added only by a decision.
+- **Wording** comes from the locale file, one semantic key per error kind (for
+  example, `error.divideByZero`). A calculator may map an error kind to a
+  device-style message instead (for example, the HP-12C's "Error 0").
+- **Messages name the function,** using its short label from the locale file
+  (for example, "Invalid input: √").
+- **No stack underflow on HP-style calculators:** the four-level stack always
+  holds values, with empty levels reading as 0, so an operation never runs
+  short of operands. Infix calculators are decided separately.
 
 ## Function definitions
 
