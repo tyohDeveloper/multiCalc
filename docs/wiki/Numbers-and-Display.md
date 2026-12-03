@@ -101,7 +101,13 @@ Complex (imaginary) arithmetic is supported alongside standard real math.
 JavaScript has no built-in complex type, so complex arithmetic needs a
 maintained library or multiCalc's own functions.
 
-How values are stored is an open question ([#59](https://github.com/tyohDeveloper/multiCalc/issues/59)). Options:
+**Decision** ([#59](https://github.com/tyohDeveloper/multiCalc/issues/59)): values are typed, each either real or
+complex (option B below). Real values stay real, so real arithmetic is exactly
+IEEE 754 binary64. A setting decides whether a real function may return a
+complex result (such as `√(−1)` = `i`) or a NaN/error. An optional display
+setting shows a complex value with a zero imaginary part as a real number.
+
+Options considered:
 
 | Option | How it works | Trade-offs |
 |---|---|---|
@@ -116,10 +122,9 @@ results
 A complex value whose imaginary part becomes 0 stays complex there (for
 example, `-1.0000 i0.0000`).
 
-**Recommendation:** option B, with an optional display setting that shows a
-complex value with a zero imaginary part as a real number. It keeps real
-arithmetic exact to the IEEE decision, matches established calculator
-practice, and keeps the cost of complex math on calculators that use it.
+Option B was chosen because it keeps real arithmetic exact to the IEEE
+decision, matches established calculator practice, and keeps the cost of
+complex math on calculators that use it.
 
 ## Display
 
@@ -175,6 +180,5 @@ Other domains to consider:
 - Are IEEE 754 exception flags and rounding modes needed? ([#35](https://github.com/tyohDeveloper/multiCalc/issues/35))
 - What precision limits apply, and how are they shown? ([#36](https://github.com/tyohDeveloper/multiCalc/issues/36))
 - Is arbitrary-precision (bignum) arithmetic supported? ([#37](https://github.com/tyohDeveloper/multiCalc/issues/37))
-- Are all values complex, or typed real or complex? ([#59](https://github.com/tyohDeveloper/multiCalc/issues/59))
 
 [Home](Home.md)

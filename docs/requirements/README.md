@@ -47,6 +47,11 @@ develop.
 - **Constants are functions:** each constant is a function that pushes its
   value (consumes 0, pushes 1), assignable to a key if wanted. See
   [Constants](../wiki/Constants.md).
+- **Typed real and complex values:** each value is real or complex; a setting
+  decides whether real functions may return complex results; complex values
+  with a zero imaginary part can optionally display as real. See
+  [Numbers and display](../wiki/Numbers-and-Display.md#complex-numbers)
+  ([#59](https://github.com/tyohDeveloper/multiCalc/issues/59)).
 
 ## Open questions
 
@@ -97,7 +102,6 @@ See the [Numbers and display](../wiki/Numbers-and-Display.md) wiki page.
 - [#35](https://github.com/tyohDeveloper/multiCalc/issues/35): Are IEEE 754 exception flags and rounding modes needed?
 - [#36](https://github.com/tyohDeveloper/multiCalc/issues/36): What precision limits apply, and how are they shown?
 - [#37](https://github.com/tyohDeveloper/multiCalc/issues/37): Is arbitrary-precision (bignum) arithmetic supported?
-- [#59](https://github.com/tyohDeveloper/multiCalc/issues/59): Are all values complex, or are values typed real or complex?
 
 ### Constants
 
