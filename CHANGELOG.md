@@ -5,6 +5,12 @@ the entry itself is not the current statement.
 
 ## Unreleased
 
+## 0.1.0.0 — 2026-12-03
+
+- 2026-12-03 15:55 CST: First tagged checkpoint, documentation only (no code).
+  Covers the requirements, wiki, schemas and the decisions below. The leading
+  0 means multiCalc is not ready for use. Versions are four-part
+  (MAJOR.MAJORFIX.MINORFIX.SPELLING), not SemVer.
 - 2026-12-03: Decided that at most one sticky and one one-shot shift combine
   (#47). Recorded on the Keys and keypad wiki page, Shift decisions section.
 - 2026-12-03: Decided that a key with no function in a shift state is blank
