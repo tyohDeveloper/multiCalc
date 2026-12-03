@@ -136,9 +136,11 @@ refactoring.
   results.
 - **Signed zero** shows as 0; its sign is kept internally, so 1 ÷ −0 is still
   −∞.
-- **Propagation:** operations on NaN and ±∞ continue under IEEE 754 (NaN + 1 is
-  NaN; ∞ − ∞ is NaN). Saying why a value became NaN or ∞ is error reporting
-  (#41).
+- **Never stored:** a non-finite value (NaN, +∞, or −∞, including in either
+  part of a complex value) is never pushed onto the stack or stored in memory.
+  It can only be shown as the result of an operation. What happens to the
+  stack when an operation produces one, and how the cause is reported, is
+  error reporting (#41).
 
 ### Integers
 
