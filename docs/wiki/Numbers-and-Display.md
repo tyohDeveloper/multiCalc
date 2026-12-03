@@ -135,10 +135,9 @@ refactoring.
   them.
 - **Signalling NaN** isn't needed unless programming is supported, which is
   unlikely.
-- **Display** (decided, #34): by default the IEEE value is shown. +∞ shows as
-  ∞, −∞ as −∞, and NaN as a label from the locale file ("NaN" by default). A
-  calculator may instead declare device-style error messages for these
-  results.
+- **Display** (decided, #34; amended by #41): the IEEE value appears inside the
+  error message (Functions and execution wiki page). +∞ shows as ∞, −∞ as −∞,
+  and NaN as a label from the locale file ("NaN" by default).
 - **Signed zero** shows as 0; its sign is kept internally, so 1 ÷ −0 is still
   −∞.
 - **Never stored:** a non-finite value (NaN, +∞, or −∞, including in either
@@ -252,6 +251,11 @@ nearest binary64 value to π). This is handled as follows:
   last bits, is accepted: "close enough" suits calculator users, as slide rules
   and analog computers built it in, and multiCalc isn't for work at the limits
   of precision. Which functions, points, and tolerances is open (#92).
+- **Infix intermediates are not cleaned.** Residues near 1, 0, or −1 in the
+  middle of an infix expression are handled only in the display of the final
+  result, not corrected before the next operation. A function that already
+  snaps its own result (such as sin(π)) does so exactly as on an RPN
+  calculator.
 
 ## Function domains
 

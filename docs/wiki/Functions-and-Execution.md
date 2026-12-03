@@ -71,6 +71,18 @@ error or division by zero:
   device-style message instead (for example, the HP-12C's "Error 0").
 - **Messages name the function,** using its short label from the locale file
   (for example, "Invalid input: √").
+- **IEEE outcomes map to error kinds:** division by zero (1 ÷ 0, ln 0) is
+  division by zero; an input outside a function's domain (√−1 with complex
+  results off, ln −1, acos 2) is invalid input; an indeterminate form (0 ÷ 0)
+  is an undefined result; overflow (e^1000) is result too large. Underflow is
+  not an error: the result is a finite 0 or subnormal. Functions check their
+  domain before computing where they can, so √−1 reports invalid input.
+- **The message shows the error kind, the function, and the IEEE value where
+  there is one,** for example "Result too large: eˣ (∞)". A calculator's
+  device-style messages replace this when it declares them.
+- **Infix expressions:** any non-finite intermediate result makes the whole
+  expression's result non-finite, which is then reported as an error under
+  these rules.
 - **No stack underflow on HP-style calculators:** the four-level stack always
   holds values, with empty levels reading as 0, so an operation never runs
   short of operands. Infix calculators are decided separately.
