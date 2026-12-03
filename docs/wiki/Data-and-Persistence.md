@@ -12,8 +12,8 @@
 
 ## Open questions
 
-- What should a user be told, if anything, when a file is ignored?
+- What should a user be told, if anything, when a file is ignored? ([#27](https://github.com/tyohDeveloper/multiCalc/issues/27))
 - Is browser storage acceptable as a convenience cache alongside
-  download/upload?
+  download/upload? ([#28](https://github.com/tyohDeveloper/multiCalc/issues/28))
 
 [Home](Home.md)

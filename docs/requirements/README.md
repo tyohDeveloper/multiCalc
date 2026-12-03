@@ -23,6 +23,13 @@ each will become a requirement only after it is discussed and agreed on.
 These are questions, not requirements. Each answer may become a requirement
 once it is agreed on.
 
+### Data and persistence
+
+See the [Data and persistence](../wiki/Data-and-Persistence.md) wiki page.
+
+- [#27](https://github.com/tyohDeveloper/multiCalc/issues/27): Should users be told when a file is ignored?
+- [#28](https://github.com/tyohDeveloper/multiCalc/issues/28): Can browser storage be used as a cache alongside download/upload?
+
 ### Localization
 
 See the [Localization](../wiki/Localization.md) wiki page.
@@ -57,6 +64,7 @@ See the [Device emulation](../wiki/Device-Emulation.md) wiki page.
 ## Where the discussion happens
 
 - Concepts and background: [wiki](../wiki/Home.md).
+- Data and persistence: [Data and persistence](../wiki/Data-and-Persistence.md) wiki page; issues labeled `persistence`.
 - Localization: [Localization](../wiki/Localization.md) wiki page; issues labeled `localization`.
 - Function definitions: [Functions and execution](../wiki/Functions-and-Execution.md) wiki page; issues labeled `functions`.
 - Draft requirements: issue [#5](https://github.com/tyohDeveloper/multiCalc/issues/5).
