@@ -189,6 +189,34 @@ See the [Constants](../wiki/Constants.md) wiki page.
 - [#61](https://github.com/tyohDeveloper/multiCalc/issues/61): Where do constant values come from, and how is the source recorded?
 - [#62](https://github.com/tyohDeveloper/multiCalc/issues/62): Which symbols do constants use, given clashes?
 
+Constant selection ([#60](https://github.com/tyohDeveloper/multiCalc/issues/60)). Values are rounded for
+display; stored values use full binary64 precision. Symbols are provisional
+([#62](https://github.com/tyohDeveloper/multiCalc/issues/62)).
+
+| Constant | Symbol | Approximate value | Selection |
+|---|---|---|---|
+| Pi | π | 3.14159 | Must have |
+| Euler's number | e | 2.71828 | Must have |
+| Imaginary unit | i | √−1 | Required; possibly through complex entry |
+| Golden ratio | φ | 1.61803 | Possibly secondary |
+| Square root of 2 | √2 | 1.41421 | Candidate |
+| Euler–Mascheroni constant | γ | 0.577216 | Candidate |
+| Square root of 3 | √3 | 1.73205 | Candidate |
+| Natural logarithm of 2 | ln 2 | 0.693147 | Candidate |
+| Tau | τ | 6.28319 | Candidate |
+| Silver ratio | δₛ | 2.41421 | Candidate |
+| Plastic number | ρ | 1.32472 | Candidate |
+| Apéry's constant | ζ(3) | 1.20206 | Candidate |
+| Catalan's constant | G | 0.915966 | Candidate |
+| Feigenbaum constants | δ, α | 4.66920, 2.50291 | Candidate |
+| Khinchin's constant | K | 2.68545 | Candidate |
+| Glaisher–Kinkelin constant | A | 1.28243 | Candidate |
+| Omega constant | Ω | 0.567143 | Candidate |
+| Champernowne's constant | C₁₀ | 0.12345678910… | Candidate |
+| Liouville's constant | L | 0.110001000… | Candidate |
+| Chaitin's constant | Ω | (not computable) | Candidate; can't be a function that pushes a value |
+
+
 ### Localization
 
 See the [Localization](../wiki/Localization.md) wiki page.
