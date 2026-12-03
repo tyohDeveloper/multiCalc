@@ -56,7 +56,32 @@ the entry itself is not the current statement.
 - 2026-12-03: Decided that IEEE 754 exception flags and rounding modes are not
   needed (#35). Recorded on the Numbers and display wiki page, IEEE 754 in
   JavaScript section.
-- 2026-12-03: Decided how functions report errors across entry styles (#41).
+- 2026-12-03: Decided that a failed operation restores the stack and LAST X
+  (#41). Recorded on the Functions and execution wiki page, Errors section.
+- 2026-12-03: Decided that the next key press after an error only dismisses it
+  (#41). Recorded on the Functions and execution wiki page, Errors section.
+- 2026-12-03: Decided that errors use more than one signal, never color alone
+  (#41). Recorded on the Functions and execution wiki page, Errors section.
+- 2026-12-03: Decided the fixed list of error kinds (#41). Recorded on the
+  Functions and execution wiki page, Errors section.
+- 2026-12-03: Decided that error wording comes from the locale file, with an
+  optional device-style override (#41). Recorded on the Functions and
+  execution wiki page, Errors section.
+- 2026-12-03: Decided that error messages name the function (#41). Recorded on
+  the Functions and execution wiki page, Errors section.
+- 2026-12-03: Decided how IEEE outcomes map to error kinds (#41). Recorded on
+  the Functions and execution wiki page, Errors section.
+- 2026-12-03: Decided that error messages show the IEEE value where there is
+  one (#41). Recorded on the Functions and execution wiki page, Errors
+  section.
+- 2026-12-03: Decided that a non-finite intermediate makes an infix
+  expression's result non-finite (#41). Recorded on the Functions and
+  execution wiki page, Errors section.
+- 2026-12-03: Decided how incomplete infix expressions are handled: trailing
+  parentheses close automatically, and a missing operand is the incomplete-
+  expression error (#41). Recorded on the Functions and execution wiki page,
+  Errors section.
+- 2026-12-03: Decided that HP-style calculators have no stack underflow (#41).
   Recorded on the Functions and execution wiki page, Errors section.
 - 2026-12-03: Decided how the angle setting works, with degree-first reduction
   (#78). Recorded on the Numbers and display wiki page, Angles section.
