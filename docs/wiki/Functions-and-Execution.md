@@ -40,12 +40,30 @@ Functions are data-defined, most likely in JSON files. Each function has:
   standard description (for example,
   [Sine and cosine](https://en.wikipedia.org/wiki/Sine_and_cosine)), not text
   written inside the application.
-- **Implementation reference:** a string that names the application function
-  that executes it.
+- **Implementation reference:** a string that names what executes it; see
+  [Implementation sources](#implementation-sources).
 - **Stack effect:** how much of the stack it consumes and what it pushes back.
   The stack here is the RPN concept; infix calculators reuse the same concept.
 - **Other effects:** some functions also refer to memory, other functions, the
   display, and so on.
+
+## Implementation sources
+
+A function's implementation reference points to one of these:
+
+1. **A calculator function:** another function defined in the calculator, by
+   its name.
+2. **A standard JavaScript function:** for example, addition, subtraction, and
+   multiplication, or built-in `Math` functions.
+3. **An application function:** a JavaScript function written for multiCalc,
+   for operations JavaScript doesn't provide.
+
+User-defined functions come later.
+
+JavaScript's built-in coverage is broader than it might seem. For example, it
+includes hyperbolic functions and their inverses
+([`Math.sinh`](https://developer.mozilla.org/en-US/docs/Web/JavaScript/Reference/Global_Objects/Math/sinh), `Math.cosh`, `Math.tanh`, `Math.asinh`,
+`Math.acosh`, `Math.atanh`), so those can point to standard JavaScript.
 
 ### Illustrative example
 
@@ -87,5 +105,7 @@ X and Y registers and returns their sum:
 - Should description links point to the user's language edition where one
   exists, for example a non-English Wikipedia article? ([#25](https://github.com/tyohDeveloper/multiCalc/issues/25))
 - How are effects on memory, other functions, and the display described? ([#26](https://github.com/tyohDeveloper/multiCalc/issues/26))
+- Is a calculator-function reference resolved by symbol, and can references
+  form loops?
 
 [Home](Home.md)
