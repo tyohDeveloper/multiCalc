@@ -45,13 +45,12 @@ Two families, with many variants:
 
 | Variant | Year | What changed | Source |
 |---|---|---|---|
-| HP 12c Platinum "2×CR2032" | 2008 | Second coin cell; same Ver 02 firmware as the "parens" model | [Tangentsoft](https://tangentsoft.com/rpn/wiki?name=Recognizing+HP-12C+Variants) |
 | HP-12C original | 1981 | Voyager-series launch model; Nut CPU | [Tangentsoft](https://tangentsoft.com/rpn/wiki?name=Recognizing+HP-12C+Variants) |
 | HP-12C 3 V Nut | 2001 | Nut redesign for a lower voltage; one CR2032 cell | [Tangentsoft](https://tangentsoft.com/rpn/wiki?name=Recognizing+HP-12C+Variants) |
 | HP 12c Platinum | 2003 | New 6502-compatible hardware; adds algebraic (ALG) mode | [Tangentsoft](https://tangentsoft.com/rpn/wiki?name=Recognizing+HP-12C+Variants), [Brouhaha](http://www.brouhaha.com/~eric/hpcalc/voyager/variants.html) |
 | HP 12c Platinum "parens" | 2005 | Adds parentheses for ALG mode, undo, and backspace; firmware Ver 02 | [Tangentsoft](https://tangentsoft.com/rpn/wiki?name=Recognizing+HP-12C+Variants) |
 | HP 12c Prestige | 2006 | Platinum internals, gold styling; made in Brazil | [Tangentsoft](https://tangentsoft.com/rpn/wiki?name=Recognizing+HP-12C+Variants) |
-| Platinum 25th Anniversary and later | 2006–2008 | Silver-and-black design; battery changes | [Tangentsoft](https://tangentsoft.com/rpn/wiki?name=Recognizing+HP-12C+Variants) |
+| Platinum 25th Anniversary and later | 2006–2008 | Silver-and-black design; battery changes, ending with the "2×CR2032" model (2008) | [Tangentsoft](https://tangentsoft.com/rpn/wiki?name=Recognizing+HP-12C+Variants) |
 | HP-12C ARM (v1) | 2008 | Original Nut firmware emulated on an ARM7 processor | [Tangentsoft](https://tangentsoft.com/rpn/wiki?name=Recognizing+HP-12C+Variants), [Brouhaha](http://www.brouhaha.com/~eric/hpcalc/voyager/variants.html) |
 | HP-12C 30th Anniversary | 2011 | ARM v1 internals; firmware 2009-07-02 | [Tangentsoft](https://tangentsoft.com/rpn/wiki?name=Recognizing+HP-12C+Variants) |
 | HP-12C ARM (v2) | 2015 | ARM Cortex-M4; firmware 2015-01-08 | [Tangentsoft](https://tangentsoft.com/rpn/wiki?name=Recognizing+HP-12C+Variants) |
