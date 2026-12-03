@@ -69,6 +69,8 @@ the entry itself is not the current statement.
   execution wiki page, Errors section.
 - 2026-12-03: Decided that error messages name the function (#41). Recorded on
   the Functions and execution wiki page, Errors section.
+- 2026-12-03: Decided that HP-style calculators have no stack underflow (#41).
+  Recorded on the Functions and execution wiki page, Errors section.
 - 2026-12-03: Decided how IEEE outcomes map to error kinds (#41). Recorded on
   the Functions and execution wiki page, Errors section.
 - 2026-12-03: Decided that error messages show the IEEE value where there is
@@ -81,8 +83,6 @@ the entry itself is not the current statement.
   parentheses close automatically, and a missing operand is the incomplete-
   expression error (#41). Recorded on the Functions and execution wiki page,
   Errors section.
-- 2026-12-03: Decided that HP-style calculators have no stack underflow (#41).
-  Recorded on the Functions and execution wiki page, Errors section.
 - 2026-12-03: Decided how the angle setting works, with degree-first reduction
   (#78). Recorded on the Numbers and display wiki page, Angles section.
 - 2026-12-03: Decided which functions snap to exact results and within what
