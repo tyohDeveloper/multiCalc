@@ -30,14 +30,18 @@ develop.
 - **At least 64-bit binary types:** integers and floating point are at least
   64 bits; 32-bit types are not supported. 80-bit extended precision is not
   supported, because it doesn't fit naturally in JavaScript.
+- **Shift names:** unshifted, shifted, black (under the key), alpha (lower
+  right), magenta (top left), cyan (top right), green (top centered), plus
+  sticky soft shifts that replace a softkey's whole set of functions. See
+  [Keys and keypad](../wiki/Keys-and-Keypad.md#shift-names).
 - **Shift behavior:** at most one sticky and one one-shot shift combine;
   keys with no function in a state are blank and disabled; the shift state is
-  shown by labels, a display indicator, and a tint, never color alone; and
+  shown by the key face, a display indicator, and a tint, never color alone; and
   one-shot or sticky is set per shift in data. See
   [Keys and keypad](../wiki/Keys-and-Keypad.md#shift-decisions)
   ([#47](https://github.com/tyohDeveloper/multiCalc/issues/47), [#49](https://github.com/tyohDeveloper/multiCalc/issues/49), [#50](https://github.com/tyohDeveloper/multiCalc/issues/50), [#51](https://github.com/tyohDeveloper/multiCalc/issues/51)).
-- **Bottom and numeric functions:** the bottom function is an ordinary shift
-  state with its legend under the key; the numeric function is the character a
+- **Black shift and numeric function:** the black shift is an ordinary shift
+  with its legend centered under the key; the numeric function is the character a
   key adds during number entry, not a shift state. See
   [Keys and keypad](../wiki/Keys-and-Keypad.md#shift-decisions) ([#48](https://github.com/tyohDeveloper/multiCalc/issues/48)).
 
@@ -71,6 +75,11 @@ See the [Keys and keypad](../wiki/Keys-and-Keypad.md) wiki page.
 
 - [#52](https://github.com/tyohDeveloper/multiCalc/issues/52): Does alpha entry go to the X register or a separate alpha register?
 - [#53](https://github.com/tyohDeveloper/multiCalc/issues/53): How are key shapes and positions described in data?
+- [#54](https://github.com/tyohDeveloper/multiCalc/issues/54): Where does the plain shifted legend appear?
+- [#55](https://github.com/tyohDeveloper/multiCalc/issues/55): Which shifts does a soft shift replace?
+- [#56](https://github.com/tyohDeveloper/multiCalc/issues/56): Which soft-shift sets are there?
+- [#57](https://github.com/tyohDeveloper/multiCalc/issues/57): How does the user move between soft-shift sets?
+- [#58](https://github.com/tyohDeveloper/multiCalc/issues/58): How does the key face show the function that will run?
 
 ### Numbers and display
 
