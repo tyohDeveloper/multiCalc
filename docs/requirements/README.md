@@ -30,6 +30,11 @@ Agreed requirements. Numbers match the drafts in issue #5.
   not treated as fatal. The calculator keeps working and doesn't throw.
 - **R9. Basic by default:** most calculators need only basic input,
   computation, and display.
+- **R10. Advanced features only where they earn their place:** memory,
+  programming, file I/O, and graphing are possible for advanced calculators
+  only. Whether each is included depends on the scope questions
+  ([#63](https://github.com/tyohDeveloper/multiCalc/issues/63)): user effort
+  against quality of result, and whether another tool does it better.
 
 ## Aspirations
 
