@@ -183,18 +183,6 @@ Questions that are unlikely to become requirements. They are kept so they are
 not lost.
 
 - [#82](https://github.com/tyohDeveloper/multiCalc/issues/82): Are solid angles (3D) and their functions supported in the future? If ever, steradians only; other units are even less likely.
-- [#88](https://github.com/tyohDeveloper/multiCalc/issues/88): Does multiCalc define its own calculators (RPN, infix, Lisp-style, or other)?
-- [#89](https://github.com/tyohDeveloper/multiCalc/issues/89): Can users define their own calculators? (very low probability)
-
-### Calculator selection
-
-See the [Calculator selection](../wiki/Calculator-Selection.md) wiki page.
-
-- [#83](https://github.com/tyohDeveloper/multiCalc/issues/83): Is the selected calculator remembered between sessions, and how?
-- [#84](https://github.com/tyohDeveloper/multiCalc/issues/84): Are registers and memory cleared when the calculator changes?
-- [#85](https://github.com/tyohDeveloper/multiCalc/issues/85): Which calculator is the initial default?
-- [#86](https://github.com/tyohDeveloper/multiCalc/issues/86): How does the user choose a calculator?
-- [#87](https://github.com/tyohDeveloper/multiCalc/issues/87): Which calculators beyond the modeled devices are defined?
 
 ### Constants
 
