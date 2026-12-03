@@ -8,7 +8,7 @@
     "notation": "(push stack (* (pop stack) (pop stack)))"
   },
   "domain": [
-    "floating",
+    "real",
     "integer",
     "complex"
   ]

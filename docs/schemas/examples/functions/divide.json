@@ -8,7 +8,7 @@
     "notation": "(let ((x (pop stack)) (y (pop stack))) (push stack (/ y x)))"
   },
   "domain": [
-    "floating",
+    "real",
     "integer",
     "complex"
   ]

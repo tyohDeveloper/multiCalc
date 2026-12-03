@@ -8,7 +8,7 @@
     "notation": "(push stack (sqrt (pop stack)))"
   },
   "domain": [
-    "floating",
+    "real",
     "complex"
   ],
   "effects": [

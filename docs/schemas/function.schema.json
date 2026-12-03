@@ -45,18 +45,17 @@
       "additionalProperties": false
     },
     "domain": {
-      "description": "Kinds of values the function accepts. List every kind that applies.",
+      "description": "Datatypes the function accepts. List every datatype that applies.",
       "type": "array",
       "minItems": 1,
       "uniqueItems": true,
       "items": {
         "type": "string",
         "enum": [
-          "floating",
+          "real",
+          "complex",
           "integer",
-          "base-n",
-          "character",
-          "complex"
+          "character"
         ]
       }
     },
