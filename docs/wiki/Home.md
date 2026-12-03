@@ -12,6 +12,8 @@ questions, not designs or decisions.
 - [Purpose and targets](Purpose-and-Targets.md): what multiCalc is for and where calculators run.
 - [Data and persistence](Data-and-Persistence.md): local-only data and tolerance of bad files.
 - [Capability tiers](Capability-Tiers.md): basic calculators now, advanced features later.
+- [Functions and execution](Functions-and-Execution.md): functions described in RPN terms, intended for infix too.
+- [Localization](Localization.md): language, numeric, date, and time.
 - [Device emulation](Device-Emulation.md): long-term device goals and their open questions.
 
 ## Related
