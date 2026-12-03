@@ -13,28 +13,24 @@ will be defined than any early calculator uses; a defined constant can be put
 on a key later.
 
 Values are rounded for display; stored values use full binary64 precision.
-Constants are grouped below by selection status.
+Constants are grouped below by priority level (levels: the Priorities section
+of the Requirements page). Each constant's priority is recorded only here.
 
-### Must have
+### Must
 
 | Constant | Symbol | Approximate value | Notes |
 |---|---|---|---|
 | Pi (Archimedes' constant) | π | 3.14159 | Circles and periodic functions |
 | Euler's number (Napier's constant) | e | 2.71828 | Base of the natural logarithm |
-
-### Required
-
-| Constant | Symbol | Approximate value | Notes |
-|---|---|---|---|
 | Imaginary unit | i | √−1 | Possibly through complex-number entry; foundation of complex numbers |
 
-### Possibly secondary
+### Medium
 
 | Constant | Symbol | Approximate value | Notes |
 |---|---|---|---|
 | Golden ratio | φ | 1.61803 | φ² = φ + 1 |
 
-### Candidates
+### Unspecified
 
 | Constant | Symbol | Approximate value | Notes |
 |---|---|---|---|
