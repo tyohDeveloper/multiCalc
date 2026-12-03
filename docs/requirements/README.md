@@ -47,7 +47,7 @@ See the [Numbers and display](../wiki/Numbers-and-Display.md) wiki page.
 - [#29](https://github.com/tyohDeveloper/multiCalc/issues/29): Is double enough, or is decimal arithmetic needed?
 - [#30](https://github.com/tyohDeveloper/multiCalc/issues/30): Is arithmetic precision a property of each calculator?
 - [#31](https://github.com/tyohDeveloper/multiCalc/issues/31): Which display modes does each calculator offer?
-- [#32](https://github.com/tyohDeveloper/multiCalc/issues/32): How do integer, hexadecimal, and octal functions handle word size and sign?
+- [#32](https://github.com/tyohDeveloper/multiCalc/issues/32): How do integer, hexadecimal, and octal functions handle word size, sign, and overflow?
 - [#33](https://github.com/tyohDeveloper/multiCalc/issues/33): Which additional function domains are in scope, and for which tier?
 - [#34](https://github.com/tyohDeveloper/multiCalc/issues/34): How are NaN, sNaN, infinities, and signed zero treated?
 - [#35](https://github.com/tyohDeveloper/multiCalc/issues/35): Are IEEE 754 exception flags and rounding modes needed?

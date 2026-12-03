@@ -120,7 +120,8 @@ Other domains to consider:
   "integer-like" display mean exactly (fixed with zero decimals, or integer
   mode)? ([#31](https://github.com/tyohDeveloper/multiCalc/issues/31))
 - Do integer, hexadecimal, and octal functions use a fixed word size (for
-  example, 32 or 64 bits) and signed or unsigned values, or `BigInt`? ([#32](https://github.com/tyohDeveloper/multiCalc/issues/32))
+  example, 32 or 64 bits) and signed or unsigned values, or `BigInt`, and is overflow saturated or
+  wrapped? ([#32](https://github.com/tyohDeveloper/multiCalc/issues/32))
 - Which of the other domains are in scope, and for which tier? ([#33](https://github.com/tyohDeveloper/multiCalc/issues/33))
 - How are NaN, sNaN, infinities, and signed zero treated? ([#34](https://github.com/tyohDeveloper/multiCalc/issues/34))
 - Are IEEE 754 exception flags and rounding modes needed? ([#35](https://github.com/tyohDeveloper/multiCalc/issues/35))
