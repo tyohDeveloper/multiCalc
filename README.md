@@ -61,6 +61,10 @@ Other major manufacturers and models may be added.
 Product names are trademarks of their respective owners. multiCalc is not
 affiliated with or endorsed by them.
 
+## Documentation
+
+- [Requirements](docs/requirements/README.md): aspirations now; requirements as they develop.
+
 ## Contributing
 
 multiCalc is in its pre-development phase. Contributions are welcome in these
